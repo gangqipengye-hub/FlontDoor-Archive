@@ -1,0 +1,30 @@
+# FlontDoor Archive
+
+FlontDoor 是日本早期的 MIDI 投稿站。本项目保存三轮数字考古的报告、可复查的档案来源、曲库目录，以及可复跑的 Python 工具。
+
+## 已核验成果
+
+| 发现 | 证据 |
+|---|---|
+| `kanashii.mid` 的正式曲名是 **悲しみの棲む森**，作者 **mana**，账号 `rop`，FlontDoor 编号 **153**。作者站记载作成日为 **2001-09-17**。 | [作品身份记录](research/01-investigation/evidence/work-153.json) · [MIDI 结构和校验值](research/01-investigation/evidence/kanashii-smf.json) |
+| 旧域名 `flontdoor.com` 的 2001 年 5 月目录包含 **362 条作品记录**。后来三个目录快照按编号去重提取了 **2,358 个编号**。两套曲库各有编号体系。 | [旧曲库 CSV](research/03-archive-expansion/evidence/bms-live-2001-05.csv) · [较晚目录](research/01-investigation/evidence/) |
+| 已从公开档案取回 **BeingMidiStdio++pro 1.14** 发行包，静态核验了 10 个成员。原曲的三个回放对应同一 IA 项目中的三份 ARC。 | [旧发行包校验](research/03-archive-expansion/evidence/bpf114-lha.jsonl) · [ARC 来源](research/03-archive-expansion/evidence/kanashii-arc-provenance.json) |
+| 2006 年首页的 **56,368** 位于 `MIDIFlick` 计数栏。累计曲数仍待独立证据。 | [原站计数核查](research/03-archive-expansion/Archive-Expansion.md#建站迁站与计数) |
+
+## 报告和复跑
+
+- [第一轮调查](research/01-investigation/Investigation.md)核对原曲、网页存档和作品目录。
+- [第二轮续查](research/02-followup/Followup.md)整理 VSC／XG 历史下载线索、避难所时间线和公开 MIDI 索引比对。
+- [第三轮原站补查](research/03-archive-expansion/Archive-Expansion.md)核对建站日期、旧域名、两套编号及原始发行包，并更新第一轮关于建站日期和曲库规模的证据。
+- [Python 工具与示例](research/01-investigation/README.md)介绍 SMF 元数据解析、CDX 查询、链接提取和目录导出。
+
+复核 MIDI 时，使用 Wayback 的原始响应作为输入。该快照的 HTTP 正文是 gzip，`smf.py` 可直接读取，并分别输出响应和解包后 SMF 的校验值。
+
+~~~sh
+curl -fLsS --max-time 40 \
+  'https://web.archive.org/web/20021031010422id_/http://www.rukaf.net/flontdoor/user/rop/kanashii.mid' \
+  -o kanashii-response.gz
+python3 research/01-investigation/smf.py kanashii-response.gz
+~~~
+
+[0BSD 许可](LICENSE)适用于项目中的 Python 工具。报告中的档案链接提供作品和历史软件的出处。公开再分发作品需遵循作者的使用说明。
