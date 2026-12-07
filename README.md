@@ -1,6 +1,6 @@
 # FlontDoor Archive
 
-FlontDoor 是日本早期的 MIDI 投稿站。本项目保存三轮数字考古的报告、可复查的档案来源、曲库目录，以及可复跑的 Python 工具。
+FlontDoor 是日本早期的 MIDI 投稿站。本项目保存四轮数字考古的报告、可复查的档案来源、曲库目录，以及可复跑的 Python 工具。
 
 ## 已核验成果
 
@@ -16,6 +16,7 @@ FlontDoor 是日本早期的 MIDI 投稿站。本项目保存三轮数字考古�
 - [第一轮调查](research/01-investigation/Investigation.md)核对原曲、网页存档和作品目录。
 - [第二轮续查](research/02-followup/Followup.md)整理 VSC／XG 历史下载线索、避难所时间线和公开 MIDI 索引比对。
 - [第三轮原站补查](research/03-archive-expansion/Archive-Expansion.md)核对建站日期、旧域名、两套编号及原始发行包，并更新第一轮关于建站日期和曲库规模的证据。
+- [第四轮作者与后续发布](research/04-creator-sources/Creator-Sources.md)整理 412 个账号、11 条跨来源作品记录及 3 个已核验的视频条目。
 - [Python 工具与示例](research/01-investigation/README.md)介绍 SMF 元数据解析、CDX 查询、链接提取和目录导出。
 
 复核 MIDI 时，使用 Wayback 的原始响应作为输入。该快照的 HTTP 正文是 gzip，`smf.py` 可直接读取，并分别输出响应和解包后 SMF 的校验值。
