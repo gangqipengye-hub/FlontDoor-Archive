@@ -106,6 +106,28 @@
     localStorage.setItem(STORAGE_KEY, JSON.stringify(state.customSites));
   }
 
+  // 导入确认不能把读失败或损坏档案当成空列表。
+  function readArchive() {
+    var raw;
+    try {
+      raw = localStorage.getItem(STORAGE_KEY);
+    } catch (e) {
+      return { ok: false, reason: "read-failed" };
+    }
+    if (raw == null) return { ok: true, sites: [], raw: null };
+    try {
+      var parsed = JSON.parse(raw);
+      if (!Array.isArray(parsed)) return { ok: false, reason: "corrupt" };
+      return { ok: true, sites: parsed, raw: raw };
+    } catch (e2) {
+      return { ok: false, reason: "corrupt" };
+    }
+  }
+
+  function archiveToken(raw) {
+    return raw == null ? "" : String(raw);
+  }
+
   function uid(prefix) {
     return (
       prefix +
@@ -936,9 +958,10 @@
     );
   }
 
-  function findLocalById(id) {
-    for (var i = 0; i < state.customSites.length; i++) {
-      if (state.customSites[i].id === id) return state.customSites[i];
+  function findLocalById(id, sites) {
+    var list = sites === undefined ? state.customSites : sites;
+    for (var i = 0; i < list.length; i++) {
+      if (list[i] && list[i].id === id) return list[i];
     }
     return null;
   }
@@ -1049,10 +1072,10 @@
     };
   }
 
-  function buildImportPlan(payload) {
+  function buildImportPlan(payload, sites) {
     var normalized = normalizeIncomingPayload(payload);
     var incoming = normalized.site;
-    var local = findLocalById(incoming.id);
+    var local = findLocalById(incoming.id, sites);
     var action;
     if (!local) action = "add";
     else if (sameContent(local, incoming)) action = "skip";
@@ -1063,7 +1086,10 @@
       local: local,
       problems: normalized.problems,
       schemaVersion: normalized.schemaVersion,
-      saveAsCopy: false
+      saveAsCopy: false,
+      payload: payload,
+      baselineRaw: null,
+      notice: ""
     };
   }
 
@@ -1177,7 +1203,65 @@
     }
 
     status.textContent =
+      plan.notice ||
       "已解析。请核对预览后点「确认导入所选」；点「取消」则不写入。";
+  }
+
+  function copyEvidence(list, newIds) {
+    return (list || []).map(function (ev) {
+      return {
+        id: newIds ? uid("ev") : ev.id,
+        title: ev.title,
+        claim: ev.claim,
+        status: ev.status,
+        source: ev.source,
+        dateType: ev.dateType,
+        eventDate: ev.eventDate,
+        snapshotTime: ev.snapshotTime,
+        queryTime: ev.queryTime
+      };
+    });
+  }
+
+  function conflictSignature(plan) {
+    if (!plan || plan.action !== "conflict" || !plan.incoming) return "";
+    var localKey = plan.local ? JSON.stringify(canonicalizeSite(plan.local)) : "";
+    return plan.incoming.id + "\n" + localKey;
+  }
+
+  function reportKeepPreview(msg) {
+    var status = $("import-status");
+    var preview = $("import-preview");
+    var actions = $("import-actions");
+    if (status) status.textContent = msg;
+    if (preview) preview.hidden = false;
+    if (actions) actions.hidden = false;
+    toast(msg);
+  }
+
+  function cardFromIncoming(plan, asCopy) {
+    if (!asCopy) {
+      return {
+        id: plan.incoming.id,
+        name: plan.incoming.name,
+        summary: plan.incoming.summary,
+        isTestSample: plan.incoming.isTestSample,
+        unverified: plan.incoming.unverified,
+        evidence: copyEvidence(plan.incoming.evidence, false),
+        createdAt: plan.incoming.createdAt || new Date().toISOString(),
+        updatedAt: plan.incoming.updatedAt || new Date().toISOString()
+      };
+    }
+    return {
+      id: uid("site"),
+      name: plan.incoming.name + "（导入副本）",
+      summary: plan.incoming.summary,
+      isTestSample: plan.incoming.isTestSample,
+      unverified: plan.incoming.unverified,
+      evidence: copyEvidence(plan.incoming.evidence, true),
+      createdAt: new Date().toISOString(),
+      updatedAt: new Date().toISOString()
+    };
   }
 
   function applyImportPlan() {
@@ -1186,6 +1270,37 @@
       toast("没有待确认的导入");
       return;
     }
+
+    var archive = readArchive();
+    if (!archive.ok) {
+      reportKeepPreview("无法读取本机记录，原有记录未更改");
+      return;
+    }
+
+    var freshRaw = archiveToken(archive.raw);
+    var baseline = plan.baselineRaw == null ? "" : String(plan.baselineRaw);
+    if (freshRaw !== baseline) {
+      var previousSig = conflictSignature(plan);
+      var previousCopy = !!plan.saveAsCopy;
+      var rebuilt;
+      try {
+        rebuilt = buildImportPlan(plan.payload, archive.sites);
+      } catch (err) {
+        reportKeepPreview("无法根据最新本机记录重算预览，原有记录未更改");
+        return;
+      }
+      var nextSig = conflictSignature(rebuilt);
+      var sameConflict = !!(previousSig && previousSig === nextSig);
+      rebuilt.saveAsCopy = sameConflict ? previousCopy : false;
+      rebuilt.baselineRaw = freshRaw;
+      rebuilt.notice =
+        "本机记录已变化，请重新核对预览后再确认。新出现的冲突不会沿用之前勾选的「另存为副本」。";
+      state.importPlan = rebuilt;
+      renderImportPreview();
+      toast("本机记录已变化，请再次确认");
+      return;
+    }
+
     if (plan.action === "skip") {
       toast("已跳过（内容相同），本机未改动");
       clearImportUi("已跳过重复导入。可再选其他文件。");
@@ -1197,45 +1312,31 @@
       return;
     }
 
-    var toSave;
-    if (plan.action === "add") {
-      toSave = {
-        id: plan.incoming.id,
-        name: plan.incoming.name,
-        summary: plan.incoming.summary,
-        isTestSample: plan.incoming.isTestSample,
-        unverified: plan.incoming.unverified,
-        evidence: plan.incoming.evidence.slice(),
-        createdAt: plan.incoming.createdAt || new Date().toISOString(),
-        updatedAt: plan.incoming.updatedAt || new Date().toISOString()
-      };
-    } else {
-      toSave = {
-        id: uid("site"),
-        name: plan.incoming.name + "（导入副本）",
-        summary: plan.incoming.summary,
-        isTestSample: plan.incoming.isTestSample,
-        unverified: plan.incoming.unverified,
-        evidence: plan.incoming.evidence.map(function (ev) {
-          return {
-            id: uid("ev"),
-            title: ev.title,
-            claim: ev.claim,
-            status: ev.status,
-            source: ev.source,
-            dateType: ev.dateType,
-            eventDate: ev.eventDate,
-            snapshotTime: ev.snapshotTime,
-            queryTime: ev.queryTime
-          };
-        }),
-        createdAt: new Date().toISOString(),
-        updatedAt: new Date().toISOString()
-      };
+    var toSave = cardFromIncoming(plan, plan.action !== "add");
+    var candidate;
+    try {
+      candidate = JSON.parse(JSON.stringify(archive.sites));
+    } catch (e) {
+      reportKeepPreview("无法读取本机记录，原有记录未更改");
+      return;
+    }
+    candidate.push(toSave);
+
+    var serialized;
+    try {
+      serialized = JSON.stringify(candidate);
+    } catch (e2) {
+      reportKeepPreview("保存失败，原有记录未更改");
+      return;
+    }
+    try {
+      localStorage.setItem(STORAGE_KEY, serialized);
+    } catch (e3) {
+      reportKeepPreview("保存失败，原有记录未更改");
+      return;
     }
 
-    state.customSites.push(toSave);
-    saveCustomSites();
+    state.customSites = candidate;
     state.selectedId = toSave.id;
     fillSiteForm(toSave);
     renderSiteList();
@@ -1282,7 +1383,26 @@
               "JSON 解析失败：" + (pe && pe.message ? pe.message : pe)
             );
           }
-          state.importPlan = buildImportPlan(data);
+          var archive = readArchive();
+          if (!archive.ok) {
+            state.importPlan = null;
+            var readMsg = "无法读取本机记录，原有记录未更改";
+            if (status) status.textContent = readMsg;
+            toast(readMsg);
+            var badPreview = $("import-preview");
+            var badActions = $("import-actions");
+            if (badPreview) {
+              badPreview.hidden = false;
+              badPreview.textContent = "";
+              badPreview.appendChild(
+                el("p", { className: "import-error", text: readMsg })
+              );
+            }
+            if (badActions) badActions.hidden = true;
+            return;
+          }
+          state.importPlan = buildImportPlan(data, archive.sites);
+          state.importPlan.baselineRaw = archiveToken(archive.raw);
           renderImportPreview();
         } catch (err) {
           state.importPlan = null;
