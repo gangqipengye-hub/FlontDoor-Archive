@@ -21,6 +21,7 @@
         </a>
         <nav class="toc" aria-label="本页导航">
           <a href="#timeline-section">站史时间线</a>
+          <a href="#graph-section">证据关系</a>
           <a href="#works-section">曲目对照</a>
           <a href="#builder-section">新建旧站</a>
           <a href="#import-section">导入 JSON</a>
@@ -68,6 +69,20 @@
           2006-07-29 的两条记录并列展示，互不覆盖。
         </p>
         <ol class="timeline" id="timeline"></ol>
+      </section>
+
+      <section id="graph-section" aria-labelledby="graph-title">
+        <h2 id="graph-title">证据关系图</h2>
+        <p class="section-lead">
+          三个地点只保留已有来源能撑住的连线。点一条线，旁边打开证据卡。窄屏改成同一批关系的列表。
+          上传器公告和使用迹象不会画成「旧曲库已迁移」。
+        </p>
+        <div class="graph-layout">
+          <div class="graph-board" id="graph-board"></div>
+          <article class="graph-card" id="graph-card" aria-live="polite">
+            <p>点一条关系，或点一个地点。</p>
+          </article>
+        </div>
       </section>
 
       <section id="works-section" aria-labelledby="works-title">
@@ -172,5 +187,6 @@
 
     <script src="js/data.js"></script>
     <script src="js/app.js"></script>
+    <script src="js/graph.js"></script>
   </body>
 </html>
