@@ -154,12 +154,87 @@
     });
   }
 
+  function textBlocks(text) {
+    return String(text || "")
+      .split(/\n\n+/)
+      .filter(function (part) {
+        return part.replace(/\s/g, "") !== "";
+      });
+  }
+
+  function labeledBox(title, text) {
+    var box = el("div", { className: "tl-box" });
+    box.appendChild(el("strong", { text: title }));
+    textBlocks(text).forEach(function (part) {
+      box.appendChild(el("p", { className: "tl-prose", text: part }));
+    });
+    return box;
+  }
+
+  function renderDistinctSources(sources) {
+    var stack = el("div", { className: "source-stack" });
+    stack.appendChild(el("strong", { className: "source-stack-title", text: "来源" }));
+    (sources || []).forEach(function (s) {
+      var block = el("div", {
+        className: "source-block source-" + (s.role === "教程存档" ? "tutorial" : "comment")
+      });
+      block.appendChild(el("div", { className: "label", text: s.role || "来源" }));
+      block.appendChild(sourceLink(s.label, s.url));
+      if (s.note) {
+        block.appendChild(el("p", { className: "source-note", text: s.note }));
+      }
+      stack.appendChild(block);
+    });
+    return stack;
+  }
+
+  function renderOpenableTimelineCard(node) {
+    var details = el("details", { className: "tl-card tl-openable", id: node.id });
+    var afford = el("span", { className: "tl-affordance", text: "点开核对" });
+    var summary = el("summary", { className: "tl-summary" });
+    summary.appendChild(
+      el("div", { className: "tl-head" }, [
+        el("span", { className: "tl-date", text: node.dateDisplay }),
+        statusBadge(node.status),
+        afford
+      ])
+    );
+    summary.appendChild(el("h3", { text: node.title }));
+    details.appendChild(summary);
+
+    var body = el("div", { className: "tl-body" });
+    body.appendChild(el("p", { className: "tl-claim", text: node.claim }));
+    body.appendChild(labeledBox("发生了什么", node.whatHappenedThen));
+    body.appendChild(renderDistinctSources(node.sources));
+    body.appendChild(labeledBox("能证明什么", node.canProve));
+
+    var cannot = el("div", { className: "tl-box" });
+    cannot.appendChild(el("strong", { text: "不能证明什么" }));
+    var ul = el("ul", { className: "unproven" });
+    (node.cannotProve || []).forEach(function (item) {
+      ul.appendChild(el("li", { text: item }));
+    });
+    cannot.appendChild(ul);
+    body.appendChild(cannot);
+    body.appendChild(labeledBox("今天打开到哪一步", node.whatVerifiableNow));
+    details.appendChild(body);
+
+    details.addEventListener("toggle", function () {
+      afford.textContent = details.open ? "收起" : "点开核对";
+    });
+    return details;
+  }
+
   function renderTimeline() {
     var list = $("timeline");
     if (!list) return;
     list.textContent = "";
 
     seed.timeline.forEach(function (node) {
+      if (node.openable) {
+        list.appendChild(el("li", null, [renderOpenableTimelineCard(node)]));
+        return;
+      }
       var card = el("div", { className: "tl-card" });
 
       var head = el("div", { className: "tl-head" }, [
@@ -885,8 +960,14 @@
       lines.push("- **状态**：" + n.status);
       lines.push("- **当年**：" + n.whatHappenedThen);
       lines.push("- **现在**：" + n.whatVerifiableNow);
+      if (n.canProve) lines.push("- **能证明**：" + n.canProve);
+      (n.cannotProve || []).forEach(function (item) {
+        lines.push("- **不能证明**：" + item);
+      });
       (n.sources || []).forEach(function (s) {
-        lines.push("- **来源**：[" + s.label + "](" + s.url + ")");
+        var srcLine = "- **来源**：[" + s.label + "](" + s.url + ")";
+        if (s.note) srcLine += " — " + s.note;
+        lines.push(srcLine);
       });
       lines.push("");
     });
