@@ -1,0 +1,85 @@
+{
+  "item": "cgi2.wb_robots.20021101062333-c",
+  "metadata_url": "https://archive.org/metadata/cgi2.wb_robots.20021101062333-c",
+  "captures": [
+    {
+      "timestamp_utc": "20021031010422",
+      "x_archive_src": "cgi2.wb_robots.20021101062333-c/cgi2.archive.org.wb_urls.20021031042738.arc.gz",
+      "files": [
+        {
+          "name": "cgi2.archive.org.wb_urls.20021031042738.arc.gz",
+          "format": "Internet Archive ARC GZ",
+          "size": "69521299",
+          "md5": "f9b77f27b1d5594ead7f2ce475b72e36",
+          "private": "true"
+        },
+        {
+          "name": "cgi2.archive.org.wb_urls.20021031042738.arc.os.cdx.gz",
+          "format": "ARC CDX Index",
+          "size": "407193",
+          "md5": "3f6d244634d00d80371270e41b17cd7f",
+          "private": "true"
+        }
+      ]
+    },
+    {
+      "timestamp_utc": "20021031010443",
+      "x_archive_src": "cgi2.wb_robots.20021101062333-c/cgi4.archive.org.wb_urls.20021031050856.arc.gz",
+      "files": [
+        {
+          "name": "cgi4.archive.org.wb_urls.20021031050856.arc.gz",
+          "format": "Internet Archive ARC GZ",
+          "size": "72049803",
+          "md5": "08bc035659f20fdba2b0383e338b3d26",
+          "private": "true"
+        },
+        {
+          "name": "cgi4.archive.org.wb_urls.20021031050856.arc.os.cdx.gz",
+          "format": "ARC CDX Index",
+          "size": "372198",
+          "md5": "fe9b8678bc213dc8c550c257da7d5863",
+          "private": "true"
+        }
+      ]
+    },
+    {
+      "timestamp_utc": "20021031010518",
+      "x_archive_src": "cgi2.wb_robots.20021101062333-c/cgi3.archive.org.wb_urls.20021031023510.arc.gz",
+      "files": [
+        {
+          "name": "cgi3.archive.org.wb_urls.20021031023510.arc.gz",
+          "format": "Internet Archive ARC GZ",
+          "size": "71503471",
+          "md5": "28e9977af8515b0a364cbed17b1a7e60",
+          "private": "true"
+        },
+        {
+          "name": "cgi3.archive.org.wb_urls.20021031023510.arc.os.cdx.gz",
+          "format": "ARC CDX Index",
+          "size": "431661",
+          "md5": "11b43451c4b7798b540d0975805c3b5f",
+          "private": "true"
+        }
+      ]
+    }
+  ],
+  "checked_index": {
+    "dimension": "AB",
+    "key": "r3-arc-probe-cdx",
+    "request": "https://archive.org/download/cgi2.wb_robots.20021101062333-c/cgi2.archive.org.wb_urls.20021031042738.arc.os.cdx.gz",
+    "result": "401 172 https://dn711301.ca.archive.org/0/items/cgi2.wb_robots.20021101062333-c/cgi2.archive.org.wb_urls.20021031042738.arc.os.cdx.gz",
+    "error": "",
+    "exit": 0,
+    "response_headers": [
+      "HTTP/1.1 200 OK",
+      "HTTP/2 302 ",
+      "content-type: text/html; charset=UTF-8",
+      "location: https://dn711301.ca.archive.org/0/items/cgi2.wb_robots.20021101062333-c/cgi2.archive.org.wb_urls.20021031042738.arc.os.cdx.gz",
+      "HTTP/1.1 200 OK",
+      "HTTP/2 401 ",
+      "content-length: 172"
+    ],
+    "sha256": "9371176869a945e2958e43b349397210a1b72b83f11c67e02e0be1f950254ef2",
+    "bytes": 172
+  }
+}

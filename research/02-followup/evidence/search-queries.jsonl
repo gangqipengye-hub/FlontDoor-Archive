@@ -1,0 +1,37 @@
+{"method":"public_web_index","group":"rescue_and_audio","query":"\"xhqjs083\" \"fd_top.html\" OR \"fd_bottom.html\""}
+{"method":"public_web_index","group":"rescue_and_audio","query":"\"FlontDoor避難所\" \"掲示板\" \"リンク\""}
+{"method":"public_web_index","group":"rescue_and_audio","query":"\"FlontDoor\" \"避難所\" \"xhqjs083\" \"ミラー\" OR \"移転\""}
+{"method":"public_web_index","group":"rescue_and_audio","query":"\"悲しみの棲む森\" \"ことり\" MIDI \"mana\""}
+{"method":"public_web_index","group":"rescue_and_audio","query":"\"cosmicblue\" \"VSCkanashii\" OR \"XGkanashii\""}
+{"method":"public_web_index","group":"rescue_and_audio","query":"\"www.ismusic.ne.jp/cosmicblue\" mana"}
+{"method":"public_web_index","group":"rescue_and_audio","query":"Japan geocities mirror geocities.jp music.geocities.jp xhqjs083 2019 restoration archive"}
+{"method":"public_web_index","group":"community","query":"\"FlontDoor\" \"避難所\" \"データ\" OR \"曲\" OR \"アーカイブ\" \"dtm_0714\""}
+{"method":"public_web_index","group":"community","query":"\"FlontDoor\" \"閉鎖\" \"作品集\" \"2006\""}
+{"method":"public_web_index","group":"community","query":"\"FlontDoor\" \"MIDIFlick\" \"再開\" OR \"復旧\" OR \"復活\""}
+{"method":"public_web_index","group":"community","query":"\"FlontDoor\" \"避難所\" \"掲示板\" \"保存\""}
+{"method":"public_web_index","group":"community","query":"\"rukaf.net/flontdoor\" \"zip\" OR \"lzh\" \"backup\" OR \"archive\""}
+{"method":"public_web_index","group":"community","query":"\"ru-kaf.net\" \"FlontDoor\" \"移転\""}
+{"method":"public_web_index","group":"community","query":"\"FlontDoor\" \"56,000\" OR \"5万6千\" OR \"56000\""}
+{"method":"public_web_index","group":"community","query":"\"フロントドア避難所\" MIDI"}
+{"method":"public_web_index","group":"community","query":"\"MIDIFlick\" \"作品集\" \"閉鎖\""}
+{"method":"public_web_index","group":"community","query":"\"Geocities Archive Search\" \"No Metal No Future\""}
+{"method":"public_web_index","group":"community","query":"\"No Metal No Future\" \"xhqjs083\" flont"}
+{"method":"public_web_index","group":"community","query":"\"flontdoor\" \"kinetic\" OR \"カタログ\" MIDIFlick"}
+{"method":"public_web_index","group":"corpora","query":"Lakh MIDI Dataset midi md5_to_paths.json download Colin Raffel filename index"}
+{"method":"public_web_index","group":"corpora","query":"Internet Archive 51000 Geocities MIDI collection file names MIDI kanashii"}
+{"method":"public_web_index","group":"corpora","query":"\"kanashii.mid\" \"midi\" bitmidi midishrine vgmusic"}
+{"method":"public_web_index","group":"corpora","query":"\"kanashii.mid\" site:bitmidi.com OR site:midishrine.com OR site:vgmusic.com OR site:midis101.com"}
+{"method":"public_web_index","group":"corpora","query":"\"kanashii.mid\" MIDI 長い \"悲しみ\""}
+{"method":"public_web_index","group":"corpora","query":"\"ラピスラズリ\" \"mana\" \"MIDIFlick\""}
+{"method":"public_web_index","group":"corpora","query":"\"夜のヒミツ基地\" \"mana\" MIDI"}
+{"method":"public_web_index","group":"corpora","query":"\"dance again\" \"mana\" \"cosmic blue\""}
+{"method":"public_web_index","group":"corpora","query":"\"MIDIFlick\" MIDI files aggregate archive MIDI ツクール \"rukaf\""}
+{"method":"public_web_index","group":"corpora","query":"\"ismusic.ne.jp\" 2002 music hosting MIDI iS Music archived"}
+{"method":"public_web_index","group":"specific_filenames","query":"\"mflk206.lzh\""}
+{"method":"public_web_index","group":"specific_filenames","query":"\"mflk206\" \"MIDIFlick\""}
+{"method":"public_web_index","group":"specific_filenames","query":"\"MIDIFlick\" ダウンロード \"ru-kaf.net\""}
+{"method":"public_web_index","group":"specific_filenames","query":"\"MIDIFlick\" アーカイブ バックアップ ダウンロード　藤元"}
+{"method":"public_web_index","group":"specific_filenames","query":"\"mp3_VSCkanashii.lzh\" OR \"mp3_XGkanashii.lzh\""}
+{"method":"public_web_index","group":"specific_filenames","query":"\"mp3_VSCkanashii\" OR \"mp3_XGkanashii\""}
+{"method":"public_web_index","group":"specific_filenames","query":"\"kanashii\" \"ismusic.ne.jp\""}
+{"method":"public_web_index","group":"specific_filenames","query":"\"mflk206.lzh\" \"MIDIFlick\" zip download"}

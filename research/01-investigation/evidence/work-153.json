@@ -1,0 +1,25 @@
+{
+  "work_number": 153,
+  "title": "悲しみの棲む森",
+  "credited_handle": "mana",
+  "flontdoor_account": "rop",
+  "original_midi": "http://www.rukaf.net/flontdoor/user/rop/kanashii.mid",
+  "personal_site": "http://olive.zero.ad.jp/cosmic_blue/",
+  "created_date_as_listed_by_author": "2001-09-17",
+  "genre_as_listed_by_author": "悲しい・幻想系",
+  "flontdoor_category": null,
+  "flontdoor_update_display": "9月17日(月)21時46分",
+  "earliest_verified_catalogue_utc": "2001-12-25T23:24:58Z",
+  "earliest_verified_binary_capture_utc": "2002-10-31T01:04:22Z",
+  "publication_timestamp": null,
+  "verified_game_reuse": null,
+  "archive_sources": {
+    "flontdoor_2001_catalogue": "https://web.archive.org/web/20011225232458id_/http://www.rukaf.net/flontdoor/lib.cgi?action=filelist_order",
+    "flontdoor_work_details": "https://web.archive.org/web/20030130111553id_/http://www.rukaf.net/flontdoor/lib.cgi?action=filelist_viewall&command=153&return=lib.cgi?action=filelist_order",
+    "flontdoor_author_page": "https://web.archive.org/web/20050516121813id_/http://www.rukaf.net/flontdoor/lib.cgi?action=userlist_userpage&command=rop&return=main.cgi",
+    "cosmic_blue_2002_work_page": "https://web.archive.org/web/20020627133249id_/http://olive.zero.ad.jp:80/cosmic_blue/kanashii.html",
+    "cosmic_blue_date_and_genre": "https://web.archive.org/web/20041221094659id_/http://olive.zero.ad.jp/cosmic_blue/midi.html",
+    "cosmic_blue_terms_of_use": "https://web.archive.org/web/20041221095540id_/http://olive.zero.ad.jp/cosmic_blue/navigate.html",
+    "original_midi_replay": "https://web.archive.org/web/20021031010422id_/http://www.rukaf.net/flontdoor/user/rop/kanashii.mid"
+  }
+}

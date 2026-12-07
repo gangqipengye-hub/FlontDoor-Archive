@@ -1,0 +1,29 @@
+[
+  [
+    "urlkey",
+    "timestamp",
+    "original",
+    "mimetype",
+    "statuscode",
+    "digest",
+    "length"
+  ],
+  [
+    "net,rukaf)/flontdoor/lib.cgi?action=filelist_viewall&command=153&return=lib.cgi?action=filelist_order",
+    "20030130111553",
+    "http://www.rukaf.net:80/flontdoor/lib.cgi?action=filelist_viewall&command=153&return=lib.cgi?action=filelist_order",
+    "text/html",
+    "200",
+    "VU37AW6R7RWYVSS2YXSTSBUZD62CFTMJ",
+    "1538"
+  ],
+  [
+    "net,rukaf)/flontdoor/lib.cgi?action=filelist_viewall&command=153&return=lib.cgi?action=filelist_order",
+    "20030515181311",
+    "http://www.rukaf.net:80/flontdoor/lib.cgi?action=filelist_viewall&command=153&return=lib.cgi?action=filelist_order",
+    "text/html",
+    "200",
+    "XJRR44MY4P3NHS24J6MXERR3F2WSCNU7",
+    "1506"
+  ]
+]

@@ -1,0 +1,517 @@
+{
+  "wrapper": "gzip",
+  "payload": {
+    "bytes": 4658,
+    "sha256": "efd18c6ececadab6b8314455413a45fa5c7afc1df2b80d4e0bf90f46addc9e1c",
+    "sha1_base32": "PQOLSHFFL37HICNYV7BSH6HZS662YDPI"
+  },
+  "smf": {
+    "bytes": 13051,
+    "sha256": "7162c5a35de8824213fecfeac22990a219d6ec9809fd85620959ea54cb699bbc",
+    "sha1_base32": "O63T22PRDCZ3PBZ2D7WUF4BPG6XO7NN5",
+    "format": 1,
+    "track_count": 20,
+    "time_base": {
+      "ppqn": 480
+    },
+    "other_chunks": [],
+    "tracks": [
+      {
+        "number": 1,
+        "chunk_offset": 14,
+        "bytes": 80,
+        "end_tick": 198720,
+        "channels": [],
+        "note_ons": 0,
+        "events": [
+          {
+            "tick": 0,
+            "offset": 23,
+            "meta_type": "02",
+            "kind": "copyright",
+            "hex": "6d 61 6e 61",
+            "text_candidates": [
+              {
+                "text": "mana",
+                "encodings": [
+                  "ascii",
+                  "cp932",
+                  "shift_jis",
+                  "euc_jp",
+                  "iso2022_jp",
+                  "utf-8"
+                ]
+              }
+            ]
+          },
+          {
+            "tick": 0,
+            "offset": 31,
+            "meta_type": "03",
+            "kind": "sequence_or_track_name",
+            "hex": "94 df 82 b5 82 dd 82 cc 90 b1 82 de 90 58",
+            "text_candidates": [
+              {
+                "text": "悲しみの棲む森",
+                "encodings": [
+                  "cp932",
+                  "shift_jis"
+                ]
+              }
+            ]
+          },
+          {
+            "tick": 0,
+            "offset": 49,
+            "meta_type": "51",
+            "kind": "tempo",
+            "microseconds_per_quarter": 500000
+          },
+          {
+            "tick": 720,
+            "offset": 57,
+            "meta_type": "51",
+            "kind": "tempo",
+            "microseconds_per_quarter": 300000
+          },
+          {
+            "tick": 137280,
+            "offset": 66,
+            "meta_type": "51",
+            "kind": "tempo",
+            "microseconds_per_quarter": 230769
+          },
+          {
+            "tick": 164040,
+            "offset": 75,
+            "meta_type": "51",
+            "kind": "tempo",
+            "microseconds_per_quarter": 333333
+          },
+          {
+            "tick": 166920,
+            "offset": 83,
+            "meta_type": "51",
+            "kind": "tempo",
+            "microseconds_per_quarter": 230769
+          },
+          {
+            "tick": 198720,
+            "offset": 92,
+            "meta_type": "51",
+            "kind": "tempo",
+            "microseconds_per_quarter": 521739
+          }
+        ]
+      },
+      {
+        "number": 2,
+        "chunk_offset": 102,
+        "bytes": 43,
+        "end_tick": 204480,
+        "channels": [
+          1
+        ],
+        "note_ons": 1,
+        "events": [
+          {
+            "tick": 0,
+            "offset": 111,
+            "kind": "sysex",
+            "status": "f0",
+            "hex": "7e 7f 09 01 f7"
+          },
+          {
+            "tick": 120,
+            "offset": 119,
+            "kind": "sysex",
+            "status": "f0",
+            "hex": "41 10 42 12 40 00 7f 00 41 f7"
+          },
+          {
+            "tick": 360,
+            "offset": 133,
+            "kind": "sysex",
+            "status": "f0",
+            "hex": "43 10 4c 00 00 7e 00 f7"
+          }
+        ]
+      },
+      {
+        "number": 3,
+        "chunk_offset": 153,
+        "bytes": 923,
+        "end_tick": 202680,
+        "channels": [
+          1
+        ],
+        "note_ons": 97,
+        "events": [
+          {
+            "tick": 720,
+            "offset": 163,
+            "kind": "program_change",
+            "channel": 1,
+            "program_zero_based": 100
+          },
+          {
+            "tick": 136080,
+            "offset": 1012,
+            "kind": "program_change",
+            "channel": 1,
+            "program_zero_based": 46
+          }
+        ]
+      },
+      {
+        "number": 4,
+        "chunk_offset": 1084,
+        "bytes": 1137,
+        "end_tick": 202680,
+        "channels": [
+          2
+        ],
+        "note_ons": 118,
+        "events": [
+          {
+            "tick": 720,
+            "offset": 1094,
+            "kind": "program_change",
+            "channel": 2,
+            "program_zero_based": 102
+          }
+        ]
+      },
+      {
+        "number": 5,
+        "chunk_offset": 2229,
+        "bytes": 1158,
+        "end_tick": 202680,
+        "channels": [
+          3
+        ],
+        "note_ons": 119,
+        "events": [
+          {
+            "tick": 720,
+            "offset": 2239,
+            "kind": "program_change",
+            "channel": 3,
+            "program_zero_based": 102
+          },
+          {
+            "tick": 136080,
+            "offset": 3109,
+            "kind": "program_change",
+            "channel": 3,
+            "program_zero_based": 0
+          }
+        ]
+      },
+      {
+        "number": 6,
+        "chunk_offset": 3395,
+        "bytes": 1407,
+        "end_tick": 202680,
+        "channels": [
+          4
+        ],
+        "note_ons": 148,
+        "events": [
+          {
+            "tick": 720,
+            "offset": 3405,
+            "kind": "program_change",
+            "channel": 4,
+            "program_zero_based": 0
+          }
+        ]
+      },
+      {
+        "number": 7,
+        "chunk_offset": 4810,
+        "bytes": 1693,
+        "end_tick": 202680,
+        "channels": [
+          5
+        ],
+        "note_ons": 179,
+        "events": [
+          {
+            "tick": 720,
+            "offset": 4820,
+            "kind": "program_change",
+            "channel": 5,
+            "program_zero_based": 46
+          },
+          {
+            "tick": 136080,
+            "offset": 6054,
+            "kind": "program_change",
+            "channel": 5,
+            "program_zero_based": 0
+          }
+        ]
+      },
+      {
+        "number": 8,
+        "chunk_offset": 6511,
+        "bytes": 1006,
+        "end_tick": 202680,
+        "channels": [
+          6
+        ],
+        "note_ons": 107,
+        "events": [
+          {
+            "tick": 720,
+            "offset": 6521,
+            "kind": "program_change",
+            "channel": 6,
+            "program_zero_based": 45
+          },
+          {
+            "tick": 136080,
+            "offset": 7325,
+            "kind": "program_change",
+            "channel": 6,
+            "program_zero_based": 0
+          }
+        ]
+      },
+      {
+        "number": 9,
+        "chunk_offset": 7525,
+        "bytes": 1010,
+        "end_tick": 202680,
+        "channels": [
+          7
+        ],
+        "note_ons": 107,
+        "events": [
+          {
+            "tick": 720,
+            "offset": 7535,
+            "kind": "program_change",
+            "channel": 7,
+            "program_zero_based": 45
+          },
+          {
+            "tick": 136080,
+            "offset": 8339,
+            "kind": "program_change",
+            "channel": 7,
+            "program_zero_based": 0
+          }
+        ]
+      },
+      {
+        "number": 10,
+        "chunk_offset": 8543,
+        "bytes": 791,
+        "end_tick": 202680,
+        "channels": [
+          8
+        ],
+        "note_ons": 81,
+        "events": [
+          {
+            "tick": 720,
+            "offset": 8553,
+            "kind": "program_change",
+            "channel": 8,
+            "program_zero_based": 89
+          }
+        ]
+      },
+      {
+        "number": 11,
+        "chunk_offset": 9342,
+        "bytes": 1091,
+        "end_tick": 202680,
+        "channels": [
+          9
+        ],
+        "note_ons": 117,
+        "events": [
+          {
+            "tick": 720,
+            "offset": 9352,
+            "kind": "program_change",
+            "channel": 9,
+            "program_zero_based": 79
+          },
+          {
+            "tick": 136080,
+            "offset": 10272,
+            "kind": "program_change",
+            "channel": 9,
+            "program_zero_based": 49
+          }
+        ]
+      },
+      {
+        "number": 12,
+        "chunk_offset": 10441,
+        "bytes": 304,
+        "end_tick": 202680,
+        "channels": [
+          11
+        ],
+        "note_ons": 15,
+        "events": [
+          {
+            "tick": 720,
+            "offset": 10451,
+            "kind": "program_change",
+            "channel": 11,
+            "program_zero_based": 122
+          },
+          {
+            "tick": 136080,
+            "offset": 10542,
+            "kind": "program_change",
+            "channel": 11,
+            "program_zero_based": 49
+          }
+        ]
+      },
+      {
+        "number": 13,
+        "chunk_offset": 10753,
+        "bytes": 320,
+        "end_tick": 202680,
+        "channels": [
+          12
+        ],
+        "note_ons": 24,
+        "events": [
+          {
+            "tick": 720,
+            "offset": 10763,
+            "kind": "program_change",
+            "channel": 12,
+            "program_zero_based": 49
+          }
+        ]
+      },
+      {
+        "number": 14,
+        "chunk_offset": 11081,
+        "bytes": 372,
+        "end_tick": 202680,
+        "channels": [
+          13
+        ],
+        "note_ons": 30,
+        "events": [
+          {
+            "tick": 720,
+            "offset": 11091,
+            "kind": "program_change",
+            "channel": 13,
+            "program_zero_based": 49
+          }
+        ]
+      },
+      {
+        "number": 15,
+        "chunk_offset": 11461,
+        "bytes": 524,
+        "end_tick": 202680,
+        "channels": [
+          14
+        ],
+        "note_ons": 49,
+        "events": [
+          {
+            "tick": 720,
+            "offset": 11471,
+            "kind": "program_change",
+            "channel": 14,
+            "program_zero_based": 0
+          }
+        ]
+      },
+      {
+        "number": 16,
+        "chunk_offset": 11993,
+        "bytes": 524,
+        "end_tick": 202680,
+        "channels": [
+          15
+        ],
+        "note_ons": 49,
+        "events": [
+          {
+            "tick": 720,
+            "offset": 12003,
+            "kind": "program_change",
+            "channel": 15,
+            "program_zero_based": 0
+          }
+        ]
+      },
+      {
+        "number": 17,
+        "chunk_offset": 12525,
+        "bytes": 277,
+        "end_tick": 202680,
+        "channels": [
+          16
+        ],
+        "note_ons": 25,
+        "events": [
+          {
+            "tick": 720,
+            "offset": 12535,
+            "kind": "program_change",
+            "channel": 16,
+            "program_zero_based": 0
+          }
+        ]
+      },
+      {
+        "number": 18,
+        "chunk_offset": 12810,
+        "bytes": 167,
+        "end_tick": 202560,
+        "channels": [
+          10
+        ],
+        "note_ons": 16,
+        "events": [
+          {
+            "tick": 720,
+            "offset": 12820,
+            "kind": "program_change",
+            "channel": 10,
+            "program_zero_based": 0
+          }
+        ]
+      },
+      {
+        "number": 19,
+        "chunk_offset": 12985,
+        "bytes": 25,
+        "end_tick": 720,
+        "channels": [
+          10
+        ],
+        "note_ons": 1,
+        "events": []
+      },
+      {
+        "number": 20,
+        "chunk_offset": 13018,
+        "bytes": 25,
+        "end_tick": 720,
+        "channels": [
+          10
+        ],
+        "note_ons": 1,
+        "events": []
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+[
+  [
+    "urlkey",
+    "timestamp",
+    "original",
+    "mimetype",
+    "statuscode",
+    "digest",
+    "length"
+  ],
+  [
+    "net,rukaf)/flontdoor/lib.cgi?action=filelist_viewall&command=46&return=lib.cgi?action=filelist_order",
+    "20020711151109",
+    "http://www.rukaf.net:80/flontdoor/lib.cgi?action=filelist_viewall&command=46&return=lib.cgi?action=filelist_order",
+    "text/html",
+    "200",
+    "Y5CFEQDTDZSNNZSS2DFLN6XQGWHVXNL7",
+    "1318"
+  ]
+]

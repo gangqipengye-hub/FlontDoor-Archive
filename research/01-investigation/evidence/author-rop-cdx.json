@@ -1,0 +1,20 @@
+[
+  [
+    "urlkey",
+    "timestamp",
+    "original",
+    "mimetype",
+    "statuscode",
+    "digest",
+    "length"
+  ],
+  [
+    "net,rukaf)/flontdoor/lib.cgi?action=userlist_userpage&command=rop&return=main.cgi",
+    "20050516121813",
+    "http://www.rukaf.net:80/flontdoor/lib.cgi?action=userlist_userpage&command=rop&return=main.cgi",
+    "text/html",
+    "200",
+    "7HPOJVWJ34GUZRXRTG3MZDYZANEI6Y3E",
+    "2457"
+  ]
+]

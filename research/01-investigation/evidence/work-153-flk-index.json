@@ -1,0 +1,29 @@
+[
+  [
+    "urlkey",
+    "timestamp",
+    "original",
+    "mimetype",
+    "statuscode",
+    "digest",
+    "length"
+  ],
+  [
+    "net,rukaf)/flontdoor/lib.cgi?action=getfile&number=153&type=data",
+    "20040724074430",
+    "http://www.rukaf.net:80/flontdoor/lib.cgi?action=getfile&number=153&type=data",
+    "text/html",
+    "302",
+    "FDFUK3CPXJJMEAYUGOZ2UUQXWPDJR4JE",
+    "415"
+  ],
+  [
+    "net,rukaf)/flontdoor/lib.cgi?action=getfile&number=153&type=data",
+    "20050118180426",
+    "http://www.rukaf.net:80/flontdoor/lib.cgi?action=getfile&number=153&type=data",
+    "text/html",
+    "302",
+    "FDFUK3CPXJJMEAYUGOZ2UUQXWPDJR4JE",
+    "414"
+  ]
+]

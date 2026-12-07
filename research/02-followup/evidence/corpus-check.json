@@ -1,0 +1,17 @@
+{
+  "target_smf_md5": "c6c0c00cb657e8bb1e757b2fc4fc6eaf",
+  "target_smf_sha256": "7162c5a35de8824213fecfeac22990a219d6ec9809fd85620959ea54cb699bbc",
+  "lakh": {
+    "source": "https://colinraffel.com/projects/lmd/md5_to_paths.json",
+    "index_sha256": "9002b7723f3edeca779e91688802fdd283b8df0c278162a4040f95bde5895805",
+    "keys_seen": 178561,
+    "exact_digest_paths": null,
+    "matching_names_or_paths": []
+  },
+  "geocities_midi_v1_2": {
+    "source": "https://archive.org/download/TheGeocitiesMidiCollectionVersion1.2/list.txt",
+    "list_sha256": "cd08a7054cc432e959faa77ee60f9c9709700e9615e565aac04ecf8d779c1394",
+    "lines_seen": 50613,
+    "matching_names_or_paths": []
+  }
+}
