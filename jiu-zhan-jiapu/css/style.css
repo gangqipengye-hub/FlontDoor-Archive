@@ -405,6 +405,88 @@ section > h2 {
   word-break: break-all;
 }
 
+.tl-openable:not([open]) > .tl-body {
+  display: none;
+}
+
+.tl-openable[open] > .tl-body {
+  display: block;
+  margin-top: 0.75rem;
+}
+
+.tl-openable > .tl-summary {
+  cursor: pointer;
+  list-style: none;
+}
+
+.tl-openable > .tl-summary::-webkit-details-marker {
+  display: none;
+}
+
+.tl-openable > .tl-summary::marker {
+  content: "";
+}
+
+.tl-affordance {
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: var(--accent);
+  border: 1px solid var(--accent);
+  border-radius: 999px;
+  padding: 0.12rem 0.5rem;
+}
+
+.tl-prose {
+  margin: 0.35rem 0 0;
+}
+
+.source-stack {
+  display: grid;
+  gap: 0.55rem;
+  margin: 0 0 0.75rem;
+}
+
+.source-stack-title {
+  font-size: 0.78rem;
+  color: var(--muted);
+}
+
+.source-block {
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 0.55rem 0.7rem;
+  background: #faf8f4;
+  min-width: 0;
+}
+
+.source-block .label {
+  font-weight: 700;
+  margin-bottom: 0.25rem;
+}
+
+.source-block a {
+  word-break: break-all;
+}
+
+.source-comment {
+  border-left: 4px solid var(--accent);
+}
+
+.source-tutorial {
+  border-left: 4px solid var(--catalog);
+}
+
+.source-note {
+  margin: 0.35rem 0 0;
+  color: var(--muted);
+  font-size: 0.88rem;
+}
+
+.status-留言互教 {
+  color: var(--catalog);
+  background: var(--catalog-bg);
+}
+
 /* Work cards */
 .works {
   display: grid;
