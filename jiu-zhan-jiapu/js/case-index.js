@@ -52,6 +52,9 @@
     if (status === "尚未证实") return "未核实。现有材料还不能支撑这条主张。";
     if (status === "当年公告") return "正文可读。读到的是公告或公开页原文，不等于文件仍可下载，也不等于做过音频比对。";
     if (status === "使用迹象") return "正文可读。讨论正文可核对，不是复验成功。";
+    if (status === "留言互教") {
+      return "留言正文已读。这是使用者互相说明用法，不是文件核验，也不是曲库迁移。教程和样例文件头另计，不升格成已验证文件。";
+    }
     return "未核实。这条状态不在页面枚举里，按原文显示，不升格。";
   }
 
@@ -102,11 +105,12 @@
       if (!src) return;
       var url = src.url || src;
       var label = src.label || src.title || url || "来源";
+      var note = src.note || "";
       if (typeof url !== "string" || !isHttp(url)) {
-        if (label) out.push({ label: label, url: "" });
+        if (label) out.push({ label: label, url: "", note: note });
         return;
       }
-      out.push({ label: label, url: url.trim() });
+      out.push({ label: label, url: url.trim(), note: note });
     });
     return out;
   }
@@ -145,7 +149,10 @@
       date: fields.date || "",
       basis: fields.basis || "",
       boundary: fields.boundary || "",
-      summary: fields.summary || ""
+      summary: fields.summary || "",
+      originNote: fields.originNote || "",
+      verifiable: fields.verifiable || "",
+      anchor: fields.anchor || ""
     };
     rec.hay = fold(
       [
@@ -298,7 +305,8 @@
     return [d.workPageSnapshot, d.getfileSnapshot].filter(Boolean).join("；");
   }
 
-  function addSite(out, site, entries) {
+  function addSite(out, site, entries, opts) {
+    opts = opts || {};
     var map = {};
     (entries || []).forEach(function (entry) {
       if (entry && entry.evidenceId) map[entry.evidenceId] = entry;
@@ -336,8 +344,9 @@
       }
       out.push(
         makeRecord({
-          id: (site.id || "site") + ":" + (ev.id || idx),
+          id: (opts.idPrefix || "") + (site.id || "site") + ":" + (ev.id || idx),
           kind: "evidence",
+          originNote: opts.originNote || "",
           siteName: site.name,
           siteId: site.id,
           author: entry.author || "",
@@ -392,10 +401,63 @@
     });
   }
 
+  function evidenceSignature(list) {
+    return (list || [])
+      .map(function (ev) {
+        if (!ev) return "";
+        return [ev.id || "", ev.title || "", ev.claim || "", ev.status || "", ev.source || ""].join(
+          "\u0001"
+        );
+      })
+      .join("\u0002");
+  }
+
+  function addCommentHelp(out) {
+    var node = null;
+    ((seed && seed.timeline) || []).forEach(function (item) {
+      if (item && item.id === "tl-2006-07-19") node = item;
+    });
+    if (!node) return;
+    var sources = (node.sources || []).map(function (s) {
+      var label = s.label || s.url || "来源";
+      if (s.role) label = s.role + "：" + label;
+      return { label: label, url: s.url || "", note: s.note || "" };
+    });
+    out.push(
+      makeRecord({
+        id: "timeline:" + node.id,
+        kind: "evidence",
+        siteName: seed.site.name,
+        siteId: seed.site.id,
+        author: "muracchi；葉月まっつん",
+        title: node.title,
+        claim: node.claim,
+        status: node.status,
+        sources: sources,
+        date: node.dateLine || node.dateDisplay || "",
+        boundary: (node.cannotProve || []).join("\n"),
+        verifiable: node.whatVerifiableNow || "",
+        summary: node.claim,
+        anchor: "#" + node.id,
+        searchText: [
+          node.whatHappenedThen,
+          node.whatVerifiableNow,
+          node.canProve,
+          node.dateLine,
+          "社群互助",
+          "MIDIFlick",
+          "虎の巻",
+          "muracchi"
+        ].join("\n")
+      })
+    );
+  }
+
   function collect() {
     var out = [];
     var linked = {};
     addWorks(out);
+    addCommentHelp(out);
     var custom = loadCustomSites();
     var used = {};
     (window.JIAPU_EXAMPLES || []).forEach(function (example) {
@@ -405,14 +467,29 @@
       custom.forEach(function (item) {
         if (item && site.id && item.id === site.id) stored = item;
       });
-      var view = stored || {
+      var builtin = {
         id: site.id,
         name: site.name,
         summary: site.summary,
         evidence: payload.evidence || []
       };
-      if (stored && stored.id) used[stored.id] = true;
-      addSite(out, view, example.entries || []);
+      if (stored && stored.id) {
+        used[stored.id] = true;
+        var rewritten = evidenceSignature(stored.evidence) !== evidenceSignature(builtin.evidence);
+        if (rewritten) {
+          addSite(out, builtin, example.entries || [], {
+            originNote: "内置示例。主张和证据边属于这份内置记录，不是本机改写。"
+          });
+          addSite(out, stored, [], {
+            idPrefix: "local:",
+            originNote: "本机同 ID 卡。主张按本机内容显示，不挂内置证据边。"
+          });
+        } else {
+          addSite(out, stored, example.entries || []);
+        }
+      } else {
+        addSite(out, builtin, example.entries || []);
+      }
       (example.entries || []).forEach(function (entry) {
         if (entry && entry.relationEdgeId) linked[entry.relationEdgeId] = true;
       });
@@ -499,6 +576,9 @@
     if (rec.title && rec.title !== heading(rec)) {
       detail.appendChild(el("p", { className: "case-title", text: rec.title }));
     }
+    if (rec.originNote) {
+      detail.appendChild(el("p", { className: "case-origin", text: rec.originNote }));
+    }
     var who = personLine(rec);
     if (who) detail.appendChild(el("p", { className: "hint", text: who }));
     detail.appendChild(el("p", { text: "主张：" + rec.claim }));
@@ -508,6 +588,9 @@
     detail.appendChild(statusRow);
     detail.appendChild(el("p", { text: "可读性：" + accessNote(rec.status) }));
     if (rec.date) detail.appendChild(el("p", { text: "日期：" + rec.date }));
+    if (rec.verifiable) {
+      detail.appendChild(el("p", { text: "今天打开到哪一步：" + rec.verifiable }));
+    }
     if (rec.from && rec.relationLabel && rec.to) {
       detail.appendChild(
         el("p", {
@@ -517,7 +600,9 @@
       );
     }
     if (rec.basis) detail.appendChild(el("p", { text: "依据：" + rec.basis }));
-    if (rec.boundary) detail.appendChild(el("p", { text: "边界：" + rec.boundary }));
+    if (rec.boundary) {
+      detail.appendChild(el("p", { className: "boundary-text", text: "边界：" + rec.boundary }));
+    }
     detail.appendChild(el("h4", { text: "来源" }));
     var ul = el("ul", { className: "case-sources" });
     if (!rec.sources.length) {
@@ -535,11 +620,21 @@
           })
         );
       } else {
-        li.textContent = (src.label || "来源") + "（无公开 http(s) 链接）";
+        li.appendChild(
+          document.createTextNode((src.label || "来源") + "（无公开 http(s) 链接）")
+        );
       }
+      if (src.note) li.appendChild(el("p", { className: "source-note", text: src.note }));
       ul.appendChild(li);
     });
     detail.appendChild(ul);
+    if (rec.anchor) {
+      detail.appendChild(
+        el("p", null, [
+          el("a", { href: rec.anchor, text: "打开时间线上的这张卡" })
+        ])
+      );
+    }
     if (rec.relationEdgeId && typeof window.JIAPU_SHOW_RELATION === "function") {
       detail.appendChild(
         el("button", {
@@ -587,6 +682,9 @@
       li.setAttribute("data-number", rec.number || "");
       li.setAttribute("data-relation", rec.relationType || "");
       li.appendChild(el("h3", { text: heading(rec) }));
+      if (rec.originNote) {
+        li.appendChild(el("p", { className: "case-origin", text: rec.originNote }));
+      }
       var who = personLine(rec);
       if (who) li.appendChild(el("p", { className: "hint", text: who }));
       li.appendChild(el("p", { className: "case-claim", text: rec.claim }));
