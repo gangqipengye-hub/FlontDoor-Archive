@@ -147,33 +147,44 @@
       boundary: fields.boundary || "",
       summary: fields.summary || ""
     };
-    rec.hay = [
-      rec.siteName,
-      rec.summary,
-      rec.author,
-      rec.account,
-      rec.workTitle,
-      rec.numberLabel,
-      rec.number,
-      rec.title,
-      rec.claim,
-      rec.status,
-      rec.relationType,
-      rec.relationLabel,
-      rec.from,
-      rec.to,
-      rec.basis,
-      rec.boundary,
-      rec.date
-    ]
-      .concat(
-        rec.sources.map(function (s) {
-          return s.label + " " + s.url;
-        })
-      )
-      .join("\n")
-      .toLowerCase();
+    rec.hay = fold(
+      [
+        rec.siteName,
+        rec.summary,
+        rec.author,
+        rec.account,
+        rec.workTitle,
+        rec.numberLabel,
+        rec.number,
+        rec.title,
+        rec.claim,
+        rec.status,
+        rec.relationType,
+        rec.relationLabel,
+        rec.from,
+        rec.to,
+        rec.basis,
+        rec.boundary,
+        rec.date,
+        fields.searchText || ""
+      ]
+        .concat(
+          rec.sources.map(function (s) {
+            return s.label + " " + s.url;
+          })
+        )
+        .join("\n")
+    );
     return rec;
+  }
+
+  // 只用于比较。展示用的标题仍是原文，包括全角数字。
+  function fold(text) {
+    var value = String(text || "");
+    try {
+      if (typeof value.normalize === "function") value = value.normalize("NFKC");
+    } catch (e) {}
+    return value.toLowerCase();
   }
 
   function addWorks(out) {
@@ -186,6 +197,11 @@
       var notes = []
         .concat(work.notes || [])
         .concat(work.dates && work.dates.queryNote ? [work.dates.queryNote] : []);
+      var searchText = [];
+      (work.evidence || []).forEach(function (ev) {
+        if (!ev) return;
+        searchText.push(ev.title || "", ev.claim || "", ev.source || "");
+      });
       out.push(
         makeRecord({
           id: "work:" + work.id,
@@ -203,7 +219,8 @@
           sources: primary ? [{ label: primary.title, url: primary.source }] : [],
           date: workDate(work),
           boundary: notes.join(" "),
-          summary: seed.site.summary
+          summary: seed.site.summary,
+          searchText: searchText.join("\n")
         })
       );
       (work.evidence || []).forEach(function (ev, idx) {
@@ -367,7 +384,7 @@
 
   function queryHit(rec, query) {
     if (!query) return true;
-    var q = query.trim().toLowerCase();
+    var q = fold(String(query).trim());
     if (!q) return true;
     if (/^\d+$/.test(q)) {
       var n = String(parseInt(q, 10));
@@ -376,14 +393,40 @@
     return rec.hay.indexOf(q) !== -1;
   }
 
+  function matchRank(rec, query) {
+    var q = fold(String(query || "").trim());
+    if (!q) return 1;
+    var title = fold(rec.title || "");
+    var work = fold(rec.workTitle || "");
+    if (/^\d+$/.test(q)) {
+      var head = fold("No." + String(parseInt(q, 10)));
+      if (title.indexOf(head) === 0 && title.indexOf("后续") === -1) return 0;
+      return 1;
+    }
+    if (work && (work === q || work.indexOf(q) === 0)) return 0;
+    if (title === q || title.indexOf(q) === 0) return 0;
+    if (work && work.indexOf(q) !== -1) return 0;
+    if (title.indexOf(q) !== -1) return 1;
+    return 2;
+  }
+
   function filtered() {
     var query = ($("case-query") && $("case-query").value) || "";
     var status = ($("case-status") && $("case-status").value) || "";
     var relation = ($("case-relation") && $("case-relation").value) || "";
-    return records.filter(function (rec) {
-      if (status && rec.status !== status) return false;
-      if (relation && rec.relationType !== relation) return false;
-      return queryHit(rec, query);
+    var hits = [];
+    records.forEach(function (rec, index) {
+      if (status && rec.status !== status) return;
+      if (relation && rec.relationType !== relation) return;
+      if (!queryHit(rec, query)) return;
+      hits.push({ rec: rec, index: index, rank: matchRank(rec, query) });
+    });
+    hits.sort(function (a, b) {
+      if (a.rank !== b.rank) return a.rank - b.rank;
+      return a.index - b.index;
+    });
+    return hits.map(function (item) {
+      return item.rec;
     });
   }
 
