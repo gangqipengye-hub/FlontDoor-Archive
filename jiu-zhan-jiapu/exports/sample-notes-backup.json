@@ -1,0 +1,53 @@
+{
+  "schemaVersion": "0.1.0",
+  "kind": "jiapu-notes-backup",
+  "exportedAt": "2026-12-08T07:30:00.000Z",
+  "timezoneNote": "Asia/Shanghai (UTC+8)；快照时间若来自 Wayback 会另注 UTC。",
+  "containsBuiltins": false,
+  "sites": [
+    {
+      "id": "site-sample-alpha",
+      "name": "验收假卡甲",
+      "summary": "虚构测试卡，不是真实笔记，也不属于内置案例。",
+      "isTestSample": true,
+      "unverified": true,
+      "createdAt": "2026-12-08T01:00:00.000Z",
+      "updatedAt": "2026-12-08T02:15:00.000Z",
+      "evidence": [
+        {
+          "id": "ev-sample-alpha-1",
+          "title": "仮の相互ノート",
+          "claim": "假主张：只为验收字段往返，不证明任何站点。",
+          "status": "留言互教",
+          "source": "https://example.com/fake-notes/alpha",
+          "dateType": "event",
+          "eventDate": "2001-02-03",
+          "snapshotTime": "2006-06-30T00:00:00Z",
+          "queryTime": "2026-12-08T03:00:00+08:00"
+        }
+      ]
+    },
+    {
+      "id": "site-sample-beta",
+      "name": "验收假卡乙",
+      "summary": "第二张虚构卡，用来确认恢复不会只带回一张。",
+      "isTestSample": true,
+      "unverified": true,
+      "createdAt": "2026-12-08T01:10:00.000Z",
+      "updatedAt": "2026-12-08T01:10:00.000Z",
+      "evidence": [
+        {
+          "id": "ev-sample-beta-1",
+          "title": "假目录",
+          "claim": "假主张：只有一条示例来源。",
+          "status": "仅有目录/跳转",
+          "source": "https://example.com/fake-notes/beta",
+          "dateType": "snapshot",
+          "eventDate": null,
+          "snapshotTime": "2004-05-06T07:08:09Z",
+          "queryTime": "2026-12-08T04:00:00+08:00"
+        }
+      ]
+    }
+  ]
+}
