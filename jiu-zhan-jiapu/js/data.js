@@ -40,6 +40,64 @@ window.JIAPU_SEED = {
       ]
     },
     {
+      id: "tl-2006-07-19",
+      dateDisplay: "July 19, 2006",
+      dateType: "event",
+      dateLine:
+        "事件日（博文页面原文，不换算时区）：博文 June 30, 2006；留言 July 18, 2006 13:05、July 19, 2006 03:45、July 19, 2006 22:57、July 22, 2006 13:34、July 22, 2006 15:58。教程存档日：2005-03-07 04:35:05 GMT。样例文件头存档日：2005-03-07 05:38:49 GMT。本轮核验：2026-12-08。",
+      title: "2006-07-19｜MIDIFlick虎の巻：muracchi 问起旧教程",
+      claim:
+        "这是避难所博文下的留言互教，作为 FlontDoor 的社群互助案例：muracchi 问音色补丁和「MIDIFlick虎の巻(違)」，葉月まっつん说明并给出旧教程存档。它不证明旧曲库迁移，也不是新找回的 MIDI。",
+      status: "留言互教",
+      openable: true,
+      whatHappenedThen:
+        "这些留言写在 June 30, 2006 的博文《FlontDoor》下面（Posted by dtm_0714 at 00:20）。日期和时间都按页面原文，不换算时区。\n\n" +
+        "July 18, 2006 13:05，muracchi 问「音色ファイル日本語化パッチもどき」和「MIDIFlick虎の巻(違)」是什么。July 19, 2006 03:45，葉月まっつん说明：音色补丁是把本来用英文写的乐器名改写成日文，只改了 system 文件夹里的 system.ini；虎之卷是博客化之前刊登过的 MIDIFlick 加 MIDI 制作小技集，内容包括ピッチベンドセンス，以及用它做似非エスニック节奏的方法，并写下 http://web.archive.org/web/20050307043505/www.ismusic.ne.jp/dtm714/mf/es2.html 。July 19, 2006 22:57，muracchi 回复：自己先在 Flick 里听音色，再靠直觉作曲；对照样例读了虎之卷，并写道「凄く参考になりました☆」；又说「ピッチベンドセンス」没有写在 Flick 的手册里。July 22, 2006 13:34，葉月まっつん写道 MIDIFlick 没有对应「エクスクルーシブメッセージ」，并在留言里放了另一个网址。July 22, 2006 15:58，muracchi 留下「参考にさせていただきます」。\n\n" +
+        "同页还有 August 18, 2006 的两条留言（fiona 说トラの巻亲切，葉月まっつん道谢）。那两条不并进这次互教的主张。July 22 留言里的另一个网址，本轮没有打开。",
+      whatVerifiableNow:
+        "三份材料分开核，本轮核验日 2026-12-08。留言已读，事件日按页面原文。教程正文本轮已打开，存档日 2005-03-07 04:35:05 GMT。样例只核到文件头 MFLK; 与 Version=MIDIFlick  Ver 2.06，未运行、未播放，存档日 2005-03-07 05:38:49 GMT。插图 im/es2.jpg 同一捕获 HTTP 404，不升格。各来源的说明与上面的日期是同一套，不另作一套。",
+      canProve:
+        "能证明的只有：使用者在这篇博文的留言里互相教 MIDIFlick 怎么用。教的内容包括英文乐器名被改写成日文的补丁是什么、旧教程的存档地址，以及 muracchi 自称先听音色再靠直觉作曲，并称对照样例读过教程后觉得有帮助。",
+      cannotProve: [
+        "不证明旧曲库迁移，也不证明避难所作品集已经打包。不能把这张卡画成站点继承或曲库迁移。",
+        "不是新找回的 MIDI。样例只核到文件头；本页不托管它，也不给 No.153、No.178 改状态。",
+        "不证明今天可以按 2006 年的说法播放或听音色。自述停留在留言当天。文件头未运行、未播放。",
+        "不证明音色补丁文件今天还能下载。留言只描述它改写了乐器名、动过 system.ini。",
+        "不证明 July 22, 2006 13:34 留言里的另一个网址今天打得开。这次没有打开它。",
+        "插图 im/es2.jpg 本轮返回 404，不能当成已经看到图。"
+      ],
+      sources: [
+        {
+          role: "留言",
+          label: "livedoor 博文《FlontDoor》留言（文章页全文）",
+          url: "http://blog.livedoor.jp/dtm_0714/archives/50517192.html",
+          note:
+            "本轮核验 2026-12-08：文章页直接打开，页面写 Comments(7)，七条留言都在正文里。日期是页面原文的事件日（July 18 / 19 / 22, 2006，以及博文 June 30, 2006），不是存档日。"
+        },
+        {
+          role: "教程存档",
+          label: "本轮打开的 id_ 捕获（Shift-JIS 正文）",
+          url: "https://web.archive.org/web/20050307043505id_/http://www.ismusic.ne.jp/dtm714/mf/es2.html",
+          note:
+            "本轮核验 2026-12-08：HTTP 200，1920 字节，Shift-JIS。页标题「葉月隊分隊MIDI科→MIDIFlick」。正文从「やってきました4回目です」写起，讲用ピッチベンドセンス做铜锣式エスニック节奏，并有指向 flk/es.flk 的相对链接。存档日取响应头 memento-datetime：2005-03-07 04:35:05 GMT。插图相对路径 im/es2.jpg，同一捕获 HTTP 404，不升格。"
+        },
+        {
+          role: "教程存档",
+          label: "留言里写出的 Wayback 地址",
+          url: "http://web.archive.org/web/20050307043505/www.ismusic.ne.jp/dtm714/mf/es2.html",
+          note:
+            "July 19, 2006 03:45 留言原文写出的地址。本轮 HTTP 200，带 Wayback 外壳。正文核对以 id_ 原始页为准。存档时刻与 id_ 捕获同为 2005-03-07 04:35:05 GMT。"
+        },
+        {
+          role: "样例文件头",
+          label: "es.flk 文件头（未播放，未收入档案）",
+          url: "https://web.archive.org/web/20050307053849/http://www.ismusic.ne.jp/dtm714/mf/flk/es.flk",
+          note:
+            "本轮核验 2026-12-08：HTTP 200。只读到开头 MFLK; 与 Version=MIDIFlick  Ver 2.06。未运行、未播放，未收入本档案。存档日取响应头 memento-datetime：2005-03-07 05:38:49 GMT。这不是新找回的 MIDI。"
+        }
+      ]
+    },
+    {
       id: "tl-2006-07-29",
       dateDisplay: "2006-07-29",
       dateType: "event",
@@ -219,6 +277,10 @@ window.JIAPU_SEED = {
     { id: "查询受阻", meaning: "合法公开查询被拒绝或受限（如 401）；不能写成「确定没有」。" },
     { id: "尚未证实", meaning: "主张提出过，但缺少可复查的正文或文件。" },
     { id: "当年公告", meaning: "当年公开说过；证明的是公告本身，不等于现在仍可下载或复验。" },
-    { id: "使用迹象", meaning: "运维/使用讨论侧面说明系统曾被用过；不等于已复验成功。" }
+    { id: "使用迹象", meaning: "运维/使用讨论侧面说明系统曾被用过；不等于已复验成功。" },
+    {
+      id: "留言互教",
+      meaning: "留言正文已读到互相教用法。不是文件核验，不是曲库迁移，也不是新找回的 MIDI。"
+    }
   ]
 };
