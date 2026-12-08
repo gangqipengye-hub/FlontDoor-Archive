@@ -74,8 +74,8 @@
       <section id="graph-section" aria-labelledby="graph-title">
         <h2 id="graph-title">证据关系图</h2>
         <p class="section-lead">
-          三个地点只保留已有来源能撑住的连线。点一条线，旁边打开证据卡。窄屏改成同一批关系的列表。
-          上传器公告和使用迹象不会画成「旧曲库已迁移」。
+          已证实的连线分成三组，来源不混用：建站动机只用 2006-06-30 博文；GeoCities 入口只用 mixi 公告；上传器装机和两次使用迹象按日期单列，终点是作品上传器。
+          图下面的列表写出同一批连线。不看图也能读。未证实的事只写在边界里，没有箭头。
         </p>
         <div class="graph-layout">
           <div class="graph-board" id="graph-board"></div>
@@ -83,6 +83,15 @@
             <p>点一条关系，或点一个地点。</p>
           </article>
         </div>
+        <div class="graph-relations">
+          <h3 id="graph-lines-title">已证实连线（不看图也能读）</h3>
+          <ol id="graph-relation-list" aria-labelledby="graph-lines-title"></ol>
+          <p class="hint">
+            同一张对照表写在
+            <a href="RELATION-SOURCES.md">RELATION-SOURCES.md</a>。
+          </p>
+        </div>
+        <div id="graph-boundary"></div>
       </section>
 
       <section id="works-section" aria-labelledby="works-title">

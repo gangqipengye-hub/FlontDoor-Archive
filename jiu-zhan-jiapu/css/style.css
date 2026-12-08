@@ -796,8 +796,30 @@ pre.export-preview {
 .graph-board {
   display: flex;
   flex-direction: column;
-  gap: 0.55rem;
+  gap: 0.75rem;
   min-width: 0;
+}
+
+.graph-row {
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+  min-width: 0;
+}
+
+.graph-row-label {
+  margin: 0;
+  color: var(--muted);
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+}
+
+.graph-row-anchor {
+  margin: 0;
+  color: var(--muted);
+  font-size: 0.86rem;
+  align-self: start;
 }
 
 .graph-node,
@@ -916,36 +938,58 @@ pre.export-preview {
   margin-top: 0;
 }
 
+.graph-relations {
+  min-width: 0;
+}
+
+.graph-relations h3,
+.graph-boundary h3 {
+  margin: 0 0 0.35rem;
+  font-size: 1.05rem;
+}
+
+.graph-relation-list {
+  margin: 0;
+  padding-left: 1.2rem;
+}
+
+.graph-relation-list li {
+  margin: 0.4rem 0;
+}
+
+.graph-boundary {
+  margin: 0;
+  padding: 0.75rem 0.9rem;
+  background: var(--warn-bg);
+  color: var(--ink);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  min-width: 0;
+}
+
+.graph-boundary ul {
+  margin: 0;
+  padding-left: 1.15rem;
+}
+
+.graph-boundary li {
+  margin: 0.3rem 0;
+}
+
 @media (min-width: 860px) {
   .graph-layout {
     grid-template-columns: minmax(0, 1.35fr) minmax(0, 0.9fr);
     align-items: start;
   }
 
-  .graph-board {
+  .graph-row {
     display: grid;
-    grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr) minmax(0, 1fr);
-    grid-template-areas:
-      "fd edges bbs"
-      "geo geo geo";
+    grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.2fr) minmax(0, 0.95fr);
     gap: 0.7rem;
     align-items: stretch;
   }
 
-  .graph-board > .graph-node:nth-child(1) {
-    grid-area: fd;
-  }
-
-  .graph-edges {
-    grid-area: edges;
-    justify-content: center;
-  }
-
-  .graph-board > .graph-node:nth-child(3) {
-    grid-area: bbs;
-  }
-
-  .graph-node-aside {
-    grid-area: geo;
+  .graph-row-label {
+    grid-column: 1 / -1;
   }
 }
