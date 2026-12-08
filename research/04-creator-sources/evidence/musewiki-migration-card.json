@@ -1,0 +1,50 @@
+{
+  "schemaVersion": "0.1.0",
+  "exportedAt": "2026-12-08T04:44:30.837Z",
+  "timezoneNote": "Asia/Shanghai (UTC+8)；事件日按站方自述；本卡未另记 Wayback 捕获时间。",
+  "kind": "custom-site",
+  "site": {
+    "id": "site-musewiki-20261208",
+    "name": "MuseWiki",
+    "summary": "日本 Muse 软体社群 Wiki。站方把 2021-12-05 域名／URL 变更与 2026-05-04 服务器 OS 迁移分开公告；与 FlontDoor 无继承关系。站点延续不等于全部页面和曲目原样迁入。",
+    "isTestSample": false,
+    "unverified": false,
+    "createdAt": "2026-12-08T04:44:00.000Z",
+    "updatedAt": "2026-12-08T04:44:00.000Z"
+  },
+  "evidence": [
+    {
+      "id": "ev-musewiki-url-2021-12-05",
+      "title": "URL変更(2021/12/05)",
+      "claim": "站方公告：因お名前.COM DDNS 将结束，改用 CNAME 并迁移到 https://www.musewiki.net/MuseWiki/；同时 DNS 迁至 Azure DNS。",
+      "status": "当年公告",
+      "source": "https://www.musewiki.net/MuseWiki/",
+      "dateType": "event",
+      "eventDate": "2021-12-05",
+      "snapshotTime": null,
+      "queryTime": "2026-12-08 Asia/Shanghai；FrontPage お知らせ正文可读"
+    },
+    {
+      "id": "ev-musewiki-server-2026-05-04",
+      "title": "サーバー移行(2026/5/4)",
+      "claim": "站方公告：服务器 OS 从 Windows Server 2016 迁移到 Windows Server 2025。与 2021 域名变更是不同事件。",
+      "status": "当年公告",
+      "source": "https://www.musewiki.net/MuseWiki/",
+      "dateType": "event",
+      "eventDate": "2026-05-04",
+      "snapshotTime": null,
+      "queryTime": "2026-12-08 Asia/Shanghai；FrontPage お知らせ正文可读"
+    },
+    {
+      "id": "ev-musewiki-kato-side",
+      "title": "Muse 项目公开活动页（旁证）",
+      "claim": "https://kato.chobi.net/muse/ 仍可打开，介绍 Muse 软体与试听；可核对项目后续公开活动，不能证明 Wiki 全部页面／曲目原样迁入。",
+      "status": "尚未证实",
+      "source": "https://kato.chobi.net/muse/",
+      "dateType": "query",
+      "eventDate": null,
+      "snapshotTime": null,
+      "queryTime": "2026-12-08 Asia/Shanghai；公开页可读"
+    }
+  ]
+}
