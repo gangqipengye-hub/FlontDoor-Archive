@@ -20,10 +20,11 @@
           <small>V0.2 · schema <span id="schema-version">0.1.0</span>（兼容 V0.1 导出）</small>
         </a>
         <nav class="toc" aria-label="本页导航">
+          <a href="#cases-section">浏览案例</a>
+          <a href="#builder-section">建自己的卡</a>
           <a href="#timeline-section">站史时间线</a>
           <a href="#graph-section">证据关系</a>
           <a href="#works-section">曲目对照</a>
-          <a href="#builder-section">新建旧站</a>
           <a href="#import-section">导入 JSON</a>
           <a href="#open-questions">仍缺证据</a>
         </nav>
@@ -42,6 +43,10 @@
             Asia/Shanghai (UTC+8)。页面纯静态，可离线打开；自定义卡只保存在本机浏览器。
             V0.2 支持把另一台设备导出的 JSON 安全导入（预览后再确认，不会自动覆盖）。
           </p>
+          <nav class="btn-row entry-row" aria-label="首页入口">
+            <a class="btn" href="#cases-section">浏览案例</a>
+            <a class="btn secondary" href="#builder-section">建自己的卡</a>
+          </nav>
           <div class="close-box" id="official-close"></div>
           <div class="btn-row" style="margin-top: 0.85rem">
             <button type="button" class="secondary" id="export-seed-md">
@@ -62,6 +67,43 @@
         <ul class="legend" id="status-legend"></ul>
       </section>
 
+      <section id="cases-section" aria-labelledby="cases-title">
+        <h2 id="cases-title">浏览案例</h2>
+        <p class="section-lead">
+          在本机索引里按站名、作者、作品或编号查找。搜索不联网。同名的多条会并列，写上站点和编号，不会并成一条。
+          没导入时也会载入 MuseWiki 和 yoa 两张只读示例；之后新建或导入的卡进同一份索引，不按固定站名写死。
+        </p>
+        <form id="case-filter" class="case-filters" role="search">
+          <div class="field">
+            <label for="case-query">搜索站名、作者、作品或编号</label>
+            <input id="case-query" name="case-query" type="search" autocomplete="off" />
+          </div>
+          <div class="field">
+            <label for="case-status">证据状态</label>
+            <select id="case-status" name="case-status">
+              <option value="">全部状态</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="case-relation">关系类型</label>
+            <select id="case-relation" name="case-relation">
+              <option value="">全部关系</option>
+            </select>
+          </div>
+          <div class="field case-clear-field">
+            <button type="button" class="secondary" id="case-clear">清空筛选</button>
+          </div>
+        </form>
+        <p id="case-count" role="status">正在整理索引。</p>
+        <p id="case-empty" class="empty" hidden>没有符合条件的案例。可清空筛选后再试。</p>
+        <div class="case-layout">
+          <ul id="case-list" class="case-list" aria-label="案例结果"></ul>
+          <article id="case-detail" class="case-detail">
+            <p>点一条案例，查看主张、核验状态和来源。</p>
+          </article>
+        </div>
+      </section>
+
       <section id="timeline-section" aria-labelledby="timeline-title">
         <h2 id="timeline-title">站史时间线</h2>
         <p class="section-lead">
@@ -72,24 +114,30 @@
       </section>
 
       <section id="graph-section" aria-labelledby="graph-title">
-        <h2 id="graph-title">证据关系图</h2>
+        <h2 id="graph-title">证据关系</h2>
         <p class="section-lead">
-          已证实的连线分成三组，来源不混用：建站动机只用 2006-06-30 博文；GeoCities 入口只用 mixi 公告；上传器装机和两次使用迹象按日期单列，终点是作品上传器。
-          图下面的列表写出同一批连线。不看图也能读。未证实的事只写在边界里，没有箭头。
+          先读列表。点一条关系，或点「另建避难所」「同站换域」「后续发行」，详情写出起点、关系、终点、依据、日期和边界。
+          另建避难所沿用已经分开的建站动机和 GeoCities 入口，不新画箭头。上传器仍单独落在作品上传器，不跟曲库或调音软件混成一个节点。
+          窄屏默认收起关系图。
         </p>
-        <div class="graph-layout">
-          <div class="graph-board" id="graph-board"></div>
-          <article class="graph-card" id="graph-card" aria-live="polite">
-            <p>点一条关系，或点一个地点。</p>
-          </article>
-        </div>
+        <div class="relation-tags" id="relation-tags" role="group" aria-label="关系标签"></div>
         <div class="graph-relations">
           <h3 id="graph-lines-title">已证实连线（不看图也能读）</h3>
-          <ol id="graph-relation-list" aria-labelledby="graph-lines-title"></ol>
+          <ol id="graph-relation-list" class="graph-relation-list" aria-labelledby="graph-lines-title"></ol>
           <p class="hint">
             同一张对照表写在
             <a href="RELATION-SOURCES.md">RELATION-SOURCES.md</a>。
           </p>
+        </div>
+        <p id="graph-live" class="sr-only" aria-live="polite"></p>
+        <div class="graph-layout">
+          <article class="graph-card" id="graph-card">
+            <p>点一条关系，或点一个地点。</p>
+          </article>
+          <details class="graph-visual" id="graph-visual">
+            <summary>关系图（窄屏默认收起）</summary>
+            <div class="graph-board" id="graph-board"></div>
+          </details>
         </div>
         <div id="graph-boundary"></div>
       </section>
@@ -116,6 +164,7 @@
           在旧版或本机导出 JSON 后，可在此选择文件 → 预览 → 确认写入。
           确认前不会改动本机已有记录。同 ID 且内容相同会跳过；同 ID 但内容不同默认保留本机版，你可显式勾选「另存为副本」。
           内置 FlontDoor 种子只读，不会因导入变成重复卡。换目录或换设备后，请用 JSON 迁移（file:// 的 localStorage 按来源隔离）。
+          可导入示例：<code>exports/musewiki-migration-card.json</code>、<code>exports/yoa-two-works-lineage.json</code>。再导入别的站也会进「浏览案例」。
         </p>
         <div class="panel">
           <div class="field">
@@ -195,7 +244,9 @@
     <div id="toast" class="toast" role="status" aria-live="polite"></div>
 
     <script src="js/data.js"></script>
+    <script src="js/examples.js"></script>
     <script src="js/app.js"></script>
     <script src="js/graph.js"></script>
+    <script src="js/case-index.js"></script>
   </body>
 </html>

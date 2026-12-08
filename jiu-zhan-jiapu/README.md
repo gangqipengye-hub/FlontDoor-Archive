@@ -29,9 +29,11 @@ schemaVersion 仍为 **0.1.0**（导出兼容 V0.1）；应用版本号为 V0.2�
 ## 页面能做什么
 
 1. 阅读站史时间线，点开来源。
-2. 并排对照 No.153（已验证文件）与 No.178（仅有目录/跳转 + 查询受阻）。
-3. 新建其他旧站的卡 → 添加证据 → 刷新后仍在 → 导出 Markdown / JSON。
-4. **导入**另一台设备导出的 custom-site JSON（选文件 → 预览 → 确认）。
+2. **浏览案例**：本机搜索站名、作者、作品、编号，并按证据状态或关系类型筛选。同名不合并。
+3. 并排对照 No.153（已验证文件）与 No.178（仅有目录/跳转 + 查询受阻）。
+4. 点「另建避难所」「同站换域」「后续发行」，或点关系列表里的一行，查看起点、关系、终点、依据、日期和边界。窄屏先看列表。
+5. **建自己的卡** → 添加证据 → 刷新后仍在 → 导出 Markdown / JSON。新卡会进同一份索引。
+6. **导入**另一台设备导出的 custom-site JSON（选文件 → 预览 → 确认）。
 
 ## 目录
 
@@ -41,9 +43,13 @@ schemaVersion 仍为 **0.1.0**（导出兼容 V0.1）；应用版本号为 V0.2�
 | `css/style.css` | 样式 |
 | `js/data.js` | FlontDoor 种子数据（只读） |
 | `js/app.js` | 渲染、建卡、导入 |
-| `js/graph.js` | 证据关系图（只读，不改 schemaVersion） |
+| `js/graph.js` | 证据关系列表、详情和关系图（只读，不改 schemaVersion） |
+| `js/examples.js` | MuseWiki、yoa 只读示例（供离线索引；不请求网络） |
+| `js/case-index.js` | 跨站案例索引。也收录本机新建或导入的卡 |
 | `RELATION-SOURCES.md` | 已证实连线与出处对照；未证实事项没有箭头 |
 | `exports/haishi-midi-test.json` | V0.1 真实导出样本（导入自测用） |
+| `exports/musewiki-migration-card.json` | MuseWiki 迁址示例，schemaVersion 0.1.0，可导入 |
+| `exports/yoa-two-works-lineage.json` | yoa / ewyn 的 No.3868、No.3902 与后续发行示例，可导入 |
 | `TEST-RESULTS-v0.2.md` | V0.2 验收记录 |
 
 ## 安全与边界

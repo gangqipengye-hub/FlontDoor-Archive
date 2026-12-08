@@ -102,8 +102,13 @@
     }
   }
 
+  function notifySitesChanged() {
+    document.dispatchEvent(new CustomEvent("jiapu-sites-changed"));
+  }
+
   function saveCustomSites() {
     localStorage.setItem(STORAGE_KEY, JSON.stringify(state.customSites));
+    notifySitesChanged();
   }
 
   // 导入确认不能把读失败或损坏档案当成空列表。
@@ -1342,6 +1347,7 @@
     renderSiteList();
     renderEvidenceTable();
     toast("导入完成：「" + toSave.name + "」");
+    notifySitesChanged();
     clearImportUi("导入完成。可继续编辑或再导入。");
   }
 

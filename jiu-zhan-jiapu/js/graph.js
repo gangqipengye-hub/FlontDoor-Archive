@@ -3,6 +3,7 @@
  * 已证实连线与 jiu-zhan-jiapu/RELATION-SOURCES.md 同一批。
  * 建站动机只用来源博文；GeoCities 入口只用来源 mixi 公告。
  * 「不是旧曲库迁移」和未证实事项只出现在 can/cannot 与边界，不做箭头终点。
+ * 列表在图之前就能读；窄屏默认不展开图。
  */
 (function () {
   "use strict";
@@ -24,6 +25,14 @@
     url: "https://jbbs.shitaraba.net/bbs/read.cgi/music/17197/1173615029/"
   };
   var GEO_URL = "http://music.geocities.jp/xhqjs083/flont_door/";
+  var MUSE = "https://www.musewiki.net/MuseWiki/";
+  var BOOTH_2023 = "https://booth.pm/ja/items/4721179";
+  var BOOTH_2025 = "https://booth.pm/ja/items/7441917";
+  var AUTHOR_2025 = "https://raymaykikou.com/works/bwcd2502.html";
+  var CATALOGUE =
+    "https://web.archive.org/web/20051109031203id_/http://www.rukaf.net/flontdoor/lib.cgi?action=filelist_order";
+  var USERLIST =
+    "https://web.archive.org/web/20051227105439id_/http://www.rukaf.net:80/flontdoor/lib.cgi?action=userlist";
 
   var nodes = [
     {
@@ -35,6 +44,9 @@
         "No.178 目录与跳转已核实，本体未取得"
       ],
       date: "No.153 快照 2002-10-31 01:04:22 UTC；No.178 作品页 2002-11-21，getfile 跳转 2002-07-24/25",
+      status: "仅有目录/跳转",
+      accessNote:
+        "No.153 是已验证文件。No.178 只存目录或跳转；私有 ARC 那一条是访问受阻。点这个节点不会把 No.178 升格。",
       sources: [
         {
           label: "Wayback：No.153 kanashii.mid",
@@ -58,6 +70,8 @@
       name: "したらば避难所掲示板",
       marks: ["掲示板本体：jbbs.shitaraba.net/music/17197"],
       date: "装机 2006-07-29；使用迹象 2006-12-09、2006-12-29；FLKEDIT 公告 2007-03-11",
+      status: "当年公告",
+      accessNote: "正文可读。掲示板正文可核对；2007-03-11 那条是 FLKEDIT，不是上传器。",
       sources: [
         {
           label: "避難所作品集作成について",
@@ -74,6 +88,8 @@
       name: "mixi 公告",
       marks: ["只支撑 GeoCities 入口", "不与 2006-06-30 博文混用"],
       date: "2006-07-29 22:13",
+      status: "当年公告",
+      accessNote: "正文可读。这篇公告只支撑入口边。",
       sources: [MIXI],
       can: "公告写避难所已经建好，并在正文给出入口 " + GEO_URL + " 。详情另指向避难所掲示板。同篇还在征求作品上传器的意见。",
       cannot: "这篇不是 2006-06-30 的建站博文。征求意见那一句不能覆盖掲示板上的装机公告，也不能当成已经复验上传成功。"
@@ -84,6 +100,8 @@
       name: "GeoCities 避难所",
       marks: ["入口：" + GEO_URL],
       date: "入口公告 2006-07-29",
+      status: "当年公告",
+      accessNote: "正文可读。入口地址来自 mixi 公告正文。",
       sources: [MIXI],
       can: "mixi 公告在「FlontDoor避難所を作成しました」之后写出这个地址。入口只由这条公告支撑。",
       cannot: "2006-06-30 博文不是本节点的来源。这个地址不能证明旧曲库已迁入，也不能证明作品集已打包发布。留言里别人自己的 geocities.jp 页面不是这个避难所。"
@@ -94,6 +112,8 @@
       name: "作品上传器",
       marks: ["装机 2006-07-29", "使用迹象 2006-12-09、2006-12-29"],
       date: "2006-07-29；2006-12-09；2006-12-29",
+      status: "使用迹象",
+      accessNote: "正文可读。讨论可核对；不是复验上传成功，也不是曲库节点。",
       sources: [
         {
           label: "装机：7 月 29 日第 4 条",
@@ -110,6 +130,131 @@
       ],
       can: "7 月 29 日管理者写安装和测试大致完成。12 月 9 日有人说超过 30 件会删掉旧作。12 月 29 日建站者说分页本应增加却没有。",
       cannot: "不是旧曲库迁移。当时的保存服务器写成 infoseek。没有复验上传成功，也没有作品集打包发布的证据。"
+    },
+    {
+      id: "mw-from",
+      kind: "node",
+      name: "MuseWiki 原 URL（お名前.COM DDNS）",
+      marks: ["站方自述将离开这份 DDNS", "本卡未另取旧域名快照"],
+      date: "公告日 2021-12-05",
+      status: "当年公告",
+      accessNote: "正文可读的是迁入后的 FrontPage，不是旧域名快照。起点不写成某个未核验的旧主机名。",
+      sources: [
+        {
+          label: "MuseWiki FrontPage「URL変更(2021/12/05)」",
+          url: MUSE
+        }
+      ],
+      can: "站方写お名前.COM 的 DDNS 将结束，因此改用 CNAME，并把 DNS 迁到 Azure DNS。",
+      cannot: "本卡没有旧域名的 Wayback 捕获时间。举例里的旧主机名不能当成已经核验的地址。这个节点不是 FlontDoor，也不是曲库。"
+    },
+    {
+      id: "mw-to",
+      kind: "node",
+      name: "MuseWiki（musewiki.net）",
+      marks: [MUSE],
+      date: "迁入公告 2021-12-05",
+      status: "当年公告",
+      accessNote: "正文可读。2026-12-08 打开的是 FrontPage お知らせ。",
+      sources: [
+        {
+          label: "MuseWiki FrontPage",
+          url: MUSE
+        }
+      ],
+      can: "公告写出迁入地址 https://www.musewiki.net/MuseWiki/ 。",
+      cannot: "站点还在，不等于全部页面和曲目原样迁入。与 2026-05-04 的服务器 OS 迁移不是同一件事。与 FlontDoor 无继承关系。"
+    },
+    {
+      id: "mw-os-from",
+      kind: "node",
+      name: "MuseWiki 服务器（Windows Server 2016）",
+      marks: ["只表示 OS 迁移的起点"],
+      date: "公告日 2026-05-04",
+      status: "当年公告",
+      accessNote: "正文可读。这是服务器 OS，不是域名，也不是曲库。",
+      sources: [
+        {
+          label: "MuseWiki FrontPage「サーバー移行(2026/5/4)」",
+          url: MUSE
+        }
+      ],
+      can: "站方写服务器 OS 从 Windows Server 2016 迁出。",
+      cannot: "不是 2021-12-05 的换域。不是内容迁移，与 FlontDoor 或避难所无关。"
+    },
+    {
+      id: "mw-os-to",
+      kind: "node",
+      name: "Windows Server 2025",
+      marks: ["OS 迁移终点", "不是曲库节点"],
+      date: "2026-05-04",
+      status: "当年公告",
+      accessNote: "正文可读。证明的是 OS 公告，不是文件迁移。",
+      sources: [
+        {
+          label: "MuseWiki FrontPage「サーバー移行(2026/5/4)」",
+          url: MUSE
+        }
+      ],
+      can: "公告写已经迁到 Windows Server 2025。",
+      cannot: "不能并进「同站换域」。不能当成 MIDI 或 Wiki 页面打包迁移。"
+    },
+    {
+      id: "yoa-3868",
+      kind: "node",
+      name: "No.3868《Cloudy Window》",
+      marks: ["曲目条目", "署名 yoa", "账号 ewyn", "原 MIDI 未取得"],
+      date: "曲库快照 2005-11-09 03:12:03 UTC",
+      status: "仅有目录/跳转",
+      accessNote: "只存目录或跳转。不是曲库整体，不是上传器，也不是调音软件。",
+      sources: [
+        { label: "2005-11-09 曲库快照", url: CATALOGUE },
+        { label: "作者目录：ewyn / yoa", url: USERLIST }
+      ],
+      can: "曲库快照有这一条，署名 yoa。作者目录把显示名 yoa 记在账号 ewyn 下。",
+      cannot: "没有取得原 MIDI。既有回放里 getfile 跳到 cloudy.mid 后为 404。不能从这个节点画出「曲库已迁移」。"
+    },
+    {
+      id: "yoa-3902",
+      kind: "node",
+      name: "No.3902《週休５日》",
+      marks: ["曲目条目", "署名 yoa", "账号 ewyn", "原 MIDI 未取得"],
+      date: "曲库快照 2005-11-09 03:12:03 UTC",
+      status: "仅有目录/跳转",
+      accessNote: "只存目录或跳转。与 No.3868 分开，不并成一个节点。",
+      sources: [
+        { label: "2005-11-09 曲库快照", url: CATALOGUE },
+        { label: "作者目录：ewyn / yoa", url: USERLIST }
+      ],
+      can: "曲库快照有这一条，署名 yoa。作者目录把显示名 yoa 记在账号 ewyn 下。",
+      cannot: "原 MIDI 未定位，本卡没有取得文件。不能并进 No.3868，也不能画成曲库整体。"
+    },
+    {
+      id: "yoa-2023",
+      kind: "node",
+      name: "《曇雲》CD 限定附加曲",
+      marks: ["2023-04-29", "BWCD-2301", "不是上传器或调音软件"],
+      date: "商品公開日時 2023年4月29日 10時19分",
+      status: "当年公告",
+      accessNote: "正文可读。公开页可核对曲目行；未验证播放。",
+      sources: [{ label: "BOOTH《曇雲》", url: BOOTH_2023 }],
+      can: "这一页把两首分别列为 CD 限定附加曲第 9 首和第 11 首。两首仍是两条边，不是一个曲目节点。",
+      cannot: "不能推出与原 MIDI 是同一音源。致谢点了 FlontDoor / MIDIFlick 和 FlontDoor避難所，没有点编号。这个节点不是作品上传器，也不是 FLKEDIT。"
+    },
+    {
+      id: "yoa-2025",
+      kind: "node",
+      name: "《夜明けを探す旅の追想曲》",
+      marks: ["2025-10-26", "BWCD-2502", "不是曲库节点"],
+      date: "商品公開日時 2025年10月26日 19時14分",
+      status: "当年公告",
+      accessNote: "正文可读。作者曲目页与 BOOTH 商品页都打开过；未验证播放。",
+      sources: [
+        { label: "作者曲目页 bwcd2502", url: AUTHOR_2025 },
+        { label: "BOOTH 7441917", url: BOOTH_2025 }
+      ],
+      can: "两首进入第 1 幕正式曲序，曲名和逐曲署名与 2023 年不同，所以各用各的边。",
+      cannot: "未做音频比对。这一页未见 FlontDoor 致谢。不能把调音软件、上传器或整份曲库画成终点。"
     }
   ];
 
@@ -118,10 +263,14 @@
       id: "why",
       kind: "edge",
       group: "motive",
+      relationType: "另建避难所",
+      siteName: "FlontDoor",
       label: "建站动机",
       from: "FlontDoor 原站",
       to: "したらば避难所掲示板",
       date: "2006-06-30",
+      status: "当年公告",
+      accessNote: "正文可读。证明的是博文里的建站动机，不是入口地址，也不是曲库迁移。",
       line: "原站打不开之后，建站者开设避难所，请人到掲示板留言。",
       sources: [BLOG],
       can: "博文说明原站当时已经打不开。建站者开设避难所，是因为不想让用户散掉，而且认为联络不上原站管理者。他请看到文章的人去避难所掲示板写点什么。这只说明避难所为何成立。",
@@ -131,10 +280,14 @@
       id: "entrance",
       kind: "edge",
       group: "entrance",
+      relationType: "另建避难所",
+      siteName: "FlontDoor",
       label: "GeoCities 入口",
       from: "mixi 公告",
       to: "GeoCities 避难所",
       date: "2006-07-29",
+      status: "当年公告",
+      accessNote: "正文可读。入口只用这篇 mixi 公告，不把博文算进来。",
       line: "公告给出入口 " + GEO_URL + " 。",
       sources: [MIXI],
       can: "2006-07-29 的 mixi 公告写避难所已经建好，正文链接就是 " + GEO_URL + " 。这条边只用这篇公告。",
@@ -144,10 +297,14 @@
       id: "upload",
       kind: "edge",
       group: "uploader",
+      relationType: "上传器装机",
+      siteName: "FlontDoor",
       label: "上传器装机",
       from: "したらば避难所掲示板",
       to: "作品上传器",
       date: "2006-07-29",
+      status: "当年公告",
+      accessNote: "正文可读。终点是作品上传器，不是曲库，也不是 FLKEDIT。",
       line: "管理者写「アップローダーの設置とテストがだいたい完了しました」。",
       sources: [
         {
@@ -162,10 +319,14 @@
       id: "use-cap",
       kind: "edge",
       group: "uploader",
+      relationType: "使用迹象",
+      siteName: "FlontDoor",
       label: "使用迹象",
       from: "したらば避难所掲示板",
       to: "作品上传器",
       date: "2006-12-09",
+      status: "使用迹象",
+      accessNote: "正文可读。这是使用迹象，不是复验上传成功。",
       line: "发言称超过 30 件作品会删掉旧作。",
       sources: [
         {
@@ -180,10 +341,14 @@
       id: "use-page",
       kind: "edge",
       group: "uploader",
+      relationType: "使用迹象",
+      siteName: "FlontDoor",
       label: "使用迹象",
       from: "したらば避难所掲示板",
       to: "作品上传器",
       date: "2006-12-29",
+      status: "使用迹象",
+      accessNote: "正文可读。这是另一条使用迹象，不并进 12 月 9 日那条。",
       line: "建站者说分页本应增加却没有。",
       sources: [
         {
@@ -193,6 +358,167 @@
       ],
       can: "葉月まっつん在 2006-12-29 写，分页本应增加却没有，并说要再改。这是另一条使用迹象。",
       cannot: "不是旧曲库迁移。这不是复验上传成功，也不是作品集打包发布。"
+    },
+    {
+      id: "musewiki-domain",
+      kind: "edge",
+      group: "rename",
+      relationType: "同站换域",
+      siteName: "MuseWiki",
+      label: "同站换域",
+      from: "MuseWiki 原 URL（お名前.COM DDNS）",
+      to: "MuseWiki（musewiki.net）",
+      date: "2021-12-05",
+      status: "当年公告",
+      accessNote: "正文可读。FrontPage「URL変更(2021/12/05)」可以对照。没有旧域名快照。",
+      line: "站方写 DDNS 将结束，改用 CNAME，迁到 musewiki.net，并把 DNS 改到 Azure DNS。",
+      sources: [
+        {
+          label: "MuseWiki FrontPage「URL変更(2021/12/05)」",
+          url: MUSE
+        }
+      ],
+      can: "2021-12-05 的公告把迁入地址写成 https://www.musewiki.net/MuseWiki/ 。这只说明站方自述换了域名和 URL。",
+      cannot: "不是 2026-05-04 的服务器 OS 迁移。不是曲库或 MIDI 打包迁移。与 FlontDoor 无继承关系。站点延续不等于全部页面和曲目原样迁入。本卡未另取旧域名快照，不把未核验的旧主机名写成起点。"
+    },
+    {
+      id: "musewiki-os",
+      kind: "edge",
+      group: "ops",
+      relationType: "后续运维（非曲库迁移）",
+      siteName: "MuseWiki",
+      label: "后续运维",
+      from: "MuseWiki 服务器（Windows Server 2016）",
+      to: "Windows Server 2025",
+      date: "2026-05-04",
+      status: "当年公告",
+      accessNote: "正文可读。这是 OS 公告，不并进同站换域。",
+      line: "站方写服务器 OS 从 Windows Server 2016 迁到 Windows Server 2025。",
+      sources: [
+        {
+          label: "MuseWiki FrontPage「サーバー移行(2026/5/4)」",
+          url: MUSE
+        }
+      ],
+      can: "2026-05-04 的公告只写了操作系统更换。",
+      cannot: "不是 2021-12-05 的换域，也不是内容迁移。与 FlontDoor、避难所、上传器无关。没有箭头指向曲库。"
+    },
+    {
+      id: "yoa-3868-2023",
+      kind: "edge",
+      group: "release",
+      relationType: "后续发行",
+      siteName: "yoa（账号 ewyn）",
+      author: "yoa",
+      account: "ewyn",
+      workTitle: "Cloudy Window",
+      number: "3868",
+      label: "后续发行",
+      from: "No.3868《Cloudy Window》",
+      to: "《曇雲》CD 限定附加曲",
+      date: "2023-04-29",
+      status: "当年公告",
+      accessNote: "正文可读。起点只存目录或跳转，原 MIDI 未取得。未验证播放。",
+      line: "《曇雲》把 Cloudy Window (instrumental / long WIP) 放在 CD 限定附加曲第 9 首。",
+      sources: [{ label: "BOOTH《曇雲》4721179", url: BOOTH_2023 }],
+      can: "公开页列出第 9 首、时长 5:17、署名 yoa a.k.a. うしろぎよあ (dawn-system)。商品公開日時是 2023年4月29日 10時19分。",
+      cannot: "未做音频比对，未验证播放，原 MIDI 未取得（既有回放中 cloudy.mid 为 404）。致谢写了 FlontDoor / MIDIFlick 与 FlontDoor避難所，没有写 No.3868。不能推出与原 MIDI 是同一音源。终点不是调音软件、上传器或曲库整体。"
+    },
+    {
+      id: "yoa-3868-2025",
+      kind: "edge",
+      group: "release",
+      relationType: "后续发行",
+      siteName: "yoa（账号 ewyn）",
+      author: "yoa",
+      account: "ewyn",
+      workTitle: "Cloudy Window",
+      number: "3868",
+      label: "后续发行",
+      from: "No.3868《Cloudy Window》",
+      to: "《夜明けを探す旅の追想曲》",
+      date: "2025-10-26",
+      status: "当年公告",
+      accessNote: "正文可读。作者页和商品页都不是音频比对。原 MIDI 未取得。",
+      line: "作者曲目页把第 1 幕第 5 首写作 Cloudy Window ～曇った窓ガラス～，并写了 (2025 airbrushed) 与逐曲署名。",
+      sources: [
+        { label: "作者曲目页 bwcd2502", url: AUTHOR_2025 },
+        { label: "BOOTH 7441917", url: BOOTH_2025 }
+      ],
+      can: "曲名后有全角空格和 (2025 airbrushed)，署名为 yoa feat. Protects-AI/2GENOM.。商品公開日時是 2025年10月26日 19時14分。",
+      cannot: "未做音频比对，未验证播放，原 MIDI 未取得。2025 公开页未见 FlontDoor 致谢。页面时长 5:17 与 2023 年印出的数字相同，不能推出同一音源。(2025 airbrushed) 只说明曲目页上的文字。终点不是调音软件、上传器或曲库整体。"
+    },
+    {
+      id: "yoa-3902-2023",
+      kind: "edge",
+      group: "release",
+      relationType: "后续发行",
+      siteName: "yoa（账号 ewyn）",
+      author: "yoa",
+      account: "ewyn",
+      workTitle: "週休５日",
+      number: "3902",
+      label: "后续发行",
+      from: "No.3902《週休５日》",
+      to: "《曇雲》CD 限定附加曲",
+      date: "2023-04-29",
+      status: "当年公告",
+      accessNote: "正文可读。与 No.3868 的 2023 年边分开。原 MIDI 未取得。",
+      line: "《曇雲》把 週休５日 (piano solo version) 放在 CD 限定附加曲第 11 首。",
+      sources: [{ label: "BOOTH《曇雲》4721179", url: BOOTH_2023 }],
+      can: "公开页列出第 11 首、时长 1:37。商品公開日時是 2023年4月29日 10時19分。",
+      cannot: "未做音频比对，未验证播放，原 MIDI 未定位。致谢没有写 No.3902。不能把 piano solo version 与原投稿或 2025 年的 (20年後）并成同一条音源。终点不是调音软件、上传器或曲库整体。"
+    },
+    {
+      id: "yoa-3902-2025",
+      kind: "edge",
+      group: "release",
+      relationType: "后续发行",
+      siteName: "yoa（账号 ewyn）",
+      author: "yoa",
+      account: "ewyn",
+      workTitle: "週休５日",
+      number: "3902",
+      label: "后续发行",
+      from: "No.3902《週休５日》",
+      to: "《夜明けを探す旅の追想曲》",
+      date: "2025-10-26",
+      status: "当年公告",
+      accessNote: "正文可读。与 No.3868 的 2025 年边分开。原 MIDI 未取得。",
+      line: "作者曲目页把第 1 幕第 3 首写作 週休５日 (20年後），署名为 yoa feat. 花隈千冬。",
+      sources: [
+        { label: "作者曲目页 bwcd2502", url: AUTHOR_2025 },
+        { label: "BOOTH 7441917", url: BOOTH_2025 }
+      ],
+      can: "这一行没有另写 piano solo。商品公開日時是 2025年10月26日 19時14分。时长印的是 1:36。",
+      cannot: "未做音频比对，未验证播放，原 MIDI 未取得。时长 1:36 与 2023 年的 1:37 不能并成同一音源。2025 公开页未见 FlontDoor 致谢。终点不是调音软件、上传器或曲库整体。"
+    }
+  ];
+
+  var tags = [
+    {
+      id: "tag-refuge",
+      kind: "tag",
+      label: "另建避难所",
+      relationType: "另建避难所",
+      edgeIds: ["why", "entrance"],
+      note: "这个标签把两条已经分开的边放在一起看：建站动机，以及 GeoCities 入口。没有新的箭头，两篇来源也不合成一条。"
+    },
+    {
+      id: "tag-domain",
+      kind: "tag",
+      label: "同站换域",
+      relationType: "同站换域",
+      edgeIds: ["musewiki-domain"],
+      note: "只含 2021-12-05 的域名和 URL 变更。2026-05-04 的服务器 OS 迁移是下一条「后续运维」，不在这个标签里。"
+    },
+    {
+      id: "tag-release",
+      kind: "tag",
+      label: "后续发行",
+      relationType: "后续发行",
+      edgeIds: ["yoa-3868-2023", "yoa-3868-2025", "yoa-3902-2023", "yoa-3902-2025"],
+      note: "四条边按曲目和年份分开。没有把两首曲子、两次发行、调音软件、上传器或曲库画成一个节点。"
     }
   ];
 
@@ -202,7 +528,9 @@
     "原站曲库是否迁入避难所：未证实，没有箭头。",
     "2006 年 12 月的讨论没有复验上传成功。",
     "2007-03-11「一応公開。」公开测试的是 FLKEDIT 编辑器，不是上传器。来源：" + FLK.url,
-    "建站动机与 GeoCities 入口分开。博文不充当入口来源；mixi 公告不充当建站动机来源。"
+    "建站动机与 GeoCities 入口分开。博文不充当入口来源；mixi 公告不充当建站动机来源。",
+    "MuseWiki 的同站换域只到 2021-12-05 的 URL 公告。2026-05-04 的服务器 OS 迁移另列，不并成一次搬家，也与 FlontDoor 无继承关系。",
+    "yoa 的后续发行没有做音频比对，原 MIDI 未取得。调音软件、上传器、曲库整体都不是这些边的终点。"
   ];
 
   function $(id) {
@@ -231,60 +559,145 @@
     return node;
   }
 
+  function defaultAccess(status) {
+    if (status === "已验证文件") return "已验证文件。本体已核对规格或哈希；本页不托管文件。";
+    if (status === "仅有目录/跳转") return "只存目录或跳转。没有文件本体，不能升格。";
+    if (status === "查询受阻") return "访问受阻。公开查询被拒绝或受限，不能写成确定没有。";
+    if (status === "尚未证实") return "未核实。现有材料还不能支撑这条主张。";
+    if (status === "当年公告") return "正文可读。读到的是公告或公开页原文，不等于文件仍可下载，也不等于做过音频比对。";
+    if (status === "使用迹象") return "正文可读。讨论正文可核对，不是复验成功。";
+    return "未核实。这条状态不在页面枚举里，按原文显示，不升格。";
+  }
+
   function itemById(id) {
     var i;
     for (i = 0; i < nodes.length; i++) if (nodes[i].id === id) return nodes[i];
     for (i = 0; i < edges.length; i++) if (edges[i].id === id) return edges[i];
+    for (i = 0; i < tags.length; i++) if (tags[i].id === id) return tags[i];
     return null;
   }
 
-  function showCard(item) {
-    var card = $("graph-card");
-    if (!card || !item) return;
-    card.textContent = "";
-    card.appendChild(el("h3", { text: item.kind === "edge" ? item.label : item.name }));
-    if (item.kind === "edge") {
-      card.appendChild(
-        el("p", { className: "graph-route", text: item.from + " → " + item.to })
-      );
-    }
-    if (item.marks) {
-      var marks = el("ul", { className: "graph-marks" });
-      item.marks.forEach(function (mark) {
-        marks.appendChild(el("li", { text: mark }));
-      });
-      card.appendChild(marks);
-    }
-    card.appendChild(el("p", { text: "日期：" + item.date }));
-    card.appendChild(el("h4", { text: "来源" }));
+  function appendSources(parent, sources) {
+    parent.appendChild(el("h4", { text: "来源" }));
     var list = el("ul", { className: "graph-sources" });
-    (item.sources || []).forEach(function (src) {
+    (sources || []).forEach(function (src) {
       var li = el("li");
       if (isHttp(src.url)) {
-        var a = el("a", {
-          href: src.url.trim(),
-          target: "_blank",
-          rel: "noopener noreferrer",
-          text: src.label
-        });
-        li.appendChild(a);
+        li.appendChild(
+          el("a", {
+            href: src.url.trim(),
+            target: "_blank",
+            rel: "noopener noreferrer",
+            text: src.label
+          })
+        );
       } else {
         li.textContent = src.label + "（无公开 http(s) 链接）";
       }
       list.appendChild(li);
     });
-    card.appendChild(list);
-    card.appendChild(el("h4", { text: "它能证明什么" }));
-    card.appendChild(el("p", { text: item.can }));
-    card.appendChild(el("h4", { text: "它不能证明什么" }));
-    card.appendChild(el("p", { text: item.cannot }));
+    if (!sources || !sources.length) {
+      list.appendChild(el("li", { text: "（无公开 URL）" }));
+    }
+    parent.appendChild(list);
+  }
 
-    var buttons = document.querySelectorAll("#graph-board button");
-    Array.prototype.forEach.call(buttons, function (btn) {
-      var on = btn.getAttribute("data-graph-id") === item.id;
-      btn.setAttribute("aria-pressed", on ? "true" : "false");
-      btn.classList.toggle("is-selected", on);
-    });
+  function appendEdgeFacts(parent, edge) {
+    var block = el("div", { className: "relation-fact" });
+    block.appendChild(
+      el("p", {
+        className: "graph-route",
+        text: edge.from + " → " + edge.label + " → " + edge.to
+      })
+    );
+    block.appendChild(el("p", { text: "依据：" + edge.line }));
+    block.appendChild(el("p", { text: "日期：" + edge.date }));
+    block.appendChild(el("p", { text: "边界：" + edge.cannot }));
+    block.appendChild(el("p", { text: "核验状态：" + (edge.status || "") }));
+    block.appendChild(
+      el("p", { text: "可读性：" + (edge.accessNote || defaultAccess(edge.status)) })
+    );
+    appendSources(block, edge.sources);
+    parent.appendChild(block);
+  }
+
+  function showCard(item, opts) {
+    var card = $("graph-card");
+    if (!card || !item) return;
+    card.textContent = "";
+    var heading = item.kind === "node" ? item.name : item.label;
+    card.appendChild(el("h3", { text: heading, id: "graph-card-title", tabindex: "-1" }));
+
+    if (item.kind === "tag") {
+      card.appendChild(el("p", { text: item.note }));
+      (item.edgeIds || []).forEach(function (id) {
+        var edge = itemById(id);
+        if (edge) appendEdgeFacts(card, edge);
+      });
+    } else if (item.kind === "edge") {
+      appendEdgeFacts(card, item);
+      if (item.can) {
+        card.appendChild(el("h4", { text: "它能证明什么" }));
+        card.appendChild(el("p", { text: item.can }));
+      }
+    } else {
+      if (item.marks) {
+        var marks = el("ul", { className: "graph-marks" });
+        item.marks.forEach(function (mark) {
+          marks.appendChild(el("li", { text: mark }));
+        });
+        card.appendChild(marks);
+      }
+      card.appendChild(el("p", { text: "日期：" + item.date }));
+      card.appendChild(el("p", { text: "核验状态：" + (item.status || "") }));
+      card.appendChild(
+        el("p", { text: "可读性：" + (item.accessNote || defaultAccess(item.status)) })
+      );
+      appendSources(card, item.sources);
+      card.appendChild(el("h4", { text: "它能证明什么" }));
+      card.appendChild(el("p", { text: item.can }));
+      card.appendChild(el("h4", { text: "它不能证明什么" }));
+      card.appendChild(el("p", { text: item.cannot }));
+    }
+
+    var live = $("graph-live");
+    if (live) {
+      if (item.kind === "edge") {
+        live.textContent =
+          item.relationType +
+          "，" +
+          item.label +
+          "。起点 " +
+          item.from +
+          "，终点 " +
+          item.to +
+          "。日期 " +
+          item.date +
+          "。";
+      } else if (item.kind === "tag") {
+        live.textContent = "标签 " + item.label + "。下面是分开的边，没有合并成一条箭头。";
+      } else {
+        live.textContent = item.name;
+      }
+    }
+
+    ["#graph-board button", "#graph-relation-list button", "#relation-tags button"].forEach(
+      function (selector) {
+        var buttons = document.querySelectorAll(selector);
+        Array.prototype.forEach.call(buttons, function (btn) {
+          var id = btn.getAttribute("data-graph-id");
+          var on =
+            id === item.id ||
+            (item.kind === "tag" && item.edgeIds && item.edgeIds.indexOf(id) !== -1);
+          btn.setAttribute("aria-pressed", on ? "true" : "false");
+          btn.classList.toggle("is-selected", on);
+        });
+      }
+    );
+
+    if (opts && opts.scroll && card.scrollIntoView) {
+      card.scrollIntoView({ block: "nearest" });
+    }
   }
 
   function addButton(parent, item, className) {
@@ -313,7 +726,7 @@
       });
     }
     btn.addEventListener("click", function () {
-      showCard(item);
+      showCard(item, { scroll: true });
     });
     parent.appendChild(btn);
     return btn;
@@ -326,32 +739,84 @@
     return row;
   }
 
+  function addTriple(board, label, fromId, edgeId, toId) {
+    var row = addRow(board, label);
+    addButton(row, itemById(fromId), "graph-node");
+    addButton(row, itemById(edgeId), "graph-edge");
+    addButton(row, itemById(toId), "graph-node");
+  }
+
+  function bindArrows(buttons) {
+    buttons.forEach(function (btn, index) {
+      btn.addEventListener("keydown", function (event) {
+        var next = null;
+        if (event.key === "ArrowDown" || event.key === "ArrowRight") next = buttons[index + 1];
+        if (event.key === "ArrowUp" || event.key === "ArrowLeft") next = buttons[index - 1];
+        if (event.key === "Home") next = buttons[0];
+        if (event.key === "End") next = buttons[buttons.length - 1];
+        if (!next) return;
+        event.preventDefault();
+        next.focus();
+      });
+    });
+  }
+
+  function renderTags() {
+    var host = $("relation-tags");
+    if (!host) return;
+    host.textContent = "";
+    tags.forEach(function (tag) {
+      var btn = el("button", {
+        type: "button",
+        className: "relation-tag",
+        "data-graph-id": tag.id,
+        text: tag.label
+      });
+      btn.setAttribute("aria-pressed", "false");
+      btn.addEventListener("click", function () {
+        showCard(tag, { scroll: true });
+      });
+      host.appendChild(btn);
+    });
+    bindArrows(Array.prototype.slice.call(host.querySelectorAll("button")));
+  }
+
   function renderLines() {
     var ol = $("graph-relation-list");
     if (!ol) return;
     ol.textContent = "";
     edges.forEach(function (edge) {
-      var src = (edge.sources || [])
-        .map(function (s) {
-          return s.label + " " + s.url;
-        })
-        .join(" ");
-      var li = el("li", {
-        text:
-          edge.label +
-          "：" +
-          edge.from +
-          " → " +
-          edge.to +
-          "（" +
-          edge.date +
-          "）。" +
-          edge.line +
-          " 来源：" +
-          src
+      var li = el("li");
+      var btn = el("button", {
+        type: "button",
+        className: "relation-line",
+        "data-graph-id": edge.id
       });
+      btn.setAttribute("aria-pressed", "false");
+      var tagText =
+        edge.relationType && edge.relationType !== edge.label
+          ? edge.relationType + " · " + edge.label
+          : edge.label;
+      btn.appendChild(el("span", { className: "relation-line-label", text: tagText }));
+      btn.appendChild(
+        el("span", {
+          className: "relation-line-route",
+          text: edge.from + " → " + edge.label + " → " + edge.to
+        })
+      );
+      btn.appendChild(
+        el("span", {
+          className: "relation-line-meta",
+          text: edge.date + "。依据：" + edge.line
+        })
+      );
+      btn.addEventListener("click", function () {
+        showCard(edge, { scroll: true });
+      });
+      li.appendChild(btn);
       ol.appendChild(li);
     });
+    bindArrows(Array.prototype.slice.call(ol.querySelectorAll("button")));
   }
 
   function renderBoundary() {
@@ -371,15 +836,8 @@
     if (!board) return;
     board.textContent = "";
 
-    var motive = addRow(board, "建站动机 · 只用来源 2006-06-30 博文");
-    addButton(motive, itemById("fd"), "graph-node");
-    addButton(motive, itemById("why"), "graph-edge");
-    addButton(motive, itemById("bbs"), "graph-node");
-
-    var door = addRow(board, "GeoCities 入口 · 只用来源 mixi 公告");
-    addButton(door, itemById("mixi"), "graph-node");
-    addButton(door, itemById("entrance"), "graph-edge");
-    addButton(door, itemById("geo"), "graph-node");
+    addTriple(board, "建站动机 · 只用来源 2006-06-30 博文", "fd", "why", "bbs");
+    addTriple(board, "GeoCities 入口 · 只用来源 mixi 公告", "mixi", "entrance", "geo");
 
     var up = addRow(board, "上传器 · 装机与使用迹象按日期单列");
     up.appendChild(el("p", { className: "graph-row-anchor", text: "起点是上方的掲示板" }));
@@ -390,22 +848,38 @@
     up.appendChild(edgesHost);
     addButton(up, itemById("up"), "graph-node");
 
-    var buttons = Array.prototype.slice.call(board.querySelectorAll("button"));
-    buttons.forEach(function (btn, index) {
-      btn.addEventListener("keydown", function (event) {
-        var next = null;
-        if (event.key === "ArrowDown" || event.key === "ArrowRight") next = buttons[index + 1];
-        if (event.key === "ArrowUp" || event.key === "ArrowLeft") next = buttons[index - 1];
-        if (!next) return;
-        event.preventDefault();
-        next.focus();
-      });
-    });
+    addTriple(board, "同站换域 · MuseWiki 2021-12-05，不含服务器 OS", "mw-from", "musewiki-domain", "mw-to");
+    addTriple(board, "后续运维 · 与换域不是同一条边", "mw-os-from", "musewiki-os", "mw-os-to");
+    addTriple(board, "后续发行 · No.3868 → 2023", "yoa-3868", "yoa-3868-2023", "yoa-2023");
+    addTriple(board, "后续发行 · No.3868 → 2025", "yoa-3868", "yoa-3868-2025", "yoa-2025");
+    addTriple(board, "后续发行 · No.3902 → 2023", "yoa-3902", "yoa-3902-2023", "yoa-2023");
+    addTriple(board, "后续发行 · No.3902 → 2025", "yoa-3902", "yoa-3902-2025", "yoa-2025");
 
+    bindArrows(Array.prototype.slice.call(board.querySelectorAll("button")));
+
+    var visual = $("graph-visual");
+    if (visual && window.matchMedia("(min-width: 860px)").matches) {
+      visual.open = true;
+    }
+
+    renderTags();
     renderLines();
     renderBoundary();
     showCard(itemById("why"));
   }
+
+  function showRelation(id) {
+    var item = itemById(id);
+    if (!item) return;
+    var visual = $("graph-visual");
+    if (visual) visual.open = true;
+    showCard(item, { scroll: true });
+    var title = $("graph-card-title");
+    if (title && title.focus) title.focus();
+  }
+
+  window.JIAPU_GRAPH = { nodes: nodes, edges: edges, tags: tags };
+  window.JIAPU_SHOW_RELATION = showRelation;
 
   if (document.readyState === "loading") {
     document.addEventListener("DOMContentLoaded", render);
