@@ -49,7 +49,8 @@ schemaVersion 仍为 **0.1.0**（导出兼容 V0.1）；应用版本号为 V0.2�
 | `RELATION-SOURCES.md` | 已证实连线与出处对照；未证实事项没有箭头 |
 | `exports/haishi-midi-test.json` | V0.1 真实导出样本（导入自测用） |
 | `exports/musewiki-migration-card.json` | MuseWiki 迁址示例，schemaVersion 0.1.0，可导入 |
-| `exports/yoa-two-works-lineage.json` | yoa / ewyn 的 No.3868、No.3902 与后续发行示例，可导入 |
+| `exports/yoa-lineage-card.json` | 编入索引的 yoa / ewyn 卡（schemaVersion 0.1.0）。No.3868《Cloudy Window》、No.3902《週休５日》与 2023／2025 发行，可导入 |
+| `exports/yoa-two-works-lineage.json` | 较早一份同题导出，索引不读取它 |
 | `TEST-RESULTS-v0.2.md` | V0.2 验收记录 |
 
 ## 安全与边界

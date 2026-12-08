@@ -212,7 +212,7 @@
         { label: "作者目录：ewyn / yoa", url: USERLIST }
       ],
       can: "曲库快照有这一条，署名 yoa。作者目录把显示名 yoa 记在账号 ewyn 下。",
-      cannot: "没有取得原 MIDI。既有回放里 getfile 跳到 cloudy.mid 后为 404。不能从这个节点画出「曲库已迁移」。"
+      cannot: "原站 MIDI 未取得。既有回放里 getfile 跳到 cloudy.mid 后为 404。未做音频比对，不能从同名推断同一音源，也不能从这个节点画出「曲库已迁移」。"
     },
     {
       id: "yoa-3902",
@@ -227,7 +227,7 @@
         { label: "作者目录：ewyn / yoa", url: USERLIST }
       ],
       can: "曲库快照有这一条，署名 yoa。作者目录把显示名 yoa 记在账号 ewyn 下。",
-      cannot: "原 MIDI 未定位，本卡没有取得文件。不能并进 No.3868，也不能画成曲库整体。"
+      cannot: "原站 MIDI 未取得，既有记录里仍未定位。未做音频比对，不能从同名推断同一音源。不能并进 No.3868，也不能画成曲库整体。"
     },
     {
       id: "yoa-2023",
@@ -418,11 +418,11 @@
       to: "《曇雲》CD 限定附加曲",
       date: "2023-04-29",
       status: "当年公告",
-      accessNote: "正文可读。起点只存目录或跳转，原 MIDI 未取得。未验证播放。",
+      accessNote: "正文可读。起点只存目录或跳转。原站 MIDI 未取得。未验证播放。",
       line: "《曇雲》把 Cloudy Window (instrumental / long WIP) 放在 CD 限定附加曲第 9 首。",
       sources: [{ label: "BOOTH《曇雲》4721179", url: BOOTH_2023 }],
       can: "公开页列出第 9 首、时长 5:17、署名 yoa a.k.a. うしろぎよあ (dawn-system)。商品公開日時是 2023年4月29日 10時19分。",
-      cannot: "未做音频比对，未验证播放，原 MIDI 未取得（既有回放中 cloudy.mid 为 404）。致谢写了 FlontDoor / MIDIFlick 与 FlontDoor避難所，没有写 No.3868。不能推出与原 MIDI 是同一音源。终点不是调音软件、上传器或曲库整体。"
+      cannot: "未做音频比对，未验证播放。原站 MIDI 未取得（既有回放中 cloudy.mid 为 404）。不能从同名、时长或新署名推断同一音源。致谢写了 FlontDoor / MIDIFlick 与 FlontDoor避難所，没有写 No.3868。终点不是调音软件、上传器或曲库整体。"
     },
     {
       id: "yoa-3868-2025",
@@ -439,14 +439,14 @@
       to: "《夜明けを探す旅の追想曲》",
       date: "2025-10-26",
       status: "当年公告",
-      accessNote: "正文可读。作者页和商品页都不是音频比对。原 MIDI 未取得。",
-      line: "作者曲目页把第 1 幕第 5 首写作 Cloudy Window ～曇った窓ガラス～，并写了 (2025 airbrushed) 与逐曲署名。",
+      accessNote: "正文可读。第 5 首署名是作者页已确认原文。原站 MIDI 未取得。未验证播放。",
+      line: "作者页已确认原文：第 5 首 Cloudy Window ～曇った窓ガラス～，全角空格后接 (2025 airbrushed)，署名为 yoa feat. Protects-AI/2GENOM.。",
       sources: [
-        { label: "作者曲目页 bwcd2502", url: AUTHOR_2025 },
+        { label: "作者曲目页 bwcd2502（第5首原文）", url: AUTHOR_2025 },
         { label: "BOOTH 7441917", url: BOOTH_2025 }
       ],
-      can: "曲名后有全角空格和 (2025 airbrushed)，署名为 yoa feat. Protects-AI/2GENOM.。商品公開日時是 2025年10月26日 19時14分。",
-      cannot: "未做音频比对，未验证播放，原 MIDI 未取得。2025 公开页未见 FlontDoor 致谢。页面时长 5:17 与 2023 年印出的数字相同，不能推出同一音源。(2025 airbrushed) 只说明曲目页上的文字。终点不是调音软件、上传器或曲库整体。"
+      can: "作者页原文已确认：全角空格后接 (2025 airbrushed)，署名为 yoa feat. Protects-AI/2GENOM.。商品公開日時是 2025年10月26日 19時14分。页面可访问，未验证播放。",
+      cannot: "未做音频比对，未验证播放。原站 MIDI 未取得。不能从同名、时长或新署名推断同一音源。页面时长 5:17 与 2023 年印出的数字相同，只说明印出来的数字相同。(2025 airbrushed) 与 Protects-AI/2GENOM. 只是作者页已确认的文字。2025 公开页未见 FlontDoor 致谢。终点不是调音软件、上传器或曲库整体。"
     },
     {
       id: "yoa-3902-2023",
@@ -463,11 +463,11 @@
       to: "《曇雲》CD 限定附加曲",
       date: "2023-04-29",
       status: "当年公告",
-      accessNote: "正文可读。与 No.3868 的 2023 年边分开。原 MIDI 未取得。",
+      accessNote: "正文可读。与 No.3868 的 2023 年边分开。原站 MIDI 未取得。",
       line: "《曇雲》把 週休５日 (piano solo version) 放在 CD 限定附加曲第 11 首。",
       sources: [{ label: "BOOTH《曇雲》4721179", url: BOOTH_2023 }],
       can: "公开页列出第 11 首、时长 1:37。商品公開日時是 2023年4月29日 10時19分。",
-      cannot: "未做音频比对，未验证播放，原 MIDI 未定位。致谢没有写 No.3902。不能把 piano solo version 与原投稿或 2025 年的 (20年後）并成同一条音源。终点不是调音软件、上传器或曲库整体。"
+      cannot: "未做音频比对，未验证播放。原站 MIDI 未取得。不能从同名、时长或新署名推断同一音源。致谢没有写 No.3902。不能把 piano solo version 与原投稿或 2025 年的 (20年後）并成同一条音源。终点不是调音软件、上传器或曲库整体。"
     },
     {
       id: "yoa-3902-2025",
@@ -484,14 +484,14 @@
       to: "《夜明けを探す旅の追想曲》",
       date: "2025-10-26",
       status: "当年公告",
-      accessNote: "正文可读。与 No.3868 的 2025 年边分开。原 MIDI 未取得。",
-      line: "作者曲目页把第 1 幕第 3 首写作 週休５日 (20年後），署名为 yoa feat. 花隈千冬。",
+      accessNote: "正文可读。第 3 首署名是作者页已确认原文。原站 MIDI 未取得。未验证播放。",
+      line: "作者页已确认原文：第 3 首 週休５日 (20年後），署名为 yoa feat. 花隈千冬。",
       sources: [
-        { label: "作者曲目页 bwcd2502", url: AUTHOR_2025 },
+        { label: "作者曲目页 bwcd2502（第3首原文）", url: AUTHOR_2025 },
         { label: "BOOTH 7441917", url: BOOTH_2025 }
       ],
-      can: "这一行没有另写 piano solo。商品公開日時是 2025年10月26日 19時14分。时长印的是 1:36。",
-      cannot: "未做音频比对，未验证播放，原 MIDI 未取得。时长 1:36 与 2023 年的 1:37 不能并成同一音源。2025 公开页未见 FlontDoor 致谢。终点不是调音软件、上传器或曲库整体。"
+      can: "作者页原文已确认：署名为 yoa feat. 花隈千冬，署名行没有另写版本语。商品公開日時是 2025年10月26日 19時14分。时长印的是 1:36。页面可访问，未验证播放。",
+      cannot: "未做音频比对，未验证播放。原站 MIDI 未取得。不能从同名、时长或新署名推断同一音源。时长 1:36 与 2023 年的 1:37 不能并成同一音源。花隈千冬只是作者页已确认的署名。2025 公开页未见 FlontDoor 致谢。终点不是调音软件、上传器或曲库整体。"
     }
   ];
 

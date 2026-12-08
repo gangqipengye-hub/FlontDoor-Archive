@@ -1,6 +1,7 @@
 /**
  * 只读示例。页面直接使用这里的数据，搜索不请求网络。
- * exports/ 里的同名 JSON 是可导入副本（schemaVersion 0.1.0），不含下面的 entries。
+ * exports/musewiki-migration-card.json 与 exports/yoa-lineage-card.json
+ * 是可导入副本（schemaVersion 0.1.0），不含下面的 entries。
  * entries 只给索引和关系详情用，不写入 schema，也不改 schemaVersion。
  */
 (function () {
@@ -92,13 +93,13 @@
     {
       entries: [
         {
-          evidenceId: "ev-yoa-3868-catalog",
+          evidenceId: "ev-lineage-3868-catalog",
           author: "yoa",
           account: "ewyn",
           workTitle: "Cloudy Window",
           number: "3868",
           boundary:
-            "曲库快照不是 MIDI 本体。既有回放里 getfile 跳到 cloudy.mid 后为 404。账号 ewyn 来自作者目录，不是这条曲库快照本身。",
+            "原站 MIDI 未取得，未做音频比对。不能从同名推断同一音源。既有回放里 getfile 跳到 cloudy.mid 后为 404。账号 ewyn 来自作者目录，不是这条曲库快照本身。",
           extraSources: [
             { label: "作者目录：账号 ewyn 的显示名是 yoa", url: USERLIST },
             {
@@ -108,27 +109,27 @@
           ]
         },
         {
-          evidenceId: "ev-yoa-3902-catalog",
+          evidenceId: "ev-lineage-3902-catalog",
           author: "yoa",
           account: "ewyn",
           workTitle: "週休５日",
           number: "3902",
           boundary:
-            "曲库快照不是 MIDI 本体。No.3902 的原 MIDI 在既有记录里仍未定位，本卡没有新检索到文件。",
+            "原站 MIDI 未取得，未做音频比对。不能从同名推断同一音源。No.3902 的原站 MIDI 在既有记录里仍未定位。",
           extraSources: [
             { label: "作者目录：账号 ewyn 的显示名是 yoa", url: USERLIST }
           ]
         },
         {
-          evidenceId: "ev-yoa-ewyn-userlist",
+          evidenceId: "ev-lineage-ewyn-userlist",
           author: "yoa",
           account: "ewyn",
           workTitle: "",
           number: "",
-          boundary: "只对照显示名和账号，不证明任何一首的 MIDI 还在。"
+          boundary: "只对照显示名和账号。原站 MIDI 未取得。不能据此推断后来的发行是同一音源。"
         },
         {
-          evidenceId: "ev-yoa-3868-2023",
+          evidenceId: "ev-lineage-3868-2023",
           author: "yoa",
           account: "ewyn",
           workTitle: "Cloudy Window",
@@ -139,7 +140,7 @@
           ]
         },
         {
-          evidenceId: "ev-yoa-3902-2023",
+          evidenceId: "ev-lineage-3902-2023",
           author: "yoa",
           account: "ewyn",
           workTitle: "週休５日",
@@ -150,7 +151,7 @@
           ]
         },
         {
-          evidenceId: "ev-yoa-3868-2025",
+          evidenceId: "ev-lineage-3868-2025",
           author: "yoa",
           account: "ewyn",
           workTitle: "Cloudy Window",
@@ -161,11 +162,15 @@
               label: "BOOTH 商品公開日時 2025年10月26日 19時14分",
               url: BOOTH_2025
             },
+            {
+              label: "2025 年发行版入口（同一商品编号）",
+              url: "https://dawnsystem.booth.pm/items/7441917"
+            },
             { label: "作者目录：账号 ewyn 的显示名是 yoa", url: USERLIST }
           ]
         },
         {
-          evidenceId: "ev-yoa-3902-2025",
+          evidenceId: "ev-lineage-3902-2025",
           author: "yoa",
           account: "ewyn",
           workTitle: "週休５日",
@@ -176,56 +181,62 @@
               label: "BOOTH 商品公開日時 2025年10月26日 19時14分",
               url: BOOTH_2025
             },
+            {
+              label: "2025 年发行版入口（同一商品编号）",
+              url: "https://dawnsystem.booth.pm/items/7441917"
+            },
             { label: "作者目录：账号 ewyn 的显示名是 yoa", url: USERLIST }
           ]
         }
       ],
       payload: {
         schemaVersion: "0.1.0",
-        exportedAt: "2026-12-08T05:20:00.000Z",
+        exportedAt: "2026-12-08T05:30:00.000Z",
         timezoneNote:
           "Asia/Shanghai (UTC+8)。曲库快照时刻沿用 Wayback UTC。商品公開日時按公开页原文，不另换算。未做音频比对。",
         kind: "custom-site",
         site: {
-          id: "site-yoa-ewyn-20261208",
+          id: "site-yoa-lineage-20261208",
           name: "yoa（账号 ewyn）",
           summary:
-            "FlontDoor 曲库里署名 yoa、账号 ewyn 的 No.3868《Cloudy Window》与 No.3902《週休５日》，以及 2023、2025 公开页上的后续发行记录。未做音频比对，原 MIDI 未取得。不是调音软件、上传器或曲库整体。",
+            "署名 yoa、账号 ewyn 的 FlontDoor No.3868《Cloudy Window》与 No.3902《週休５日》，以及 2023、2025 公开页上的后续发行记录。未做音频比对。原站 MIDI 未取得。不能从同名、时长或新署名推断同一音源。",
           isTestSample: false,
           unverified: false,
-          createdAt: "2026-12-08T05:20:00.000Z",
-          updatedAt: "2026-12-08T05:20:00.000Z"
+          createdAt: "2026-12-08T05:30:00.000Z",
+          updatedAt: "2026-12-08T05:30:00.000Z"
         },
         evidence: [
           {
-            id: "ev-yoa-3868-catalog",
+            id: "ev-lineage-3868-catalog",
             title: "No.3868 Cloudy Window（曲库条目）",
             claim:
-              "2005-11-09 的曲库快照收录 No.3868《Cloudy Window》，署名 yoa；这份快照没有 MIDI 本体。",
+              "2005-11-09 曲库快照收录 No.3868《Cloudy Window》，署名 yoa；原站 MIDI 未取得，未做音频比对。",
             status: "仅有目录/跳转",
             source: CATALOGUE,
             dateType: "snapshot",
             eventDate: null,
             snapshotTime: "2005-11-09 03:12:03 UTC",
-            queryTime: "原 MIDI 未取得；既有回放 getfile 终点 cloudy.mid 为 404"
+            queryTime:
+              "账号 ewyn 见 2005-12-27 作者目录，不是这份曲库快照本身。既有回放 getfile 跳到 cloudy.mid 后为 404。不能从同名推断同一音源。"
           },
           {
-            id: "ev-yoa-3902-catalog",
+            id: "ev-lineage-3902-catalog",
             title: "No.3902 週休５日（曲库条目）",
             claim:
-              "2005-11-09 的曲库快照收录 No.3902《週休５日》，署名 yoa；这份快照没有 MIDI 本体。",
+              "2005-11-09 曲库快照收录 No.3902《週休５日》，署名 yoa；原站 MIDI 未取得，未做音频比对。",
             status: "仅有目录/跳转",
             source: CATALOGUE,
             dateType: "snapshot",
             eventDate: null,
             snapshotTime: "2005-11-09 03:12:03 UTC",
-            queryTime: "原 MIDI 在既有记录中未定位；本卡没有新取得文件"
+            queryTime:
+              "原站 MIDI 在既有记录中未定位。账号 ewyn 见作者目录。不能从同名推断同一音源。"
           },
           {
-            id: "ev-yoa-ewyn-userlist",
+            id: "ev-lineage-ewyn-userlist",
             title: "作者目录：账号 ewyn 的显示名是 yoa",
             claim:
-              "2005-12-27 的作者目录把账号 ewyn 的显示名记为 yoa，只对照署名，不包含曲目文件。",
+              "2005-12-27 作者目录把账号 ewyn 的显示名记为 yoa；这只对照署名，原站 MIDI 未取得。",
             status: "仅有目录/跳转",
             source: USERLIST,
             dateType: "snapshot",
@@ -234,56 +245,56 @@
             queryTime: null
           },
           {
-            id: "ev-yoa-3868-2023",
-            title: "No.3868 后续发行：《曇雲》2023",
+            id: "ev-lineage-3868-2023",
+            title: "No.3868 Cloudy Window 后续发行：《曇雲》2023",
             claim:
-              "《曇雲》公开页把 No.3868 列为 CD 限定附加曲第 9 首 Cloudy Window (instrumental / long WIP)，署名 yoa a.k.a. うしろぎよあ (dawn-system)；未做音频比对，原 MIDI 未取得。",
+              "《曇雲》把 No.3868《Cloudy Window》列为 CD 限定附加曲第 9 首 Cloudy Window (instrumental / long WIP)，时长 5:17；未做音频比对，原站 MIDI 未取得，不能从同名或时长推断同一音源。",
             status: "当年公告",
             source: BOOTH_2023,
             dateType: "event",
             eventDate: "2023-04-29",
             snapshotTime: null,
             queryTime:
-              "商品公開日時 2023年4月29日 10時19分。致谢写有 FlontDoor / MIDIFlick 与 FlontDoor避難所，没有写到这个编号。未验证播放。"
+              "商品公開日時 2023年4月29日 10時19分。活动 M3-2023spring，品番 BWCD-2301。版本语：-秋-；Rainy Pop；first record: 2002~2004。不在数据版 8 曲内。页上署名 yoa a.k.a. うしろぎよあ (dawn-system)。致谢写有 FlontDoor / MIDIFlick 与 FlontDoor避難所，没有写 No.3868。未验证播放。"
           },
           {
-            id: "ev-yoa-3902-2023",
-            title: "No.3902 后续发行：《曇雲》2023",
+            id: "ev-lineage-3902-2023",
+            title: "No.3902 週休５日 后续发行：《曇雲》2023",
             claim:
-              "《曇雲》公开页把 No.3902 列为 CD 限定附加曲第 11 首 週休５日 (piano solo version)，署名 yoa a.k.a. うしろぎよあ (dawn-system)；未做音频比对，原 MIDI 未取得。",
+              "《曇雲》把 No.3902《週休５日》列为 CD 限定附加曲第 11 首 週休５日 (piano solo version)，时长 1:37；未做音频比对，原站 MIDI 未取得，不能从同名或时长推断同一音源。",
             status: "当年公告",
             source: BOOTH_2023,
             dateType: "event",
             eventDate: "2023-04-29",
             snapshotTime: null,
             queryTime:
-              "商品公開日時 2023年4月29日 10時19分。致谢没有写到这个编号。未验证播放。"
+              "商品公開日時 2023年4月29日 10時19分。活动 M3-2023spring，品番 BWCD-2301。版本语：-春-；piano solo；first record: 2005。不在数据版 8 曲内。致谢没有写 No.3902。未验证播放。"
           },
           {
-            id: "ev-yoa-3868-2025",
-            title: "No.3868 后续发行：追想曲 2025",
+            id: "ev-lineage-3868-2025",
+            title: "No.3868 Cloudy Window 后续发行：2025 第5首",
             claim:
-              "作者曲目页把 No.3868 写作 Cloudy Window ～曇った窓ガラス～，全角空格后为 (2025 airbrushed)，署名为 yoa feat. Protects-AI/2GENOM.；未做音频比对，原 MIDI 未取得。",
+              "作者曲目页已确认原文：第 5 首为 Cloudy Window ～曇った窓ガラス～，全角空格后接 (2025 airbrushed)，署名为 yoa feat. Protects-AI/2GENOM.；未做音频比对，原站 MIDI 未取得，不能从同名、时长或新署名推断同一音源。",
             status: "当年公告",
             source: AUTHOR_2025,
             dateType: "event",
             eventDate: "2025-10-26",
             snapshotTime: null,
             queryTime:
-              "商品公開日時在 BOOTH 7441917：2025年10月26日 19時14分。这一页未见 FlontDoor 致谢。未验证播放。"
+              "核验：已确认（作者页原文）。页面可访问，未验证播放。商品公開日時 2025年10月26日 19時14分，活动 M3-2025秋，品番 BWCD-2502，第 1 幕，时长 5:17。公开页未把本曲标成 CD 限定。画廊称无 CD 的版本对一部分乐曲有轻微差异，未点名本曲。发行入口 https://booth.pm/ja/items/7441917 与 https://dawnsystem.booth.pm/items/7441917 是同一商品编号。"
           },
           {
-            id: "ev-yoa-3902-2025",
-            title: "No.3902 后续发行：追想曲 2025",
+            id: "ev-lineage-3902-2025",
+            title: "No.3902 週休５日 后续发行：2025 第3首",
             claim:
-              "作者曲目页把 No.3902 写作 週休５日 (20年後），署名为 yoa feat. 花隈千冬；未做音频比对，原 MIDI 未取得。",
+              "作者曲目页已确认原文：第 3 首为 週休５日 (20年後），署名行没有另写版本语，署名为 yoa feat. 花隈千冬；未做音频比对，原站 MIDI 未取得，不能从同名、时长或新署名推断同一音源。",
             status: "当年公告",
             source: AUTHOR_2025,
             dateType: "event",
             eventDate: "2025-10-26",
             snapshotTime: null,
             queryTime:
-              "商品公開日時在 BOOTH 7441917：2025年10月26日 19時14分。这一页未见 FlontDoor 致谢。未验证播放。"
+              "核验：已确认（作者页原文）。页面可访问，未验证播放。商品公開日時 2025年10月26日 19時14分，活动 M3-2025秋，品番 BWCD-2502，第 1 幕，时长 1:36。公开页未把本曲标成 CD 限定。画廊未点名本曲。发行入口 https://booth.pm/ja/items/7441917 与 https://dawnsystem.booth.pm/items/7441917 是同一商品编号。"
           }
         ]
       }
