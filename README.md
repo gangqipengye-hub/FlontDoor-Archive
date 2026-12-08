@@ -32,4 +32,4 @@ python3 research/01-investigation/smf.py kanashii-response.gz
 
 ## 旧站家谱
 
-离线静态页在 [jiu-zhan-jiapu/](jiu-zhan-jiapu/)。用浏览器打开 [jiu-zhan-jiapu/index.html](jiu-zhan-jiapu/index.html)（支持 `file://`）。用法见该目录的 README。
+离线静态页在 [jiu-zhan-jiapu/](jiu-zhan-jiapu/)。用浏览器打开 [jiu-zhan-jiapu/index.html](jiu-zhan-jiapu/index.html)（支持 `file://`）。首页可以浏览案例，也可以建自己的卡。用法见该目录的 README。

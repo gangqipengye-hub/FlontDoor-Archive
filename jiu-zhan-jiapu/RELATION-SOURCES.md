@@ -35,6 +35,18 @@ mixi 公告正文在「FlontDoor避難所を作成しました」之后给出链
 
 结案表述仍是：FlontDoor 原站中断后，避难所延续了社群交流。2006 年 7 月，管理者公告作品上传器已基本完成安装和测试；12 月的讨论留下了使用迹象，但没有复验上传成功。2007 年公告公开测试的是 FLKEDIT 编辑器，不是上传器。避难所作品集是否打包发布、原站曲库是否迁入，均未证实。
 
+## 三个关系标签
+
+标签只是把已有边放在一起看。点标签或点列表里的一行，详情都写「起点 → 关系 → 终点」、依据、日期、边界。没有新的无证据箭头。调音软件（FLKEDIT）、作品上传器、曲库整体仍然分开。
+
+| 标签 | 怎么点到出处 | 日期 | 边界 |
+| --- | --- | --- | --- |
+| 另建避难所 | 两条旧边，不合并。建站动机：FlontDoor 原站 → 建站动机 → したらば避难所掲示板，来源仍是 [2006-06-30 博文](https://blog.livedoor.jp/dtm_0714/archives/50517192.html)。GeoCities 入口：mixi 公告 → GeoCities 入口 → GeoCities 避难所，来源仍是 [mixi 公告](https://mixi.jp/view_bbs.pl?comm_id=542228&id=9031839)。 | 2006-06-30；2006-07-29 | 博文不充当入口。公告不充当动机。都不是曲库迁移。 |
+| 同站换域 | MuseWiki 原 URL（お名前.COM DDNS，未另取旧域名快照）→ 同站换域 → MuseWiki（musewiki.net）。来源是 [FrontPage「URL変更(2021/12/05)」](https://www.musewiki.net/MuseWiki/)。 | 2021-12-05 | 不是 2026-05-04 的服务器 OS 迁移。不是曲库迁移。与 FlontDoor 无继承关系。 |
+| 后续发行 | 四条边，按编号和年份分开。No.3868《Cloudy Window》、No.3902《週休５日》分别指向 [《曇雲》](https://booth.pm/ja/items/4721179)（2023-04-29）和 [《夜明けを探す旅の追想曲》](https://booth.pm/ja/items/7441917)（2025-10-26）。2025 年逐曲署名在 [作者曲目页](https://raymaykikou.com/works/bwcd2502.html)。曲库快照是 [2005-11-09](https://web.archive.org/web/20051109031203id_/http://www.rukaf.net/flontdoor/lib.cgi?action=filelist_order)，账号 ewyn 见 [作者目录](https://web.archive.org/web/20051227105439id_/http://www.rukaf.net:80/flontdoor/lib.cgi?action=userlist)。 | 2023-04-29；2025-10-26 | 未做音频比对，未验证播放。原站 MIDI 未取得。不能从同名、时长或新署名推断同一音源。2025 年署名为作者页已确认原文：第 3 首 yoa feat. 花隈千冬；第 5 首 (2025 airbrushed) 与 yoa feat. Protects-AI/2GENOM.。终点不是调音软件、上传器或曲库整体。 |
+
+2026-05-04 的「サーバー移行」另列成「后续运维」，来源仍是同一张 FrontPage，不并进同站换域。
+
 ## 修复前后（对照 006febb）
 
 | 位置 | 修复前 | 修复后 |

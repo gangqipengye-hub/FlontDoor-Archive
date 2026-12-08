@@ -10,5 +10,7 @@
 4) 换文件夹后 localStorage 不会跟着走，请用 JSON 迁移。不要清空浏览器、不要覆盖旧目录。
 
 自测样本：haishi-midi-test.json（V0.1 真实导出）与 exports/ 下同名文件。
+跨站示例：exports/musewiki-migration-card.json、exports/yoa-lineage-card.json。首页「浏览案例」不联网也能搜 ewyn、yoa、3868、3902、Cloudy Window、週休５日；「建自己的卡」写在这台浏览器里。再导入第三张卡也会出现在索引里。
 
 内置 FlontDoor / No.178 只读，导入不会把 No.178 升格成「已验证文件」。
+关系先看列表。窄屏上的关系图默认是收起的。
