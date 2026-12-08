@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>旧站家谱 V0.2 — FlontDoor 证据链</title>
+    <meta
+      name="description"
+      content="我们记录的是一条证据链，不是宣布找回了整个曲库。"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">跳到正文</a>
+
+    <header class="app-header">
+      <div class="wrap header-inner">
+        <a class="brand" href="#top" id="top">
+          旧站家谱
+          <small>V0.2 · schema <span id="schema-version">0.1.0</span>（兼容 V0.1 导出）</small>
+        </a>
+        <nav class="toc" aria-label="本页导航">
+          <a href="#timeline-section">站史时间线</a>
+          <a href="#works-section">曲目对照</a>
+          <a href="#builder-section">新建旧站</a>
+          <a href="#import-section">导入 JSON</a>
+          <a href="#open-questions">仍缺证据</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main" class="wrap">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-card">
+          <h1 id="hero-title">FlontDoor · 旧站家谱</h1>
+          <p class="thesis">
+            我们记录的是一条证据链，不是宣布找回了整个曲库。
+          </p>
+          <p class="hero-meta">
+            首发数据来自已结案的避难所调查与两首对照曲目。时区标注默认
+            Asia/Shanghai (UTC+8)。页面纯静态，可离线打开；自定义卡只保存在本机浏览器。
+            V0.2 支持把另一台设备导出的 JSON 安全导入（预览后再确认，不会自动覆盖）。
+          </p>
+          <div class="close-box" id="official-close"></div>
+          <div class="btn-row" style="margin-top: 0.85rem">
+            <button type="button" class="secondary" id="export-seed-md">
+              导出种子 Markdown
+            </button>
+            <button type="button" class="secondary" id="export-seed-json">
+              导出种子 JSON
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <section aria-labelledby="legend-title">
+        <h2 id="legend-title">状态图例</h2>
+        <p class="section-lead">
+          状态用文字标明；颜色只是辅助。打开任意节点时，请同时看「当年发生了什么」和「现在还能验证什么」。
+        </p>
+        <ul class="legend" id="status-legend"></ul>
+      </section>
+
+      <section id="timeline-section" aria-labelledby="timeline-title">
+        <h2 id="timeline-title">站史时间线</h2>
+        <p class="section-lead">
+          避难所接续的是<strong>社群交流</strong>（留言板），以及后来推进过的上传器；不是已证实的旧曲库整体迁移。
+          2006-07-29 的两条记录并列展示，互不覆盖。
+        </p>
+        <ol class="timeline" id="timeline"></ol>
+      </section>
+
+      <section id="works-section" aria-labelledby="works-title">
+        <h2 id="works-title">曲目对照：No.153 与 No.178</h2>
+        <p class="section-lead">
+          左侧是已验证文件的对照样本；右侧只有目录与下载跳转，MIDI
+          本体本轮未取得。桌面并排，窄屏自动单列。
+        </p>
+        <div class="works" id="works"></div>
+      </section>
+
+      <section id="open-questions" aria-labelledby="oq-title">
+        <h2 id="oq-title">哪些结论仍缺证据？</h2>
+        <p class="section-lead">下列问题保持开放，不在本页强行补齐。</p>
+        <ul class="unanswered" id="unanswered"></ul>
+      </section>
+
+
+      <section id="import-section" aria-labelledby="import-title">
+        <h2 id="import-title">导入证据卡（JSON）</h2>
+        <p class="section-lead">
+          在旧版或本机导出 JSON 后，可在此选择文件 → 预览 → 确认写入。
+          确认前不会改动本机已有记录。同 ID 且内容相同会跳过；同 ID 但内容不同默认保留本机版，你可显式勾选「另存为副本」。
+          内置 FlontDoor 种子只读，不会因导入变成重复卡。换目录或换设备后，请用 JSON 迁移（file:// 的 localStorage 按来源隔离）。
+        </p>
+        <div class="panel">
+          <div class="field">
+            <label for="import-file">选择 JSON 文件（仅本地读取）</label>
+            <input id="import-file" name="import-file" type="file" accept="application/json,.json" />
+          </div>
+          <p class="hint" id="import-status" role="status">尚未选择文件。</p>
+          <div id="import-preview" class="import-preview" hidden></div>
+          <div class="btn-row" id="import-actions" hidden>
+            <button type="button" id="import-confirm">确认导入所选</button>
+            <button type="button" class="secondary" id="import-cancel">取消（不写入）</button>
+          </div>
+        </div>
+      </section>
+
+      <section id="builder-section" aria-labelledby="builder-title">
+        <h2 id="builder-title">新建其他旧站的卡</h2>
+        <p class="section-lead">
+          数据结构没有写死成 FlontDoor。可新建站点、添加证据、刷新后仍在（localStorage），并导出
+          Markdown / JSON（含 schemaVersion）。也可从上方导入另一台设备的 JSON。
+          只接受 http/https 来源；输入按纯文本显示，不上传服务器。
+        </p>
+        <div class="builder-layout">
+          <div class="panel">
+            <h3 id="site-form-mode">新建旧站卡</h3>
+            <form id="site-form">
+              <div class="field">
+                <label for="site-name">旧站名称</label>
+                <input id="site-name" name="site-name" type="text" required />
+              </div>
+              <div class="field">
+                <label for="site-summary">一句话摘要</label>
+                <textarea id="site-summary" name="site-summary"></textarea>
+              </div>
+              <div class="field">
+                <label>
+                  <input id="site-test" name="site-test" type="checkbox" />
+                  标记为「测试样例」
+                </label>
+              </div>
+              <div class="field">
+                <label>
+                  <input
+                    id="site-unverified"
+                    name="site-unverified"
+                    type="checkbox"
+                    checked
+                  />
+                  标记为「未核验」
+                </label>
+                <p class="hint">真实第二站若未核验，请保持勾选，不要假装有考古结论。</p>
+              </div>
+              <div class="btn-row">
+                <button type="submit">保存到本机</button>
+                <button type="button" class="secondary" id="site-reset">
+                  清空表单 / 新建另一张
+                </button>
+              </div>
+            </form>
+          </div>
+          <div class="panel">
+            <h3>本机已存的旧站</h3>
+            <ul class="site-list" id="site-list"></ul>
+          </div>
+        </div>
+        <div class="panel" style="margin-top: 1rem" id="evidence-panel"></div>
+      </section>
+    </main>
+
+    <footer class="wrap">
+      <p>
+        旧站家谱 V0.2 · 研究工具，非正式 FlontDoor 产品页。不托管 MIDI、不部署、不爬取。
+        结案时间参考：2026-12-07 Asia/Shanghai (UTC+8)。
+      </p>
+    </footer>
+
+    <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+    <script src="js/data.js"></script>
+    <script src="js/app.js"></script>
+  </body>
+</html>

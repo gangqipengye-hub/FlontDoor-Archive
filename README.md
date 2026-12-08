@@ -29,3 +29,7 @@ python3 research/01-investigation/smf.py kanashii-response.gz
 ~~~
 
 [0BSD 许可](LICENSE)适用于项目中的 Python 工具。报告中的档案链接提供作品和历史软件的出处。公开再分发作品需遵循作者的使用说明。
+
+## 旧站家谱
+
+离线静态页在 [jiu-zhan-jiapu/](jiu-zhan-jiapu/)。用浏览器打开 [jiu-zhan-jiapu/index.html](jiu-zhan-jiapu/index.html)（支持 `file://`）。用法见该目录的 README。

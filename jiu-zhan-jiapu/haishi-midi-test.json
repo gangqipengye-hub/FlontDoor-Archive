@@ -1,0 +1,28 @@
+{
+  "schemaVersion": "0.1.0",
+  "exportedAt": "2026-12-07T01:49:00.365Z",
+  "timezoneNote": "Asia/Shanghai (UTC+8)；快照时间若来自 Wayback 会另注 UTC。",
+  "kind": "custom-site",
+  "site": {
+    "id": "site-mxcm3l30-0619b",
+    "name": "海市 MIDI 社",
+    "summary": "已编辑摘要：仍为测试样例，刷新后应保留。",
+    "isTestSample": true,
+    "unverified": true,
+    "createdAt": "2026-12-07T01:49:00.156Z",
+    "updatedAt": "2026-12-07T01:49:00.320Z"
+  },
+  "evidence": [
+    {
+      "id": "ev-mxcm3l68-3ewsp",
+      "title": "掲示板开板公告",
+      "claim": "测试主张：站长宣布掲示板开放（虚构，未核验）。",
+      "status": "当年公告",
+      "source": "https://example.com/haishi-midi/bbs-open",
+      "dateType": "event",
+      "eventDate": "2005-04-01",
+      "snapshotTime": null,
+      "queryTime": null
+    }
+  ]
+}

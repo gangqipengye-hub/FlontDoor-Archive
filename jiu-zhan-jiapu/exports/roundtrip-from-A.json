@@ -1,0 +1,39 @@
+{
+  "schemaVersion": "0.1.0",
+  "exportedAt": "2026-12-07T02:06:50.091Z",
+  "timezoneNote": "Asia/Shanghai (UTC+8)；快照时间若来自 Wayback 会另注 UTC。",
+  "kind": "custom-site",
+  "site": {
+    "id": "site-mxcmqii8-ku5q0",
+    "name": "往返验收站 A",
+    "summary": "设备 A 建卡，两证据，供导入到 B。",
+    "isTestSample": true,
+    "unverified": true,
+    "createdAt": "2026-12-07T02:06:49.904Z",
+    "updatedAt": "2026-12-07T02:06:49.904Z"
+  },
+  "evidence": [
+    {
+      "id": "ev-mxcmqiky-6iglq",
+      "title": "开站公告",
+      "claim": "主张一：公告存在（测试）",
+      "status": "当年公告",
+      "source": "https://example.com/a/announce",
+      "dateType": "event",
+      "eventDate": "2004-01-02",
+      "snapshotTime": null,
+      "queryTime": null
+    },
+    {
+      "id": "ev-mxcmqin8-2z6az",
+      "title": "目录页快照",
+      "claim": "主张二：仅有目录",
+      "status": "仅有目录/跳转",
+      "source": "https://example.com/a/catalog",
+      "dateType": "snapshot",
+      "eventDate": null,
+      "snapshotTime": "2004-02-03",
+      "queryTime": null
+    }
+  ]
+}
