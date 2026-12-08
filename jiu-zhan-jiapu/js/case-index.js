@@ -178,13 +178,50 @@
     return rec;
   }
 
-  // 只用于比较。展示用的标题仍是原文，包括全角数字。
+  // 只用于比较。展示用的标题仍是原文，包括全角数字和书名号。
+  function stripWrappedMarks(value) {
+    var pairs = ["《》", "「」", "『』"];
+    var guard = 0;
+    while (guard < 4) {
+      var hit = false;
+      var i;
+      for (i = 0; i < pairs.length; i++) {
+        var open = pairs[i].charAt(0);
+        var close = pairs[i].charAt(1);
+        if (
+          value.length >= 2 &&
+          value.charAt(0) === open &&
+          value.charAt(value.length - 1) === close
+        ) {
+          value = value.slice(1, -1).trim();
+          hit = true;
+          break;
+        }
+      }
+      if (!hit) break;
+      guard += 1;
+    }
+    return value;
+  }
+
   function fold(text) {
-    var value = String(text || "");
+    var value = String(text || "").trim();
     try {
       if (typeof value.normalize === "function") value = value.normalize("NFKC");
     } catch (e) {}
+    value = stripWrappedMarks(value);
     return value.toLowerCase();
+  }
+
+  function filenamesIn(text) {
+    var found = [];
+    var re = /[A-Za-z0-9_][A-Za-z0-9_.-]*\.mid/gi;
+    var match;
+    var source = String(text || "");
+    while ((match = re.exec(source))) {
+      if (found.indexOf(match[0]) === -1) found.push(match[0]);
+    }
+    return found;
   }
 
   function addWorks(out) {
@@ -198,10 +235,15 @@
         .concat(work.notes || [])
         .concat(work.dates && work.dates.queryNote ? [work.dates.queryNote] : []);
       var searchText = [];
+      var aliases = [];
       (work.evidence || []).forEach(function (ev) {
         if (!ev) return;
         searchText.push(ev.title || "", ev.claim || "", ev.source || "");
+        filenamesIn([ev.title, ev.claim, ev.source].join(" ")).forEach(function (name) {
+          if (aliases.indexOf(name) === -1) aliases.push(name);
+        });
       });
+      var aliasText = aliases.join(" ");
       out.push(
         makeRecord({
           id: "work:" + work.id,
@@ -224,7 +266,7 @@
         })
       );
       (work.evidence || []).forEach(function (ev, idx) {
-        if (!ev || ev.status === work.status) return;
+        if (!ev || ev === primary) return;
         out.push(
           makeRecord({
             id: "workev:" + work.id + ":" + idx,
@@ -241,8 +283,9 @@
             status: ev.status,
             sources: ev.source ? [{ label: ev.title, url: ev.source }] : [{ label: ev.title, url: "" }],
             date: ev.snapshotTime || ev.queryTime || ev.eventDate || "",
-            boundary: "这条不改变 " + work.number + " 的证据等级（仍是" + work.status + "）。",
-            summary: seed.site.summary
+            boundary: "这条不改变 " + work.number + " 的证据等级（仍是" + work.status + "）。MIDI 本体仍未取得。",
+            summary: seed.site.summary,
+            searchText: aliasText
           })
         );
       });
@@ -406,7 +449,7 @@
     if (work && (work === q || work.indexOf(q) === 0)) return 0;
     if (title === q || title.indexOf(q) === 0) return 0;
     if (work && work.indexOf(q) !== -1) return 0;
-    if (title.indexOf(q) !== -1) return 1;
+    if (title.indexOf(q) !== -1 && q.indexOf(".") === -1) return 1;
     return 2;
   }
 
