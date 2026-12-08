@@ -41,6 +41,8 @@ schemaVersion 仍为 **0.1.0**（导出兼容 V0.1）；应用版本号为 V0.2�
 | `css/style.css` | 样式 |
 | `js/data.js` | FlontDoor 种子数据（只读） |
 | `js/app.js` | 渲染、建卡、导入 |
+| `js/graph.js` | 证据关系图（只读，不改 schemaVersion） |
+| `RELATION-SOURCES.md` | 已证实连线与出处对照；未证实事项没有箭头 |
 | `exports/haishi-midi-test.json` | V0.1 真实导出样本（导入自测用） |
 | `TEST-RESULTS-v0.2.md` | V0.2 验收记录 |
 

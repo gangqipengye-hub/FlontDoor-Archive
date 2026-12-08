@@ -786,3 +786,210 @@ pre.export-preview {
 #import-section .panel {
   max-width: 100%;
 }
+
+.graph-layout {
+  display: grid;
+  gap: 0.75rem;
+  min-width: 0;
+}
+
+.graph-board {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  min-width: 0;
+}
+
+.graph-row {
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+  min-width: 0;
+}
+
+.graph-row-label {
+  margin: 0;
+  color: var(--muted);
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+}
+
+.graph-row-anchor {
+  margin: 0;
+  color: var(--muted);
+  font-size: 0.86rem;
+  align-self: start;
+}
+
+.graph-node,
+.graph-edge {
+  width: 100%;
+  max-width: 100%;
+  margin: 0;
+  text-align: left;
+  font: inherit;
+  color: var(--ink);
+  background: var(--bg-card);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  padding: 0.7rem 0.8rem;
+  cursor: pointer;
+}
+
+.graph-node {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.graph-node-name {
+  font-weight: 700;
+}
+
+.graph-node-mark {
+  color: var(--muted);
+  font-size: 0.86rem;
+}
+
+.graph-edges {
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+  min-width: 0;
+}
+
+.graph-edge {
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+}
+
+.graph-line {
+  flex: 0 0 2.25rem;
+  height: 2px;
+  background: var(--accent);
+  position: relative;
+}
+
+.graph-line::after {
+  content: "";
+  position: absolute;
+  right: -1px;
+  top: -4px;
+  border-top: 5px solid transparent;
+  border-bottom: 5px solid transparent;
+  border-left: 7px solid var(--accent);
+}
+
+.graph-edge-words {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.graph-edge-label {
+  font-weight: 700;
+}
+
+.graph-edge-route {
+  color: var(--muted);
+  font-size: 0.86rem;
+  overflow-wrap: anywhere;
+}
+
+.graph-node.is-selected,
+.graph-edge.is-selected {
+  border-color: var(--accent);
+  background: var(--accent-soft);
+}
+
+.graph-card {
+  background: var(--bg-card);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 0.85rem 0.9rem;
+  min-width: 0;
+}
+
+.graph-card h3,
+.graph-card h4 {
+  margin: 0.7rem 0 0.25rem;
+}
+
+.graph-card h3 {
+  margin-top: 0;
+}
+
+.graph-card p,
+.graph-card li {
+  overflow-wrap: anywhere;
+}
+
+.graph-marks,
+.graph-sources {
+  margin: 0.25rem 0 0;
+  padding-left: 1.1rem;
+}
+
+.graph-route {
+  color: var(--muted);
+  margin-top: 0;
+}
+
+.graph-relations {
+  min-width: 0;
+}
+
+.graph-relations h3,
+.graph-boundary h3 {
+  margin: 0 0 0.35rem;
+  font-size: 1.05rem;
+}
+
+.graph-relation-list {
+  margin: 0;
+  padding-left: 1.2rem;
+}
+
+.graph-relation-list li {
+  margin: 0.4rem 0;
+}
+
+.graph-boundary {
+  margin: 0;
+  padding: 0.75rem 0.9rem;
+  background: var(--warn-bg);
+  color: var(--ink);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  min-width: 0;
+}
+
+.graph-boundary ul {
+  margin: 0;
+  padding-left: 1.15rem;
+}
+
+.graph-boundary li {
+  margin: 0.3rem 0;
+}
+
+@media (min-width: 860px) {
+  .graph-layout {
+    grid-template-columns: minmax(0, 1.35fr) minmax(0, 0.9fr);
+    align-items: start;
+  }
+
+  .graph-row {
+    display: grid;
+    grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.2fr) minmax(0, 0.95fr);
+    gap: 0.7rem;
+    align-items: stretch;
+  }
+
+  .graph-row-label {
+    grid-column: 1 / -1;
+  }
+}

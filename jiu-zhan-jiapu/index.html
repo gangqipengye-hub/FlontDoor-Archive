@@ -21,6 +21,7 @@
         </a>
         <nav class="toc" aria-label="本页导航">
           <a href="#timeline-section">站史时间线</a>
+          <a href="#graph-section">证据关系</a>
           <a href="#works-section">曲目对照</a>
           <a href="#builder-section">新建旧站</a>
           <a href="#import-section">导入 JSON</a>
@@ -68,6 +69,29 @@
           2006-07-29 的两条记录并列展示，互不覆盖。
         </p>
         <ol class="timeline" id="timeline"></ol>
+      </section>
+
+      <section id="graph-section" aria-labelledby="graph-title">
+        <h2 id="graph-title">证据关系图</h2>
+        <p class="section-lead">
+          已证实的连线分成三组，来源不混用：建站动机只用 2006-06-30 博文；GeoCities 入口只用 mixi 公告；上传器装机和两次使用迹象按日期单列，终点是作品上传器。
+          图下面的列表写出同一批连线。不看图也能读。未证实的事只写在边界里，没有箭头。
+        </p>
+        <div class="graph-layout">
+          <div class="graph-board" id="graph-board"></div>
+          <article class="graph-card" id="graph-card" aria-live="polite">
+            <p>点一条关系，或点一个地点。</p>
+          </article>
+        </div>
+        <div class="graph-relations">
+          <h3 id="graph-lines-title">已证实连线（不看图也能读）</h3>
+          <ol id="graph-relation-list" aria-labelledby="graph-lines-title"></ol>
+          <p class="hint">
+            同一张对照表写在
+            <a href="RELATION-SOURCES.md">RELATION-SOURCES.md</a>。
+          </p>
+        </div>
+        <div id="graph-boundary"></div>
       </section>
 
       <section id="works-section" aria-labelledby="works-title">
@@ -172,5 +196,6 @@
 
     <script src="js/data.js"></script>
     <script src="js/app.js"></script>
+    <script src="js/graph.js"></script>
   </body>
 </html>
