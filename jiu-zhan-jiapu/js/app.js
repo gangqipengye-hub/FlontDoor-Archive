@@ -495,9 +495,36 @@
     return stack;
   }
 
+  function timelineGlance(node) {
+    var map = {
+      "tl-2006-06-30": "原站关掉以后，避难所里大家还在接着聊天讨论。",
+      "tl-2006-07-19":
+        "2006 年 7 月，muracchi 问了教程，葉月まっつん给了网址。教程存档找到了，样例没播放过。",
+      "tl-2006-07-29": "2006 年 7 月 29 日，管理员说上传作品用的工具差不多装好、测好了。",
+      "tl-2006-12":
+        "2006 年 12 月的讨论里能看出有人在用这个上传工具，但没人能确认当时真的上传成功了。",
+      "tl-2007-03-11": "2007 年公告说公开测试的是一个叫 FLKEDIT 的编辑软件，不是上传工具。"
+    };
+    return map[node.id] || node.title;
+  }
+
+  function moreFold(children) {
+    var more = el("details", { className: "plain-more" });
+    more.appendChild(
+      el("summary", null, [
+        el("span", { className: "when-closed", text: "看详细证据" }),
+        el("span", { className: "when-open", text: "收起" })
+      ])
+    );
+    (children || []).forEach(function (child) {
+      if (child) more.appendChild(child);
+    });
+    return more;
+  }
+
   function renderOpenableTimelineCard(node) {
     var details = el("details", { className: "tl-card tl-openable", id: node.id });
-    var afford = el("span", { className: "tl-affordance", text: "点开核对" });
+    var afford = el("span", { className: "tl-affordance", text: "看详细证据" });
     var summary = el("summary", { className: "tl-summary" });
     summary.appendChild(
       el("div", { className: "tl-head" }, [
@@ -506,6 +533,7 @@
         afford
       ])
     );
+    summary.appendChild(el("p", { className: "glance", text: timelineGlance(node) }));
     summary.appendChild(el("h3", { text: node.title }));
     details.appendChild(summary);
 
@@ -530,7 +558,7 @@
     details.appendChild(body);
 
     details.addEventListener("toggle", function () {
-      afford.textContent = details.open ? "收起" : "点开核对";
+      afford.textContent = details.open ? "收起" : "看详细证据";
     });
     if ((location.hash || "") === "#" + node.id) {
       details.open = true;
@@ -564,8 +592,10 @@
         statusBadge(node.status)
       ]);
       card.appendChild(head);
+      card.appendChild(el("p", { className: "glance", text: timelineGlance(node) }));
       card.appendChild(el("h3", { text: node.title }));
-      card.appendChild(el("p", { className: "tl-claim", text: node.claim }));
+      var folded = [];
+      folded.push(el("p", { className: "tl-claim", text: node.claim }));
 
       if (node.parallel && node.records) {
         var par = el("div", { className: "parallel" });
@@ -579,7 +609,7 @@
           ]));
           par.appendChild(box);
         });
-        card.appendChild(par);
+        folded.push(par);
       }
 
       var grid = el("div", { className: "tl-grid" }, [
@@ -592,7 +622,7 @@
           document.createTextNode(node.whatVerifiableNow)
         ])
       ]);
-      card.appendChild(grid);
+      folded.push(grid);
 
       if (node.unproven && node.unproven.length) {
         var up = el("ul", { className: "unproven" });
@@ -601,7 +631,7 @@
             text: "未证实 / 边界：" + node.unproven.join("；")
           })
         );
-        card.appendChild(up);
+        folded.push(up);
       }
 
       if (node.sources && node.sources.length && !node.parallel) {
@@ -609,8 +639,10 @@
         node.sources.forEach(function (s) {
           src.appendChild(sourceLink(s.label, s.url));
         });
-        card.appendChild(src);
+        folded.push(src);
       }
+
+      card.appendChild(moreFold(folded));
 
       list.appendChild(el("li", null, [card]));
     });
@@ -629,13 +661,21 @@
         text: work.number + "《" + work.title + "》"
       })
     );
-    card.appendChild(
+    var glance =
+      work.id === "work-153"
+        ? "找到了存档里的曲文件，确认能用。"
+        : work.id === "work-178"
+          ? "只知道它在目录里，旧站有个跳转指向它的文件，但曲文件本身没拿到。还有一个私人存档打不开，查不了。"
+          : work.role || "";
+    card.appendChild(el("p", { className: "glance", text: glance }));
+    var folded = [];
+    folded.push(
       el("p", {
         className: "work-meta",
         text: "作者 " + work.author + " ／ 账号 " + work.account
       })
     );
-    card.appendChild(el("p", { className: "work-role", text: work.role }));
+    folded.push(el("p", { className: "work-role", text: work.role }));
 
     if (work.file) {
       var fb = el("div", { className: "file-box" });
@@ -651,9 +691,9 @@
             work.file.sha256
         )
       );
-      card.appendChild(fb);
+      folded.push(fb);
     } else {
-      card.appendChild(
+      folded.push(
         el("div", {
           className: "no-file-box",
           text: "本轮未取得 MIDI 本体。无哈希、无播放器。"
@@ -686,7 +726,7 @@
       dl.appendChild(el("dt", { text: "查询说明" }));
       dl.appendChild(el("dd", { text: work.dates.queryNote }));
     }
-    card.appendChild(dl);
+    folded.push(dl);
 
     var evUl = el("ul", { className: "ev-list" });
     (work.evidence || []).forEach(function (ev) {
@@ -726,16 +766,17 @@
       }
       evUl.appendChild(li);
     });
-    card.appendChild(evUl);
+    folded.push(evUl);
 
     if (work.notes && work.notes.length) {
       var notes = el("ul", { className: "notes" });
       work.notes.forEach(function (n) {
         notes.appendChild(el("li", { text: n }));
       });
-      card.appendChild(notes);
+      folded.push(notes);
     }
 
+    card.appendChild(moreFold(folded));
     return card;
   }
 

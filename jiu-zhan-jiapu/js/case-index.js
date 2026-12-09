@@ -550,6 +550,45 @@
     });
   }
 
+  var GLANCE = {
+    "work:work-153": "找到了存档里的曲文件，确认能用。",
+    "work:work-178":
+      "只知道它在目录里，旧站有个跳转指向它的文件，但曲文件本身没拿到。还有一个私人存档打不开，查不了。",
+    "workev:work-178:1": "旧站有个跳转指向这首的文件，但曲文件本身没拿到。",
+    "workev:work-178:2": "还有一个私人存档打不开，查不了。",
+    "timeline:tl-2006-07-19":
+      "2006 年 7 月，muracchi 问了教程，葉月まっつん给了网址。教程存档找到了，样例没播放过。",
+    "site-musewiki-20261208:ev-musewiki-url-2021-12-05": "2021 年 12 月 5 日，它换了网址。",
+    "site-musewiki-20261208:ev-musewiki-server-2026-05-04":
+      "2026 年 5 月 4 日，它换了服务器系统。这是另一件事。",
+    "site-musewiki-20261208:ev-musewiki-kato-side":
+      "网站还在，不代表里面每页、每首曲子都原样搬过来了。",
+    "site-yoa-lineage-20261208:ev-lineage-3868-catalog":
+      "旧站上 No.3868《Cloudy Window》是 yoa 投稿的（账号 ewyn），记录日期是 2005 年。原曲文件还没找到。",
+    "site-yoa-lineage-20261208:ev-lineage-3902-catalog":
+      "旧站上 No.3902《週休５日》是 yoa 投稿的（账号 ewyn），记录日期是 2005 年。原曲文件还没找到。",
+    "site-yoa-lineage-20261208:ev-lineage-ewyn-userlist":
+      "旧站账号 ewyn 的显示名是 yoa。这只对照名字，原曲文件还没找到。",
+    "site-yoa-lineage-20261208:ev-lineage-3868-2023":
+      "2023 年专辑《曇雲》里，这首作为只有 CD 版才有的附加曲收录了。还没听音频做对比。",
+    "site-yoa-lineage-20261208:ev-lineage-3902-2023":
+      "2023 年专辑《曇雲》里，这首作为只有 CD 版才有的附加曲收录了。还没听音频做对比。",
+    "site-yoa-lineage-20261208:ev-lineage-3868-2025":
+      "2025 年的专辑里，这首进了正式曲目，名字后面多了副标题 ～曇った窓ガラス～。还没听音频做对比。",
+    "site-yoa-lineage-20261208:ev-lineage-3902-2025":
+      "2025 年的专辑里，这首进了正式曲目，名字后面多了副标题 (20年後）。还没听音频做对比。",
+    "edge:why": "原站关掉以后，避难所里大家还在接着聊天讨论。",
+    "edge:entrance": "公告里写了避难所的入口地址。",
+    "edge:upload": "2006 年 7 月 29 日，管理员说上传作品用的工具差不多装好、测好了。",
+    "edge:use-cap":
+      "2006 年 12 月的讨论里能看出有人在用这个上传工具，但没人能确认当时真的上传成功了。",
+    "edge:use-page": "建站的人说分页本来该变多，结果没有。这只说明有人在用，没确认上传成功。"
+  };
+
+  function glanceLine(rec) {
+    return GLANCE[rec.id] || "";
+  }
+
   function heading(rec) {
     var parts = [rec.siteName || "（未写站名）"];
     if (rec.numberLabel) parts.push(rec.numberLabel);
@@ -569,7 +608,7 @@
     if (!detail) return;
     detail.textContent = "";
     if (!rec) {
-      detail.appendChild(el("p", { text: "点一条案例，查看主张、核验状态和来源。" }));
+      detail.appendChild(el("p", { text: "点一条，看详细记录。" }));
       return;
     }
     detail.appendChild(el("h3", { text: heading(rec), id: "case-detail-title", tabindex: "-1" }));
@@ -682,12 +721,13 @@
       li.setAttribute("data-number", rec.number || "");
       li.setAttribute("data-relation", rec.relationType || "");
       li.appendChild(el("h3", { text: heading(rec) }));
-      if (rec.originNote) {
-        li.appendChild(el("p", { className: "case-origin", text: rec.originNote }));
-      }
-      var who = personLine(rec);
-      if (who) li.appendChild(el("p", { className: "hint", text: who }));
-      li.appendChild(el("p", { className: "case-claim", text: rec.claim }));
+      var glance = glanceLine(rec);
+      li.appendChild(
+        el("p", {
+          className: glance ? "case-claim case-glance" : "case-claim",
+          text: glance || rec.claim
+        })
+      );
       var meta = el("p", { className: "case-meta" });
       meta.appendChild(
         el("span", {
@@ -696,27 +736,11 @@
         })
       );
       li.appendChild(meta);
-      var src = rec.sources[0];
-      var srcP = el("p", { className: "case-source" });
-      srcP.appendChild(document.createTextNode("来源："));
-      if (src && isHttp(src.url)) {
-        srcP.appendChild(
-          el("a", {
-            href: src.url,
-            target: "_blank",
-            rel: "noopener noreferrer",
-            text: src.label || src.url
-          })
-        );
-      } else {
-        srcP.appendChild(document.createTextNode(src && src.label ? src.label + "（无公开 URL）" : "（无公开 URL）"));
-      }
-      li.appendChild(srcP);
       li.appendChild(
         el("button", {
           type: "button",
           className: "secondary case-open",
-          text: rec.id === selectedId ? "正在查看" : "查看这条",
+          text: rec.id === selectedId ? "正在看" : "看详细证据",
           "aria-pressed": rec.id === selectedId ? "true" : "false",
           "data-case-id": rec.id,
           onClick: function () {
