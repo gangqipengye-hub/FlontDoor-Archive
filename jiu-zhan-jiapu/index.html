@@ -23,6 +23,7 @@
     <link rel="stylesheet" href="third-party/metube/css/official-glass-bar.css" />
     <link rel="stylesheet" href="third-party/metube/css/glass-motion.css" />
     <link rel="stylesheet" href="css/glass-bridge.css" />
+    <link rel="stylesheet" href="css/apple-layout.css" />
     <script src="third-party/metube/js/motion-prefs.js"></script>
     <script>
       try {
@@ -54,18 +55,19 @@
     <header class="app-header topbar">
       <div class="wrap header-inner">
         <a class="brand" href="#top" id="top">
-          旧站家谱
+          <span class="brand-name">旧站家谱</span>
           <small>V0.2 · schema <span id="schema-version">0.1.0</span>（兼容 V0.1 导出）</small>
         </a>
         <nav class="toc" aria-label="本页导航">
+          <a href="#findings">查到了什么</a>
           <a href="#cases-section">浏览案例</a>
-          <a href="#builder-section">建自己的卡</a>
-          <a href="#timeline-section">站史时间线</a>
+          <a href="#timeline-section">时间线</a>
           <a href="#tl-2006-07-19">07-19 互教</a>
-          <a href="#graph-section">证据关系</a>
-          <a href="#works-section">曲目对照</a>
-          <a href="#import-section">备份 / 导入</a>
-          <a href="#open-questions">仍缺证据</a>
+          <a href="#works-section">两首对照</a>
+          <a href="#graph-section">关系</a>
+          <a href="#builder-section">建自己的卡</a>
+          <a href="#import-section">备份</a>
+          <a href="#open-questions">还不知道</a>
         </nav>
         <button type="button" class="button secondary" id="visual-toggle" data-open-visual aria-controls="visual-panel" aria-expanded="false">外观</button>
       </div>
@@ -77,45 +79,91 @@
           <div class="page-heading">
             <h1 id="hero-title"><span class="decrypt-text">FlontDoor · 旧站家谱</span></h1>
           </div>
-          <p class="thesis">
-            我们记录的是一条证据链，不是宣布找回了整个曲库。
+          <p class="hero-sub">查到了什么，写在下面。不是说整站的曲子都找回来了。</p>
+          <p class="apple-links">
+            <a href="#findings">先看查到了什么</a>
+            <a href="#cases-section">搜索案例</a>
           </p>
-          <p class="hero-meta">
-            首发数据来自已结案的避难所调查与两首对照曲目。时区标注默认
-            Asia/Shanghai (UTC+8)。页面纯静态，可离线打开；自定义卡只保存在本机浏览器。
-            换了文件夹后，请从原目录导出备份，再到这里恢复。V0.2 导入前会先预览，确认后才写入。
-          </p>
-          <nav class="btn-row entry-row" aria-label="首页入口">
-            <a class="btn" href="#cases-section">浏览案例</a>
-            <a class="btn secondary" href="#tl-2006-07-19">2006-07-19 留言互教</a>
-            <a class="btn secondary" href="#builder-section">建自己的卡</a>
-          </nav>
-          <div class="close-box" id="official-close"></div>
-          <div class="btn-row" style="margin-top: 0.85rem">
-            <button type="button" class="secondary" id="export-seed-md">
-              导出种子 Markdown
-            </button>
-            <button type="button" class="secondary" id="export-seed-json">
-              导出种子 JSON
-            </button>
-          </div>
         </div>
       </section>
 
+      <div id="findings" class="findings">
+        <section class="home-section finding" aria-labelledby="find-refuge">
+          <h2 id="find-refuge">避难所后来怎样了</h2>
+          <ul class="finding-list">
+            <li>原站关掉以后，避难所里大家还在接着聊天讨论。</li>
+            <li>2006 年 7 月 29 日，管理员说上传作品用的工具差不多装好、测好了。</li>
+            <li>2006 年 12 月的讨论里能看出有人在用这个上传工具，但没人能确认当时真的上传成功了。</li>
+            <li>2007 年公告说公开测试的是一个叫 FLKEDIT 的编辑软件，不是上传工具。</li>
+            <li>避难所的作品有没有打包发布过，不知道。</li>
+            <li>原站的曲子有没有搬进避难所，也不知道。</li>
+          </ul>
+          <p class="apple-links"><a href="#timeline-section">按时间看这些事</a></p>
+        </section>
+
+        <section class="home-section finding" aria-labelledby="find-yoa">
+          <h2 id="find-yoa">yoa 的两首曲子</h2>
+          <ul class="finding-list">
+            <li>旧站上，No.3868《Cloudy Window》和 No.3902《週休５日》都是 yoa 投稿的（旧站账号 <code>ewyn</code>），记录日期是 2005 年。</li>
+            <li>2023 年的专辑《曇雲》里，这两首作为只有 CD 版才有的附加曲收录了。专辑致谢里写了 FlontDoor 和避难所。</li>
+            <li>2025 年的专辑《夜明けを探す旅の追想曲》里，这两首进了正式曲目。名字后面多了副标题：<code>～曇った窓ガラス～</code> 和 <code>(20年後）</code>。</li>
+            <li>还没听音频做对比，所以不能说新旧版本是同一个编曲。旧站上的原曲文件也还没找到。</li>
+          </ul>
+          <p class="apple-links"><a href="#cases-section">看这两首的记录</a></p>
+        </section>
+
+        <section class="home-section finding" aria-labelledby="find-midi">
+          <h2 id="find-midi">大家互相教做 MIDI</h2>
+          <ul class="finding-list">
+            <li>2006 年 7 月，避难所博客的留言里，muracchi 问 MIDIFlick「虎の巻」（教程）的事。</li>
+            <li>葉月まっつん 回复了他，给了教程网址。muracchi 说看过以后觉得有帮助。</li>
+            <li>那篇教程的存档找到了，是 2005 年存下的。它讲的是怎么做出一种铜锣式的节奏。</li>
+            <li>教程附带的样例文件只看到了文件开头，没有播放过。</li>
+          </ul>
+          <p class="apple-links"><a href="#tl-2006-07-19">看 2006-07-19 的留言</a></p>
+        </section>
+
+        <section class="home-section finding" aria-labelledby="find-works">
+          <h2 id="find-works">两首对照的曲子</h2>
+          <ul class="finding-list">
+            <li>No.153《悲しみの棲む森》：找到了存档里的曲文件，确认能用。</li>
+            <li>No.178《夜のヒミツ基地》：只知道它在目录里，旧站有个跳转指向它的文件，但曲文件本身没拿到。还有一个私人存档打不开，查不了。</li>
+          </ul>
+          <p class="apple-links"><a href="#works-section">看这两首的对照</a></p>
+        </section>
+
+        <section class="home-section finding" aria-labelledby="find-muse">
+          <h2 id="find-muse">另一个网站 MuseWiki</h2>
+          <ul class="finding-list">
+            <li>2021 年 12 月 5 日，它换了网址。</li>
+            <li>2026 年 5 月 4 日，它换了服务器系统。</li>
+            <li>这是两件分开的事。网站还在，不代表里面每页、每首曲子都原样搬过来了。</li>
+          </ul>
+          <p class="apple-links"><a href="#cases-section">看 MuseWiki 的记录</a></p>
+        </section>
+      </div>
+
+      <details class="plain-more archive-close">
+        <summary><span class="when-closed">结案原文</span><span class="when-open">收起</span></summary>
+        <div class="close-box" id="official-close"></div>
+      </details>
+
       <section class="home-section" aria-labelledby="legend-title">
-        <h2 id="legend-title">状态图例</h2>
-        <p class="section-lead">
-          状态用文字标明；颜色只是辅助。打开任意节点时，请同时看「当年发生了什么」和「现在还能验证什么」。
-        </p>
+        <h2 id="legend-title">这些标记</h2>
+        <p class="section-lead">颜色只是辅助。打开一条时，看当年发生了什么，也看现在还能查到什么。</p>
         <ul class="legend" id="status-legend"></ul>
       </section>
 
       <section class="home-section" id="cases-section" aria-labelledby="cases-title">
         <h2 id="cases-title">浏览案例</h2>
-        <p class="section-lead">
-          在本机索引里按站名、作者、作品或编号查找。搜索不联网。同名的多条会并列，写上站点和编号，不会并成一条。
-          没导入时也会载入 MuseWiki 和 yoa 两张只读示例；之后新建或导入的卡进同一份索引，不按固定站名写死。
-        </p>
+        <p class="section-lead">搜站名、作者、曲子或编号。点一条，再看详细记录。</p>
+        <details class="plain-more">
+          <summary><span class="when-closed">搜索说明</span><span class="when-open">收起</span></summary>
+          <p>
+            在本机索引里按站名、作者、作品或编号查找。搜索不联网。同名的多条会并列，写上站点和编号，不会并成一条。
+            没导入时也会载入 MuseWiki 和 yoa 两张只读示例；之后新建或导入的卡进同一份索引，不按固定站名写死。
+          </p>
+        </details>
         <p id="case-storage-note" class="storage-hint" hidden></p>
         <form id="case-filter" class="case-filters" role="search">
           <div class="field">
@@ -150,21 +198,29 @@
 
       <section class="home-section" id="timeline-section" aria-labelledby="timeline-title">
         <h2 id="timeline-title">站史时间线</h2>
-        <p class="section-lead">
-          避难所接续的是<strong>社群交流</strong>（留言板），以及后来推进过的上传器；不是已证实的旧曲库整体迁移。
-          2006-07-29 的两条记录并列展示，互不覆盖。
-          July 19, 2006 那张卡只记录留言里的 MIDIFlick 用法互教，点开后按「留言」「教程存档」「样例文件头」回查。不画迁移边。
-        </p>
+        <p class="section-lead">按时间看。点开一条，才是当时的原文和来源。</p>
+        <details class="plain-more">
+          <summary><span class="when-closed">这段在说什么</span><span class="when-open">收起</span></summary>
+          <p>
+            避难所接续的是<strong>社群交流</strong>（留言板），以及后来推进过的上传器；不是已证实的旧曲库整体迁移。
+            2006-07-29 的两条记录并列展示，互不覆盖。
+            July 19, 2006 那张卡只记录留言里的 MIDIFlick 用法互教，点开后按「留言」「教程存档」「样例文件头」回查。不画迁移边。
+          </p>
+        </details>
         <ol class="timeline" id="timeline"></ol>
       </section>
 
       <section class="home-section" id="graph-section" aria-labelledby="graph-title">
         <h2 id="graph-title">证据关系</h2>
-        <p class="section-lead">
-          先读列表。点一条关系，或点「另建避难所」「同站换域」「后续发行」，详情写出起点、关系、终点、依据、日期和边界。
-          另建避难所沿用已经分开的建站动机和 GeoCities 入口，不新画箭头。上传器仍单独落在作品上传器，不跟曲库或调音软件混成一个节点。
-          窄屏默认收起关系图。
-        </p>
+        <p class="section-lead">点一条，看两件事是怎么连上的。</p>
+        <details class="plain-more">
+          <summary><span class="when-closed">怎么读这些关系</span><span class="when-open">收起</span></summary>
+          <p>
+            先读列表。点一条关系，或点「另建避难所」「同站换域」「后续发行」，详情写出起点、关系、终点、依据、日期和边界。
+            另建避难所沿用已经分开的建站动机和 GeoCities 入口，不新画箭头。上传器仍单独落在作品上传器，不跟曲库或调音软件混成一个节点。
+            窄屏默认收起关系图。
+          </p>
+        </details>
         <div class="relation-tags" id="relation-tags" role="group" aria-label="关系标签"></div>
         <div class="graph-relations">
           <h3 id="graph-lines-title">已证实连线（不看图也能读）</h3>
@@ -189,32 +245,42 @@
 
       <section class="home-section" id="works-section" aria-labelledby="works-title">
         <h2 id="works-title">曲目对照：No.153 与 No.178</h2>
-        <p class="section-lead">
-          左侧是已验证文件的对照样本；右侧只有目录与下载跳转，MIDI
-          本体本轮未取得。桌面并排，窄屏自动单列。
-        </p>
+        <p class="section-lead">一首确认能用。另一首只在目录里，曲文件没拿到。</p>
+        <details class="plain-more">
+          <summary><span class="when-closed">对照说明</span><span class="when-open">收起</span></summary>
+          <p>
+            左侧是已验证文件的对照样本；右侧只有目录与下载跳转，MIDI
+            本体本轮未取得。桌面并排，窄屏自动单列。
+          </p>
+        </details>
         <div class="works" id="works"></div>
       </section>
 
       <section class="home-section" id="open-questions" aria-labelledby="oq-title">
-        <h2 id="oq-title">哪些结论仍缺证据？</h2>
-        <p class="section-lead">下列问题保持开放，不在本页强行补齐。</p>
+        <h2 id="oq-title">还不知道的事</h2>
+        <p class="section-lead">这几件事还没有答案。</p>
         <ul class="unanswered" id="unanswered"></ul>
       </section>
 
 
       <section class="home-section" id="import-section" aria-labelledby="import-title">
         <h2 id="import-title">备份与导入</h2>
-        <p class="section-lead">
-          「备份我的全部笔记」导出整库 JSON，kind 为 <code>jiapu-notes-backup</code>。里面只有本机个人笔记，不含内置 FlontDoor 种子，也不含只读示例。
-          从备份恢复或导入单张 <code>custom-site</code> JSON 时，会先校验整份，再预览新增、相同、冲突各多少条。冲突默认保留当前记录。点取消不会写入。
-          换了文件夹或重新解压后，如果这里还是空的，请从原目录导出备份，再到这里恢复。
-          <code>file://</code> 的 localStorage 按目录隔离。保存会重读并按卡片合并，同一张卡冲突会停下来问你；两页若在重读和写入的缝隙里同时保存，后写入的仍可能盖住先写入的。这不是原子锁。
-          可导入示例：<code>exports/musewiki-migration-card.json</code>、<code>exports/yoa-lineage-card.json</code>、<code>exports/sample-notes-backup.json</code>（假卡整库备份）。
-        </p>
+        <p class="section-lead">笔记存在这台浏览器里。可以整份备份，也可以导入以前的卡。</p>
+        <details class="plain-more">
+          <summary><span class="when-closed">备份和导入说明</span><span class="when-open">收起</span></summary>
+          <p>
+            「备份我的全部笔记」导出整库 JSON，kind 为 <code>jiapu-notes-backup</code>。里面只有本机个人笔记，不含内置 FlontDoor 种子，也不含只读示例。
+            从备份恢复或导入单张 <code>custom-site</code> JSON 时，会先校验整份，再预览新增、相同、冲突各多少条。冲突默认保留当前记录。点取消不会写入。
+            换了文件夹或重新解压后，如果这里还是空的，请从原目录导出备份，再到这里恢复。
+            <code>file://</code> 的 localStorage 按目录隔离。保存会重读并按卡片合并，同一张卡冲突会停下来问你；两页若在重读和写入的缝隙里同时保存，后写入的仍可能盖住先写入的。这不是原子锁。
+            可导入示例：<code>exports/musewiki-migration-card.json</code>、<code>exports/yoa-lineage-card.json</code>、<code>exports/sample-notes-backup.json</code>（假卡整库备份）。
+          </p>
+        </details>
         <div class="panel">
           <div class="btn-row">
             <button type="button" id="backup-notes">备份我的全部笔记</button>
+            <button type="button" class="secondary" id="export-seed-md">导出种子 Markdown</button>
+            <button type="button" class="secondary" id="export-seed-json">导出种子 JSON</button>
           </div>
           <div class="field">
             <label for="import-file">从备份恢复，或导入单张 JSON（仅本地读取）</label>
@@ -231,11 +297,15 @@
 
       <section class="home-section" id="builder-section" aria-labelledby="builder-title">
         <h2 id="builder-title">新建其他旧站的卡</h2>
-        <p class="section-lead">
-          数据结构没有写死成 FlontDoor。可新建站点、添加证据、刷新后仍在（localStorage），并导出
-          Markdown / JSON（含 schemaVersion）。整库备份在「备份与导入」。
-          只接受 http/https 来源；输入按纯文本显示，不上传服务器。
-        </p>
+        <p class="section-lead">给别的旧站建一张卡。只存在这台浏览器里。</p>
+        <details class="plain-more">
+          <summary><span class="when-closed">建卡说明</span><span class="when-open">收起</span></summary>
+          <p>
+            数据结构没有写死成 FlontDoor。可新建站点、添加证据、刷新后仍在（localStorage），并导出
+            Markdown / JSON（含 schemaVersion）。整库备份在「备份与导入」。
+            只接受 http/https 来源；输入按纯文本显示，不上传服务器。
+          </p>
+        </details>
         <p id="protection-note" class="hint"></p>
         <div id="storage-banner" class="storage-banner" hidden role="alert"></div>
         <p id="storage-empty-hint" class="storage-hint" hidden></p>
