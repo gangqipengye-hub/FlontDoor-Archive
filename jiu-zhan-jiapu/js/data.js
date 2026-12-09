@@ -254,7 +254,9 @@ window.JIAPU_SEED = {
           source:
             "https://web.archive.org/web/20020724160530id_/http://www.rukaf.net/flontdoor/lib.cgi?action=getfile&number=178&type=midi",
           dateType: "snapshot",
-          snapshotTime: "2002-07-24/25"
+          snapshotTime: "2002-07-24/25",
+          displayNote:
+            "2002-07-24 16:05:30 UTC 与北京时间次日 00:05:30 是同一次捕获。原文日期仍是「2002-07-24/25」。"
         },
         {
           title: "私有 ARC 索引",
@@ -262,7 +264,8 @@ window.JIAPU_SEED = {
           status: "查询受阻",
           source: null,
           dateType: "query",
-          queryTime: "2026-12-07 通宵排查（公开路径）"
+          queryTime: "2026-12-07 通宵排查（公开路径）",
+          displayNote: "索引查阅受阻，不是存档捕获。没有可点击链接。"
         }
       ],
       notes: [

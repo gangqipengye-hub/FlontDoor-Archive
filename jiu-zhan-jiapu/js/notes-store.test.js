@@ -314,6 +314,145 @@ if (fs.existsSync(samplePath)) {
   console.error("FAIL 样例备份文件缺失");
 }
 
+var fuzzy = N.clone(alpha);
+fuzzy.evidence = [
+  {
+    id: "ev-fuzzy",
+    title: "仮の相互ノート",
+    claim: "假结论，不是真实笔记",
+    status: "查询受阻",
+    source: "https://example.com/fake-archive",
+    dateType: "snapshot",
+    eventDate: null,
+    snapshotTime: "2002-07-24/25",
+    queryTime: "2026-12-07 通宵排查（公开路径）"
+  }
+];
+var fuzzySaved = N.applyMutation([fuzzy], {
+  type: "update-evidence",
+  siteId: fuzzy.id,
+  baselineFp: N.fingerprint(fuzzy),
+  evidenceIndex: 0,
+  evidenceId: "ev-fuzzy",
+  evidence: Object.assign(N.clone(fuzzy.evidence[0]), {
+    originalUrl: "https://example.com/fake-original"
+  }),
+  updatedAt: "2026-12-09T01:00:00.000Z",
+  pending: fuzzy
+});
+ok(fuzzySaved.ok, "只改原始 URL 可以保存");
+var keptEv = fuzzySaved.sites[0].evidence[0];
+ok(keptEv.originalUrl === "https://example.com/fake-original", "原始 URL 写入");
+ok(keptEv.title === "仮の相互ノート", "日文标题不动");
+ok(keptEv.claim === "假结论，不是真实笔记", "结论不动");
+ok(keptEv.status === "查询受阻", "核验结果不动");
+ok(keptEv.source === "https://example.com/fake-archive", "存档来源不动");
+ok(keptEv.snapshotTime === "2002-07-24/25", "模糊捕获时间保留原文");
+ok(keptEv.queryTime === "2026-12-07 通宵排查（公开路径）", "最后核验时间不动");
+ok(keptEv.eventDate == null, "未知事件日保持空白");
+ok(!keptEv.archiveUrl, "未填的存档 URL 不补");
+ok(fuzzySaved.sites[0].evidence.length === 1, "编辑不新增或吞掉证据");
+
+var oldPayload = {
+  schemaVersion: "0.1.0",
+  kind: "custom-site",
+  site: {
+    id: fuzzy.id,
+    name: fuzzy.name,
+    summary: fuzzy.summary,
+    isTestSample: true,
+    unverified: true,
+    createdAt: fuzzy.createdAt,
+    updatedAt: fuzzy.updatedAt
+  },
+  evidence: [
+    {
+      id: "ev-fuzzy",
+      title: "仮の相互ノート",
+      claim: "假结论，不是真实笔记",
+      status: "查询受阻",
+      source: "https://example.com/fake-archive",
+      dateType: "snapshot",
+      eventDate: null,
+      snapshotTime: "2002-07-24/25",
+      queryTime: "2026-12-07 通宵排查（公开路径）"
+    }
+  ]
+};
+var oldPlan = N.buildPlan(oldPayload, fuzzySaved.sites);
+ok(oldPlan.action === "conflict", "同 ID 旧版本不是相同");
+var oldDiff = N.diffSites(oldPlan.local, oldPlan.incoming);
+ok(
+  oldDiff.some(function (line) {
+    return line.text.indexOf("原始 URL") !== -1 && line.text.indexOf("https://example.com/fake-original") !== -1;
+  }),
+  "差异预览写出原始 URL"
+);
+var keptOld = N.applyPlan(fuzzySaved.sites, oldPlan);
+ok(keptOld.noop && keptOld.sites[0].evidence[0].originalUrl === "https://example.com/fake-original", "冲突默认不写入旧版本");
+
+var roundExport = N.exportBackup(fuzzySaved.sites, {
+  schemaVersion: "0.1.0",
+  exportedAt: "2026-12-09T02:00:00.000Z",
+  timezoneNote: "不猜时区"
+});
+ok(
+  roundExport.sites[0].evidence[0].originalUrl === "https://example.com/fake-original" &&
+    roundExport.sites[0].evidence[0].snapshotTime === "2002-07-24/25",
+  "整库备份保住原始 URL 和模糊日期"
+);
+var roundPlan = N.buildPlan(roundExport, fuzzySaved.sites);
+ok(roundPlan.items[0].action === "same", "原样再导入整库是相同");
+var roundApply = N.applyPlan(fuzzySaved.sites, roundPlan);
+ok(roundApply.noop, "原样重复导入不写入");
+
+var singleAgain = N.buildPlan(
+  {
+    schemaVersion: "0.1.0",
+    kind: "custom-site",
+    site: roundExport.sites[0],
+    evidence: roundExport.sites[0].evidence
+  },
+  fuzzySaved.sites
+);
+ok(singleAgain.action === "skip", "原样重复导入单卡则跳过");
+
+var dupPlan = N.buildPlan(
+  {
+    schemaVersion: "0.1.0",
+    kind: "custom-site",
+    site: { id: "site-dup", name: "重复证据合成卡", summary: "假", isTestSample: true, unverified: true },
+    evidence: [
+      { id: "ev-same", title: "甲", claim: "一", status: "尚未证实", source: null, snapshotTime: "2002-07-24/25" },
+      { id: "ev-same", title: "乙", claim: "二", status: "查询受阻", source: null, queryTime: "查询受阻，不是捕获" }
+    ]
+  },
+  []
+);
+ok(dupPlan.incoming.evidence.length === 2, "重复证据 ID 两条都在");
+ok(dupPlan.incoming.evidence[0].title === "甲" && dupPlan.incoming.evidence[1].title === "乙", "重复 ID 没有互相覆盖");
+ok(
+  dupPlan.problems.some(function (msg) {
+    return msg.indexOf("ev-same") !== -1 && msg.indexOf("没有合并") !== -1;
+  }),
+  "重复证据 ID 写进预览，不静默吞掉"
+);
+ok(dupPlan.incoming.evidence[0].snapshotTime === "2002-07-24/25", "导入保留模糊日期原文");
+var dupWrote = N.applyPlan([], dupPlan);
+ok(dupWrote.sites[0].evidence.length === 2 && dupWrote.sites[0].evidence[1].status === "查询受阻", "确认导入后两条都在");
+
+var staleEdit = N.applyMutation(fuzzySaved.sites, {
+  type: "update-evidence",
+  siteId: fuzzy.id,
+  baselineFp: N.fingerprint(fuzzy),
+  evidenceIndex: 0,
+  evidenceId: "ev-fuzzy",
+  evidence: keptEv,
+  updatedAt: "2026-12-09T03:00:00.000Z",
+  pending: fuzzy
+});
+ok(staleEdit.ok === false && staleEdit.reason === "conflict" && !staleEdit.sites, "另一页改过同一张卡时不覆盖");
+
 if (failed) {
   console.error(failed + " failed");
   process.exit(1);
