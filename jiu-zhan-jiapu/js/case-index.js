@@ -10,6 +10,10 @@
   var seed = window.JIAPU_SEED;
   var selectedId = "";
   var records = [];
+  var CASE_LINKS = {
+    "case-yoa-lineage": "site-yoa-lineage-20261208:ev-lineage-3868-catalog",
+    "case-musewiki-migration": "site-musewiki-20261208:ev-musewiki-url-2021-12-05"
+  };
 
   function $(id) {
     return document.getElementById(id);
@@ -551,11 +555,10 @@
   }
 
   var GLANCE = {
-    "work:work-153": "找到了存档里的曲文件，确认能用。",
-    "work:work-178":
-      "只知道它在目录里，旧站有个跳转指向它的文件，但曲文件本身没拿到。还有一个私人存档打不开，查不了。",
-    "workev:work-178:1": "旧站有个跳转指向这首的文件，但曲文件本身没拿到。",
-    "workev:work-178:2": "还有一个私人存档打不开，查不了。",
+    "work:work-153": "已知对照。不是这次新找回。",
+    "work:work-178": "作品条目：有目录和跳转，未取得 MIDI 本体。",
+    "workev:work-178:1": "getfile 302，跳转指向 gztmp/kichi.mid，本体未存档。",
+    "workev:work-178:2": "ARC 索引返回 401，未取得 MIDI 本体。",
     "timeline:tl-2006-07-19":
       "2006 年 7 月，muracchi 问了教程，葉月まっつん给了网址。教程存档找到了，样例没播放过。",
     "site-musewiki-20261208:ev-musewiki-url-2021-12-05": "2021 年 12 月 5 日，它换了网址。",
@@ -713,9 +716,13 @@
     });
     if (!still) selectedId = hits.length ? hits[0].id : "";
     hits.forEach(function (rec) {
-      var li = el("li", {
+      var liAttrs = {
         className: "case-hit" + (rec.id === selectedId ? " is-selected" : "")
+      };
+      Object.keys(CASE_LINKS).forEach(function (hashId) {
+        if (CASE_LINKS[hashId] === rec.id) liAttrs.id = hashId;
       });
+      var li = el("li", liAttrs);
       li.setAttribute("data-status", rec.status);
       li.setAttribute("data-site", rec.siteName);
       li.setAttribute("data-number", rec.number || "");
@@ -868,10 +875,47 @@
     });
   }
 
+  function hashId() {
+    return (location.hash || "").replace(/^#/, "");
+  }
+
+  function openLinkedCase() {
+    var hash = hashId();
+    var id = CASE_LINKS[hash];
+    if (!id) return false;
+    var found = false;
+    records.forEach(function (rec) {
+      if (rec.id === id) found = true;
+    });
+    if (!found) return false;
+    var query = $("case-query");
+    var status = $("case-status");
+    var relation = $("case-relation");
+    if (query) query.value = "";
+    if (status) status.value = "";
+    if (relation) relation.value = "";
+    selectedId = id;
+    renderList();
+    var list = $("case-list");
+    var li = document.getElementById(hash);
+    if (list && li) {
+      var listRect = list.getBoundingClientRect();
+      var liRect = li.getBoundingClientRect();
+      list.scrollTop += liRect.top - listRect.top;
+    }
+    var detail = $("case-detail");
+    if (detail && typeof detail.scrollIntoView === "function") {
+      detail.scrollIntoView({ block: "center" });
+    }
+    return true;
+  }
+
   function init() {
     if (!$("case-list")) return;
     wire();
     refresh(false);
+    openLinkedCase();
+    window.addEventListener("hashchange", openLinkedCase);
   }
 
   if (document.readyState === "loading") {
