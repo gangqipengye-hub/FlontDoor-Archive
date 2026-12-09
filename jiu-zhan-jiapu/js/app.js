@@ -236,7 +236,37 @@
     return { ok: true, saved: applied.saved, sites: wrote.sites };
   }
 
+  function fieldTextDirty(id) {
+    var el = $(id);
+    return !!(el && String(el.value || "").trim());
+  }
+
+  function selectMoved(id) {
+    var el = $(id);
+    if (!el || !el.options || !el.options.length) return false;
+    return el.value !== el.options[0].value;
+  }
+
+  function evidenceFormDirty() {
+    var textIds = [
+      "ev-title",
+      "ev-claim",
+      "ev-source",
+      "ev-event-date",
+      "ev-snapshot",
+      "ev-query"
+    ];
+    var i;
+    for (i = 0; i < textIds.length; i++) {
+      if (fieldTextDirty(textIds[i])) return true;
+    }
+    if (selectMoved("ev-status")) return true;
+    if (selectMoved("ev-date-type")) return true;
+    return false;
+  }
+
   function formDirty() {
+    if (evidenceFormDirty()) return true;
     var base = state.editBase;
     var nameEl = $("site-name");
     var summaryEl = $("site-summary");
@@ -245,10 +275,6 @@
     var summary = summaryEl.value.trim();
     var isTest = $("site-test").checked;
     var unverified = $("site-unverified").checked;
-    var evTitle = $("ev-title");
-    var evClaim = $("ev-claim");
-    if (evTitle && evTitle.value.trim()) return true;
-    if (evClaim && evClaim.value.trim()) return true;
     if (!base) return !!(name || summary || isTest || !unverified);
     return (
       name !== String(base.name || "") ||
@@ -663,9 +689,9 @@
     );
     var glance =
       work.id === "work-153"
-        ? "找到了存档里的曲文件，确认能用。"
+        ? "已知对照。不是这次新找回。"
         : work.id === "work-178"
-          ? "只知道它在目录里，旧站有个跳转指向它的文件，但曲文件本身没拿到。还有一个私人存档打不开，查不了。"
+          ? "ARC 索引返回 401，未取得 MIDI 本体。"
           : work.role || "";
     card.appendChild(el("p", { className: "glance", text: glance }));
     var folded = [];
