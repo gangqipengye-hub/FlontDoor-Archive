@@ -9,11 +9,49 @@
       content="我们记录的是一条证据链，不是宣布找回了整个曲库。"
     />
     <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="third-party/metube/css/tokens.css" />
+    <link rel="stylesheet" href="third-party/metube/css/motion-prefs.css" />
+    <link rel="stylesheet" href="third-party/metube/css/spotlight-card.css" />
+    <link rel="stylesheet" href="third-party/metube/css/glare-hover.css" />
+    <link rel="stylesheet" href="third-party/metube/css/gradual-blur.css" />
+    <link rel="stylesheet" href="third-party/metube/css/shiny-title.css" />
+    <link rel="stylesheet" href="third-party/metube/css/scroll-reveal.css" />
+    <link rel="stylesheet" href="third-party/metube/css/animated-content.css" />
+    <link rel="stylesheet" href="third-party/metube/css/glass-shell.css" />
+    <link rel="stylesheet" href="third-party/metube/css/warm-glass.css" />
+    <link rel="stylesheet" href="third-party/metube/css/liquid-glass.css" />
+    <link rel="stylesheet" href="third-party/metube/css/official-glass-bar.css" />
+    <link rel="stylesheet" href="third-party/metube/css/glass-motion.css" />
+    <link rel="stylesheet" href="css/glass-bridge.css" />
+    <script src="third-party/metube/js/motion-prefs.js"></script>
+    <script>
+      try {
+        var glassMode = localStorage.getItem("jiu-zhan-jiapu-glass");
+        if (glassMode === "full" || glassMode === "soft" || glassMode === "off") {
+          document.documentElement.setAttribute("data-glass", glassMode);
+        }
+      } catch (error) {}
+    </script>
   </head>
-  <body>
+  <body data-page="archive">
+    <script>
+      try {
+        if (localStorage.getItem("jiu-zhan-jiapu-theme") === "dark") {
+          document.body.classList.add("theme-dark");
+        }
+      } catch (error) {}
+    </script>
+    <div class="app-shell">
+      <div class="scene-field" aria-hidden="true">
+        <i class="scene-aurora"></i>
+        <i class="scene-aurora"></i>
+        <i class="scene-aurora"></i>
+        <i class="scene-pointer"></i>
+      </div>
+      <div class="workspace">
     <a class="skip-link" href="#main">跳到正文</a>
 
-    <header class="app-header">
+    <header class="app-header topbar">
       <div class="wrap header-inner">
         <a class="brand" href="#top" id="top">
           旧站家谱
@@ -29,13 +67,16 @@
           <a href="#import-section">备份 / 导入</a>
           <a href="#open-questions">仍缺证据</a>
         </nav>
+        <button type="button" class="button secondary" id="visual-toggle" data-open-visual aria-controls="visual-panel" aria-expanded="false">外观</button>
       </div>
     </header>
 
-    <main id="main" class="wrap">
+    <main id="main" class="wrap home-experience">
       <section class="hero" aria-labelledby="hero-title">
-        <div class="hero-card">
-          <h1 id="hero-title">FlontDoor · 旧站家谱</h1>
+        <div class="hero-card spotlight-copy" data-glare data-glass-motion="ambient">
+          <div class="page-heading">
+            <h1 id="hero-title"><span class="decrypt-text">FlontDoor · 旧站家谱</span></h1>
+          </div>
           <p class="thesis">
             我们记录的是一条证据链，不是宣布找回了整个曲库。
           </p>
@@ -61,7 +102,7 @@
         </div>
       </section>
 
-      <section aria-labelledby="legend-title">
+      <section class="home-section" aria-labelledby="legend-title">
         <h2 id="legend-title">状态图例</h2>
         <p class="section-lead">
           状态用文字标明；颜色只是辅助。打开任意节点时，请同时看「当年发生了什么」和「现在还能验证什么」。
@@ -69,7 +110,7 @@
         <ul class="legend" id="status-legend"></ul>
       </section>
 
-      <section id="cases-section" aria-labelledby="cases-title">
+      <section class="home-section" id="cases-section" aria-labelledby="cases-title">
         <h2 id="cases-title">浏览案例</h2>
         <p class="section-lead">
           在本机索引里按站名、作者、作品或编号查找。搜索不联网。同名的多条会并列，写上站点和编号，不会并成一条。
@@ -100,14 +141,14 @@
         <p id="case-count" role="status">正在整理索引。</p>
         <p id="case-empty" class="empty" hidden>没有符合条件的案例。可清空筛选后再试。</p>
         <div class="case-layout">
-          <ul id="case-list" class="case-list" aria-label="案例结果"></ul>
+          <ul id="case-list" class="case-list" aria-label="案例结果" data-gradual-blur="bottom" data-gb-height="36"></ul>
           <article id="case-detail" class="case-detail">
             <p>点一条案例，查看主张、核验状态和来源。</p>
           </article>
         </div>
       </section>
 
-      <section id="timeline-section" aria-labelledby="timeline-title">
+      <section class="home-section" id="timeline-section" aria-labelledby="timeline-title">
         <h2 id="timeline-title">站史时间线</h2>
         <p class="section-lead">
           避难所接续的是<strong>社群交流</strong>（留言板），以及后来推进过的上传器；不是已证实的旧曲库整体迁移。
@@ -117,7 +158,7 @@
         <ol class="timeline" id="timeline"></ol>
       </section>
 
-      <section id="graph-section" aria-labelledby="graph-title">
+      <section class="home-section" id="graph-section" aria-labelledby="graph-title">
         <h2 id="graph-title">证据关系</h2>
         <p class="section-lead">
           先读列表。点一条关系，或点「另建避难所」「同站换域」「后续发行」，详情写出起点、关系、终点、依据、日期和边界。
@@ -146,7 +187,7 @@
         <div id="graph-boundary"></div>
       </section>
 
-      <section id="works-section" aria-labelledby="works-title">
+      <section class="home-section" id="works-section" aria-labelledby="works-title">
         <h2 id="works-title">曲目对照：No.153 与 No.178</h2>
         <p class="section-lead">
           左侧是已验证文件的对照样本；右侧只有目录与下载跳转，MIDI
@@ -155,14 +196,14 @@
         <div class="works" id="works"></div>
       </section>
 
-      <section id="open-questions" aria-labelledby="oq-title">
+      <section class="home-section" id="open-questions" aria-labelledby="oq-title">
         <h2 id="oq-title">哪些结论仍缺证据？</h2>
         <p class="section-lead">下列问题保持开放，不在本页强行补齐。</p>
         <ul class="unanswered" id="unanswered"></ul>
       </section>
 
 
-      <section id="import-section" aria-labelledby="import-title">
+      <section class="home-section" id="import-section" aria-labelledby="import-title">
         <h2 id="import-title">备份与导入</h2>
         <p class="section-lead">
           「备份我的全部笔记」导出整库 JSON，kind 为 <code>jiapu-notes-backup</code>。里面只有本机个人笔记，不含内置 FlontDoor 种子，也不含只读示例。
@@ -188,7 +229,7 @@
         </div>
       </section>
 
-      <section id="builder-section" aria-labelledby="builder-title">
+      <section class="home-section" id="builder-section" aria-labelledby="builder-title">
         <h2 id="builder-title">新建其他旧站的卡</h2>
         <p class="section-lead">
           数据结构没有写死成 FlontDoor。可新建站点、添加证据、刷新后仍在（localStorage），并导出
@@ -250,11 +291,61 @@
       <p>
         旧站家谱 V0.2 · 研究工具，非正式 FlontDoor 产品页。不托管 MIDI、不部署、不爬取。
         结案时间参考：2026-12-07 Asia/Shanghai (UTC+8)。
+        玻璃与标题动效里的 React Bits 组件遵循
+        <a href="third-party/react-bits-LICENSE.md">MIT + Commons Clause</a>。
       </p>
     </footer>
 
-    <div id="toast" class="toast" role="status" aria-live="polite"></div>
+    <div id="toast" class="toast" role="status" aria-live="polite" data-glass-motion></div>
 
+    <section class="visual-panel" id="visual-panel" role="dialog" aria-labelledby="visual-panel-title" hidden>
+      <div class="visual-panel-head">
+        <div>
+          <span class="mini-label">外观</span>
+          <h2 id="visual-panel-title">视觉与动效</h2>
+        </div>
+        <button type="button" class="visual-panel-close" data-close-visual aria-label="关闭视觉与动效设置">×</button>
+      </div>
+      <div class="visual-group">
+        <span class="visual-group-label">主题</span>
+        <div class="visual-choices" role="group" aria-label="主题">
+          <button type="button" data-visual-theme="light" aria-pressed="true">浅色</button>
+          <button type="button" data-visual-theme="dark" aria-pressed="false">深色</button>
+        </div>
+      </div>
+      <div class="visual-group">
+        <span class="visual-group-label">动效</span>
+        <div class="visual-choices" role="group" aria-label="动态效果">
+          <button type="button" data-action="motion-auto" aria-pressed="true">跟随系统</button>
+          <button type="button" data-action="motion-full" aria-pressed="false">完整</button>
+          <button type="button" data-action="motion-reduced" aria-pressed="false">减弱</button>
+        </div>
+        <small id="visual-motion-note">当前：跟随系统</small>
+      </div>
+      <div class="visual-group">
+        <span class="visual-group-label">玻璃强度</span>
+        <div class="visual-choices" role="group" aria-label="玻璃强度">
+          <button type="button" data-glass-mode="full" aria-pressed="true">完整</button>
+          <button type="button" data-glass-mode="soft" aria-pressed="false">轻盈</button>
+          <button type="button" data-glass-mode="off" aria-pressed="false">关闭</button>
+        </div>
+        <small id="visual-glass-note">完整折射、边缘高光、颗粒与跟随指针的流光。</small>
+      </div>
+      <div class="visual-panel-foot">设置保存在本机，键名与笔记分开。系统开启「减少动态效果」时，流光会停。</div>
+      <button type="button" id="theme-toggle" class="sr-only" tabindex="-1">切换明暗</button>
+    </section>
+      </div>
+    </div>
+
+    <script src="third-party/metube/js/liquid-glass.js"></script>
+    <script src="third-party/metube/js/glass-motion.js"></script>
+    <script src="third-party/metube/js/spotlight-card.js"></script>
+    <script src="third-party/metube/js/glare-hover.js"></script>
+    <script src="third-party/metube/js/gradual-blur.js"></script>
+    <script src="third-party/metube/js/shiny-title.js"></script>
+    <script src="third-party/metube/js/scroll-reveal.js"></script>
+    <script src="third-party/metube/js/animated-content.js"></script>
+    <script src="js/glass-bridge.js"></script>
     <script src="js/data.js"></script>
     <script src="js/examples.js"></script>
     <script src="js/notes-store.js"></script>

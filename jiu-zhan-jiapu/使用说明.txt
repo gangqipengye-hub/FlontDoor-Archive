@@ -14,3 +14,5 @@
 
 内置 FlontDoor / No.178 只读，导入不会把 No.178 升格成「已验证文件」。
 关系先看列表。窄屏上的关系图默认是收起的。
+
+外观：顶栏「外观」可切换浅色/深色、动效（跟随系统 / 完整 / 减弱）和玻璃强度（完整 / 轻盈 / 关闭）。保存在本机键 jiu-zhan-jiapu-theme、jiu-zhan-jiapu-motion、jiu-zhan-jiapu-glass，与笔记键 jiu-zhan-jiapu-v0.1-custom-sites 分开，不会读取或清空笔记。

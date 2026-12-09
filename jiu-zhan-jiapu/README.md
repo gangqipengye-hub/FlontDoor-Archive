@@ -4,6 +4,8 @@
 
 schemaVersion 仍为 **0.1.0**（导出兼容 V0.1）；应用版本号为 V0.2。
 
+顶栏「外观」使用 MeTube 的液态玻璃 / 毛玻璃和几件 React Bits 原生组件。玻璃强度、明暗和动效写在 `jiu-zhan-jiapu-glass`、`jiu-zhan-jiapu-theme`、`jiu-zhan-jiapu-motion`，不读、不改笔记键 `jiu-zhan-jiapu-v0.1-custom-sites`。对照清单见 `third-party/METUBE-PORT.md`。
+
 ## 如何打开
 
 1. **双击 / 直接打开**（推荐验证 `file://`）  
@@ -52,7 +54,13 @@ schemaVersion 仍为 **0.1.0**（导出兼容 V0.1）；应用版本号为 V0.2�
 | 路径 | 说明 |
 |------|------|
 | `index.html` | 入口 |
-| `css/style.css` | 样式 |
+| `css/style.css` | 版式与证据状态色 |
+| `css/glass-bridge.css` | 把 MeTube 玻璃声明接到本页卡片上 |
+| `third-party/metube/` | 从 MeTube-Public 照搬的液态玻璃、毛玻璃和 React Bits 原生文件 |
+| `third-party/react-bits-LICENSE.md` | React Bits：MIT + Commons Clause |
+| `third-party/METUBE-PORT.md` | 每个文件的来源路径，以及有没有改过 |
+| `js/glass-bridge.js` | 挂上 MeTube 玻璃、主题和 React Bits，不接触笔记键 |
+| `js/glass-port.test.js` | 检查玻璃脚本没有读写笔记键 |
 | `js/data.js` | FlontDoor 种子数据（只读） |
 | `js/app.js` | 渲染、建卡、导入、整库备份 |
 | `js/notes-store.js` | 重读合并、冲突判断、备份校验（不写 DOM） |
