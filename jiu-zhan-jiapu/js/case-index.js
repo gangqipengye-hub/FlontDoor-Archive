@@ -151,6 +151,11 @@
       from: fields.from || "",
       to: fields.to || "",
       date: fields.date || "",
+      eventDate: fields.eventDate || "",
+      captureTime: fields.captureTime || "",
+      verifiedAt: fields.verifiedAt || "",
+      captureNote: fields.captureNote || "",
+      lookupNote: fields.lookupNote || "",
       basis: fields.basis || "",
       boundary: fields.boundary || "",
       summary: fields.summary || "",
@@ -177,6 +182,11 @@
         rec.basis,
         rec.boundary,
         rec.date,
+        rec.eventDate,
+        rec.captureTime,
+        rec.verifiedAt,
+        rec.captureNote,
+        rec.lookupNote,
         fields.searchText || ""
       ]
         .concat(
@@ -249,7 +259,7 @@
       var aliases = [];
       (work.evidence || []).forEach(function (ev) {
         if (!ev) return;
-        searchText.push(ev.title || "", ev.claim || "", ev.source || "");
+        searchText.push(ev.title || "", ev.claim || "", ev.source || "", ev.originalUrl || "", ev.archiveUrl || "");
         filenamesIn([ev.title, ev.claim, ev.source].join(" ")).forEach(function (name) {
           if (aliases.indexOf(name) === -1) aliases.push(name);
         });
@@ -278,6 +288,8 @@
       );
       (work.evidence || []).forEach(function (ev, idx) {
         if (!ev || ev === primary) return;
+        var httpSource = isHttp(ev.source);
+        var blockedLookup = ev.status === "查询受阻" && !httpSource;
         out.push(
           makeRecord({
             id: "workev:" + work.id + ":" + idx,
@@ -292,8 +304,15 @@
             title: ev.title,
             claim: ev.claim,
             status: ev.status,
-            sources: ev.source ? [{ label: ev.title, url: ev.source }] : [{ label: ev.title, url: "" }],
-            date: ev.snapshotTime || ev.queryTime || ev.eventDate || "",
+            sources: httpSource ? [{ label: ev.title, url: ev.source }] : [],
+            date: "",
+            eventDate: ev.eventDate || "",
+            captureTime: blockedLookup ? "" : ev.snapshotTime || "",
+            verifiedAt: ev.queryTime || "",
+            captureNote: !blockedLookup && ev.displayNote ? ev.displayNote : "",
+            lookupNote: blockedLookup
+              ? ev.displayNote || "索引查阅受阻，不是存档捕获。没有可点击链接。"
+              : "",
             boundary: "这条不改变 " + work.number + " 的证据等级（仍是" + work.status + "）。MIDI 本体仍未取得。",
             summary: seed.site.summary,
             searchText: aliasText
@@ -332,11 +351,16 @@
       );
       return;
     }
+    var seenRecordIds = {};
     evidence.forEach(function (ev, idx) {
       if (!ev) return;
       var entry = map[ev.id] || {};
       var edge = graphEdge(entry.relationEdgeId);
-      var sources = sourceList([{ label: ev.title, url: ev.source }].concat(entry.extraSources || []));
+      var linkItems = [];
+      if (isHttp(ev.originalUrl)) linkItems.push({ label: "原始 URL " + ev.originalUrl, url: ev.originalUrl });
+      if (isHttp(ev.archiveUrl)) linkItems.push({ label: "存档 URL " + ev.archiveUrl, url: ev.archiveUrl });
+      if (isHttp(ev.source)) linkItems.push({ label: "来源 " + ev.source, url: ev.source });
+      var sources = sourceList(linkItems.concat(entry.extraSources || []));
       if (edge && edge.sources) {
         sourceList(edge.sources).forEach(function (src) {
           var known = false;
@@ -346,9 +370,12 @@
           if (!known) sources.push(src);
         });
       }
+      var baseId = (opts.idPrefix || "") + (site.id || "site") + ":" + (ev.id || idx);
+      var recordId = seenRecordIds[baseId] ? baseId + "#" + idx : baseId;
+      seenRecordIds[baseId] = true;
       out.push(
         makeRecord({
-          id: (opts.idPrefix || "") + (site.id || "site") + ":" + (ev.id || idx),
+          id: recordId,
           kind: "evidence",
           originNote: opts.originNote || "",
           siteName: site.name,
@@ -366,7 +393,10 @@
           relationEdgeId: edge ? edge.id : "",
           from: edge ? edge.from : "",
           to: edge ? edge.to : "",
-          date: (edge && edge.date) || ev.eventDate || ev.snapshotTime || ev.queryTime || "",
+          date: (edge && edge.date) || "",
+          eventDate: edge && edge.date ? "" : ev.eventDate || "",
+          captureTime: ev.snapshotTime || "",
+          verifiedAt: ev.queryTime || "",
           basis: edge ? edge.line : "",
           boundary: (edge && edge.cannot) || entry.boundary || "",
           summary: site.summary
@@ -409,9 +439,15 @@
     return (list || [])
       .map(function (ev) {
         if (!ev) return "";
-        return [ev.id || "", ev.title || "", ev.claim || "", ev.status || "", ev.source || ""].join(
-          "\u0001"
-        );
+        return [
+          ev.id || "",
+          ev.title || "",
+          ev.claim || "",
+          ev.status || "",
+          ev.source || "",
+          ev.originalUrl || "",
+          ev.archiveUrl || ""
+        ].join("\u0001");
       })
       .join("\u0002");
   }
@@ -557,7 +593,7 @@
   var GLANCE = {
     "work:work-153": "已知对照。不是这次新找回。",
     "work:work-178": "作品条目：有目录和跳转，未取得 MIDI 本体。",
-    "workev:work-178:1": "getfile 302，跳转指向 gztmp/kichi.mid，本体未存档。",
+    "workev:work-178:1": "getfile 302，跳转指向 gztmp/kichi.mid，未取得 MIDI 本体。",
     "workev:work-178:2": "ARC 索引返回 401，未取得 MIDI 本体。",
     "timeline:tl-2006-07-19":
       "2006 年 7 月，muracchi 问了教程，葉月まっつん给了网址。教程存档找到了，样例没播放过。",
@@ -629,7 +665,14 @@
     statusRow.appendChild(el("span", { className: "status status-" + String(rec.status).replace(/\//g, ""), text: rec.status }));
     detail.appendChild(statusRow);
     detail.appendChild(el("p", { text: "可读性：" + accessNote(rec.status) }));
-    if (rec.date) detail.appendChild(el("p", { text: "日期：" + rec.date }));
+    if (rec.eventDate) detail.appendChild(el("p", { text: "事件日期：" + rec.eventDate }));
+    if (rec.captureTime) detail.appendChild(el("p", { text: "存档捕获时间：" + rec.captureTime }));
+    if (rec.verifiedAt) detail.appendChild(el("p", { text: "最后核验时间：" + rec.verifiedAt }));
+    if (rec.captureNote) detail.appendChild(el("p", { className: "capture-note", text: rec.captureNote }));
+    if (rec.lookupNote) detail.appendChild(el("p", { className: "capture-note", text: rec.lookupNote }));
+    if (rec.date && rec.date !== rec.eventDate && rec.date !== rec.captureTime && rec.date !== rec.verifiedAt) {
+      detail.appendChild(el("p", { text: "日期：" + rec.date }));
+    }
     if (rec.verifiable) {
       detail.appendChild(el("p", { text: "今天打开到哪一步：" + rec.verifiable }));
     }

@@ -883,6 +883,22 @@ pre.export-preview {
   margin-top: 0.2rem;
 }
 
+.import-diff {
+  margin: 0.35rem 0 0.5rem;
+  padding-left: 1.15rem;
+}
+
+.import-diff li {
+  margin: 0.2rem 0;
+}
+
+.capture-note {
+  margin: 0.35rem 0;
+  padding: 0.45rem 0.6rem;
+  border-left: 3px solid var(--warn);
+  background: var(--warn-bg);
+}
+
 .import-problems {
   margin: 0.35rem 0 0;
   padding-left: 1.15rem;

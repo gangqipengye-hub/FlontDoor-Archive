@@ -16,7 +16,9 @@
     importPlan: null,
     editBase: null,
     storage: null,
-    conflict: null
+    conflict: null,
+    evidenceEdit: null,
+    evidenceBaseline: null
   };
 
   function $(id) {
@@ -236,33 +238,62 @@
     return { ok: true, saved: applied.saved, sites: wrote.sites };
   }
 
-  function fieldTextDirty(id) {
-    var el = $(id);
-    return !!(el && String(el.value || "").trim());
-  }
-
-  function selectMoved(id) {
-    var el = $(id);
-    if (!el || !el.options || !el.options.length) return false;
-    return el.value !== el.options[0].value;
+  function readEvidenceForm() {
+    if (!$("evidence-form")) return null;
+    function val(id) {
+      var node = $(id);
+      return node ? String(node.value || "") : "";
+    }
+    return {
+      title: val("ev-title"),
+      claim: val("ev-claim"),
+      status: val("ev-status"),
+      source: val("ev-source"),
+      originalUrl: val("ev-original"),
+      archiveUrl: val("ev-archive"),
+      dateType: val("ev-date-type"),
+      eventDate: val("ev-event-date"),
+      snapshotTime: val("ev-snapshot"),
+      queryTime: val("ev-query")
+    };
   }
 
   function evidenceFormDirty() {
-    var textIds = [
-      "ev-title",
-      "ev-claim",
-      "ev-source",
-      "ev-event-date",
-      "ev-snapshot",
-      "ev-query"
-    ];
-    var i;
-    for (i = 0; i < textIds.length; i++) {
-      if (fieldTextDirty(textIds[i])) return true;
-    }
-    if (selectMoved("ev-status")) return true;
-    if (selectMoved("ev-date-type")) return true;
-    return false;
+    var now = readEvidenceForm();
+    if (!now || !state.evidenceBaseline) return false;
+    return JSON.stringify(now) !== JSON.stringify(state.evidenceBaseline);
+  }
+
+  function assignIfChanged(obj, key, value) {
+    var next = value ? value : null;
+    var prev = obj[key] == null || obj[key] === "" ? null : obj[key];
+    if (prev === next) return;
+    obj[key] = next;
+  }
+
+  function assignUrlIfChanged(obj, key, value) {
+    var next = value ? value : null;
+    var prev = obj[key] || null;
+    if (prev === next) return;
+    if (next == null) delete obj[key];
+    else obj[key] = next;
+  }
+
+  function setSelectValue(id, value) {
+    var sel = $(id);
+    if (!sel) return;
+    var wanted = value == null ? "" : String(value);
+    if (!wanted) return;
+    var found = false;
+    Array.prototype.forEach.call(sel.options, function (opt) {
+      if (opt.value === wanted) found = true;
+    });
+    if (!found) sel.appendChild(el("option", { value: wanted, text: wanted }));
+    sel.value = wanted;
+  }
+
+  function rememberEvidenceBaseline() {
+    state.evidenceBaseline = readEvidenceForm();
   }
 
   function formDirty() {
@@ -334,6 +365,8 @@
       return;
     }
     state.conflict = null;
+    state.evidenceEdit = null;
+    state.evidenceBaseline = null;
     renderConflict();
     adoptSites(archive.sites);
     var site = null;
@@ -373,6 +406,7 @@
     if (!result.ok) return;
     state.selectedId = result.saved.id;
     state.editBase = clone(result.saved);
+    state.evidenceEdit = null;
     fillSiteForm(result.saved);
     renderSiteList();
     renderEvidenceTable();
@@ -760,11 +794,16 @@
       li.appendChild(el("div", { className: "ev-title", text: ev.title }));
       li.appendChild(statusBadge(ev.status));
       li.appendChild(el("p", { text: ev.claim }));
+      if (ev.eventDate) {
+        li.appendChild(
+          el("p", { className: "work-meta", text: "事件日期：" + ev.eventDate })
+        );
+      }
       if (ev.snapshotTime) {
         li.appendChild(
           el("p", {
             className: "work-meta",
-            text: "快照时间：" + ev.snapshotTime
+            text: "存档捕获时间：" + ev.snapshotTime
           })
         );
       }
@@ -772,21 +811,22 @@
         li.appendChild(
           el("p", {
             className: "work-meta",
-            text: "查询时间：" + ev.queryTime
+            text: "最后核验时间：" + ev.queryTime
           })
         );
       }
-      if (ev.source) {
+      if (ev.displayNote) {
+        li.appendChild(el("p", { className: "capture-note", text: ev.displayNote }));
+      }
+      if (ev.source && isHttpUrl(ev.source)) {
         li.appendChild(
-          el("div", { className: "sources" }, [
-            sourceLink("来源", ev.source)
-          ])
+          el("div", { className: "sources" }, [sourceLink("来源", ev.source)])
         );
       } else {
         li.appendChild(
           el("p", {
             className: "work-meta",
-            text: "无公开可点击来源（例如私有索引）。"
+            text: "无公开可点击来源。"
           })
         );
       }
@@ -896,6 +936,11 @@
           className: "secondary",
           text: "查看 / 编辑",
           onClick: function () {
+            if (evidenceFormDirty()) {
+              toast("先保存或取消当前证据，再切换卡片");
+              return;
+            }
+            state.evidenceEdit = null;
             state.selectedId = site.id;
             state.editBase = clone(site);
             state.conflict = null;
@@ -982,6 +1027,12 @@
       return;
     }
     host.appendChild(
+      el("p", {
+        className: "hint",
+        text: "内置案例只读。这里只编辑本机自建卡上的证据。"
+      })
+    );
+    host.appendChild(
       el("h3", { text: "证据列表 · " + site.name })
     );
     if (!site.evidence || !site.evidence.length) {
@@ -992,7 +1043,7 @@
       var table = el("table", { className: "ev-table" });
       var thead = el("thead");
       var hr = el("tr");
-      ["标题", "主张", "状态", "来源", "日期类型", "操作"].forEach(function (h) {
+      ["标题", "结论", "核验结果", "链接", "时间", "操作"].forEach(function (h) {
         hr.appendChild(el("th", { text: h }));
       });
       thead.appendChild(hr);
@@ -1006,35 +1057,62 @@
         st.appendChild(statusBadge(ev.status));
         tr.appendChild(st);
         var srcTd = el("td");
-        if (ev.source) srcTd.appendChild(sourceLink("打开", ev.source));
-        else srcTd.appendChild(document.createTextNode("—"));
+        if (ev.originalUrl) srcTd.appendChild(el("div", { text: "原始 " + ev.originalUrl }));
+        if (ev.archiveUrl) srcTd.appendChild(el("div", { text: "存档 " + ev.archiveUrl }));
+        if (ev.source && isHttpUrl(ev.source)) srcTd.appendChild(sourceLink("来源", ev.source));
+        else if (!ev.originalUrl && !ev.archiveUrl) srcTd.appendChild(document.createTextNode("—"));
         tr.appendChild(srcTd);
         tr.appendChild(
           el("td", {
             text:
-              ev.dateType +
-              (ev.eventDate ? " / " + ev.eventDate : "") +
-              (ev.snapshotTime ? " / 快照 " + ev.snapshotTime : "") +
-              (ev.queryTime ? " / 查询 " + ev.queryTime : "")
+              (ev.eventDate ? "事件 " + ev.eventDate : "事件 （空）") +
+              (ev.snapshotTime ? " / 捕获 " + ev.snapshotTime : " / 捕获 （空）") +
+              (ev.queryTime ? " / 核验 " + ev.queryTime : " / 核验 （空）")
           })
         );
         var ops = el("td");
         ops.appendChild(
           el("button", {
             type: "button",
+            className: "secondary",
+            text: "编辑",
+            onClick: function () {
+              if (
+                state.evidenceEdit &&
+                state.evidenceEdit.index === idx &&
+                state.evidenceEdit.id === ev.id
+              ) {
+                return;
+              }
+              if (evidenceFormDirty()) {
+                toast("先保存或取消当前证据，再编辑另一条");
+                return;
+              }
+              state.evidenceEdit = { index: idx, id: ev.id };
+              renderEvidenceTable();
+            }
+          })
+        );
+        ops.appendChild(
+          el("button", {
+            type: "button",
             className: "danger",
             text: "删",
             onClick: function () {
+              if (evidenceFormDirty()) {
+                toast("先保存或取消当前证据，再删除");
+                return;
+              }
               var base = state.editBase && state.editBase.id === site.id ? state.editBase : site;
               var pending = clone(base);
-              pending.evidence = (pending.evidence || []).filter(function (item) {
-                return item.id !== ev.id;
-              });
+              pending.evidence = (pending.evidence || []).slice();
+              pending.evidence.splice(idx, 1);
               pending.updatedAt = new Date().toISOString();
               var result = commitMutation({
                 type: "delete-evidence",
                 siteId: base.id,
                 baselineFp: NOTES.fingerprint(base),
+                evidenceIndex: idx,
                 evidenceId: ev.id,
                 updatedAt: pending.updatedAt,
                 pending: pending
@@ -1053,13 +1131,37 @@
       host.appendChild(table);
     }
 
-    // evidence form
+    var editing = null;
+    if (state.evidenceEdit && site.evidence) {
+      var editAt = state.evidenceEdit.index;
+      var editRow = site.evidence[editAt];
+      if (editRow && editRow.id === state.evidenceEdit.id) editing = editRow;
+      else state.evidenceEdit = null;
+    }
+
     var form = el("form", { id: "evidence-form" });
-    form.appendChild(el("h3", { text: "添加证据" }));
+    form.appendChild(el("h3", { text: editing ? "编辑证据" : "添加证据" }));
+    if (editing) {
+      form.appendChild(
+        el("p", {
+          className: "hint",
+          text:
+            "正在编辑第 " +
+            (state.evidenceEdit.index + 1) +
+            " 条，证据 ID：" +
+            editing.id +
+            "。保存或取消之后才会离开这张表。"
+        })
+      );
+    }
     form.appendChild(field("ev-title", "标题", "text", true));
-    form.appendChild(field("ev-claim", "主张", "textarea", true));
-    form.appendChild(selectField("ev-status", "状态", ALLOWED_STATUSES));
-    form.appendChild(field("ev-source", "来源 URL（仅 http/https）", "url", false));
+    form.appendChild(field("ev-claim", "结论", "textarea", true));
+    form.appendChild(selectField("ev-status", "核验结果", ALLOWED_STATUSES));
+    form.appendChild(field("ev-original", "原始 URL（仅 http/https，未知留空）", "url", false));
+    form.appendChild(field("ev-archive", "存档 URL（仅 http/https，未知留空）", "url", false));
+    form.appendChild(
+      field("ev-source", "来源 URL（旧字段，与原始 URL、存档 URL 分开）", "url", false)
+    );
     form.appendChild(
       selectField("ev-date-type", "日期类型", [
         "event",
@@ -1069,24 +1171,35 @@
         "unknown"
       ])
     );
+    form.appendChild(field("ev-event-date", "事件日期（未知留空；模糊原文照写）", "text", false));
     form.appendChild(
-      field("ev-event-date", "事件日期（可选，YYYY-MM-DD）", "text", false)
+      field("ev-snapshot", "存档捕获时间（与事件日期分开；未知留空）", "text", false)
     );
     form.appendChild(
-      field("ev-snapshot", "快照时间（可选，与事件日期分开）", "text", false)
-    );
-    form.appendChild(
-      field("ev-query", "查询时间（可选，与快照分开）", "text", false)
+      field("ev-query", "最后核验时间（与捕获时间分开；未知留空）", "text", false)
     );
     form.appendChild(
       el("p", {
         className: "hint",
-        text: "空字段保持为空，不会被填成日期或结论。"
+        text: "空着就保持空白，不会填今天，也不会猜时区。已经写下的模糊日期照原文保存。"
       })
     );
     var row = el("div", { className: "btn-row" });
     row.appendChild(
-      el("button", { type: "submit", text: "添加证据" })
+      el("button", { type: "submit", text: editing ? "保存证据" : "添加证据" })
+    );
+    row.appendChild(
+      el("button", {
+        type: "button",
+        className: "secondary",
+        id: "ev-cancel",
+        text: "取消（不写入）",
+        onClick: function () {
+          state.evidenceEdit = null;
+          renderEvidenceTable();
+          toast("已取消，没有写入");
+        }
+      })
     );
     form.appendChild(row);
     form.addEventListener("submit", function (e) {
@@ -1095,12 +1208,22 @@
       var claim = $("ev-claim").value.trim();
       var status = $("ev-status").value;
       var source = $("ev-source").value.trim();
+      var originalUrl = $("ev-original").value.trim();
+      var archiveUrl = $("ev-archive").value.trim();
       var dateType = $("ev-date-type").value;
       var eventDate = $("ev-event-date").value.trim();
       var snapshotTime = $("ev-snapshot").value.trim();
       var queryTime = $("ev-query").value.trim();
       if (!title || !claim) {
-        toast("标题和主张必填");
+        toast("标题和结论必填");
+        return;
+      }
+      if (originalUrl && !isHttpUrl(originalUrl)) {
+        toast("原始 URL 必须是 http 或 https，或留空");
+        return;
+      }
+      if (archiveUrl && !isHttpUrl(archiveUrl)) {
+        toast("存档 URL 必须是 http 或 https，或留空");
         return;
       }
       if (source && !isHttpUrl(source)) {
@@ -1108,6 +1231,41 @@
         return;
       }
       var base = state.editBase && state.editBase.id === site.id ? state.editBase : site;
+      var now = new Date().toISOString();
+      if (editing) {
+        var nextEv = clone(editing);
+        assignIfChanged(nextEv, "title", title);
+        assignIfChanged(nextEv, "claim", claim);
+        assignIfChanged(nextEv, "status", status);
+        assignIfChanged(nextEv, "source", source);
+        assignUrlIfChanged(nextEv, "originalUrl", originalUrl);
+        assignUrlIfChanged(nextEv, "archiveUrl", archiveUrl);
+        assignIfChanged(nextEv, "dateType", dateType);
+        assignIfChanged(nextEv, "eventDate", eventDate);
+        assignIfChanged(nextEv, "snapshotTime", snapshotTime);
+        assignIfChanged(nextEv, "queryTime", queryTime);
+        var pendingEdit = clone(base);
+        pendingEdit.evidence = (pendingEdit.evidence || []).slice();
+        pendingEdit.evidence[state.evidenceEdit.index] = nextEv;
+        pendingEdit.updatedAt = now;
+        var edited = commitMutation({
+          type: "update-evidence",
+          siteId: base.id,
+          baselineFp: NOTES.fingerprint(base),
+          evidenceIndex: state.evidenceEdit.index,
+          evidenceId: editing.id,
+          evidence: nextEv,
+          updatedAt: now,
+          pending: pendingEdit
+        });
+        if (!edited.ok) return;
+        state.evidenceEdit = null;
+        state.editBase = clone(edited.saved);
+        renderSiteList();
+        renderEvidenceTable();
+        toast("证据已保存到本机");
+        return;
+      }
       var evidence = {
         id: uid("ev"),
         title: title,
@@ -1119,24 +1277,40 @@
         snapshotTime: snapshotTime || null,
         queryTime: queryTime || null
       };
+      if (originalUrl) evidence.originalUrl = originalUrl;
+      if (archiveUrl) evidence.archiveUrl = archiveUrl;
       var pending = clone(base);
       pending.evidence = (pending.evidence || []).concat([evidence]);
-      pending.updatedAt = new Date().toISOString();
+      pending.updatedAt = now;
       var result = commitMutation({
         type: "add-evidence",
         siteId: base.id,
         baselineFp: NOTES.fingerprint(base),
         evidence: evidence,
-        updatedAt: pending.updatedAt,
+        updatedAt: now,
         pending: pending
       });
       if (!result.ok) return;
+      state.evidenceEdit = null;
       state.editBase = clone(result.saved);
       renderSiteList();
       renderEvidenceTable();
       toast("证据已添加并写入本机");
     });
     host.appendChild(form);
+    if (editing) {
+      $("ev-title").value = editing.title || "";
+      $("ev-claim").value = editing.claim || "";
+      setSelectValue("ev-status", editing.status);
+      $("ev-source").value = editing.source || "";
+      $("ev-original").value = editing.originalUrl || "";
+      $("ev-archive").value = editing.archiveUrl || "";
+      setSelectValue("ev-date-type", editing.dateType || "unknown");
+      $("ev-event-date").value = editing.eventDate || "";
+      $("ev-snapshot").value = editing.snapshotTime || "";
+      $("ev-query").value = editing.queryTime || "";
+    }
+    rememberEvidenceBaseline();
   }
 
   function field(id, labelText, type, required) {
@@ -1189,12 +1363,17 @@
     if (mode) mode.textContent = "新建旧站卡";
     state.selectedId = null;
     state.editBase = null;
+    state.evidenceEdit = null;
   }
 
   function wireSiteForm() {
     var form = $("site-form");
     form.addEventListener("submit", function (e) {
       e.preventDefault();
+      if (evidenceFormDirty()) {
+        toast("先保存或取消当前证据，再保存卡片");
+        return;
+      }
       var name = $("site-name").value.trim();
       var summary = $("site-summary").value.trim();
       var isTest = $("site-test").checked;
@@ -1253,6 +1432,10 @@
     });
 
     $("site-reset").addEventListener("click", function () {
+      if (evidenceFormDirty()) {
+        toast("先保存或取消当前证据，再清空卡片表单");
+        return;
+      }
       state.conflict = null;
       renderConflict();
       resetSiteForm();
@@ -1289,7 +1472,9 @@
           title: ev.title,
           claim: ev.claim,
           status: ev.status,
-          source: ev.source,
+          source: ev.source || null,
+          originalUrl: ev.originalUrl || null,
+          archiveUrl: ev.archiveUrl || null,
           dateType: ev.dateType,
           eventDate: ev.eventDate || null,
           snapshotTime: ev.snapshotTime || null,
@@ -1319,14 +1504,15 @@
       site.evidence.forEach(function (ev, i) {
         lines.push("### " + (i + 1) + ". " + ev.title);
         lines.push("");
-        lines.push("- **主张**：" + ev.claim);
-        lines.push("- **状态**：" + ev.status);
+        lines.push("- **结论**：" + ev.claim);
+        lines.push("- **核验结果**：" + ev.status);
+        lines.push("- **原始 URL**：" + (ev.originalUrl || "（无）"));
+        lines.push("- **存档 URL**：" + (ev.archiveUrl || "（无）"));
+        lines.push("- **来源**：" + (ev.source || "（无）"));
         lines.push("- **日期类型**：" + ev.dateType);
-        if (ev.eventDate) lines.push("- **事件日期**：" + ev.eventDate);
-        if (ev.snapshotTime) lines.push("- **快照时间**：" + ev.snapshotTime);
-        if (ev.queryTime) lines.push("- **查询时间**：" + ev.queryTime);
-        if (ev.source) lines.push("- **来源**：" + ev.source);
-        else lines.push("- **来源**：（无）");
+        lines.push("- **事件日期**：" + (ev.eventDate || "（无）"));
+        lines.push("- **存档捕获时间**：" + (ev.snapshotTime || "（无）"));
+        lines.push("- **最后核验时间**：" + (ev.queryTime || "（无）"));
         lines.push("");
       });
     }
@@ -1454,6 +1640,25 @@
     if (file) file.value = "";
   }
 
+  function appendImportDiff(preview, local, incoming) {
+    var lines = NOTES.diffSites(local, incoming);
+    preview.appendChild(el("p", { text: "差异（不判为相同）：" }));
+    if (!lines.length) {
+      preview.appendChild(
+        el("p", {
+          className: "hint",
+          text: "同 ID 的内容并不相同。没有逐项列出的字段差，仍然不能当成相同。"
+        })
+      );
+      return;
+    }
+    var ul = el("ul", { className: "import-diff" });
+    lines.forEach(function (line) {
+      ul.appendChild(el("li", { text: line.text }));
+    });
+    preview.appendChild(ul);
+  }
+
   function appendProblems(preview, problems) {
     if (!problems || !problems.length) return;
     preview.appendChild(el("p", { className: "hint", text: "导入时的警告（未阻止）：" }));
@@ -1509,6 +1714,7 @@
     );
     (plan.items || []).forEach(function (item, index) {
       preview.appendChild(el("p", { text: backupItemLine(item) }));
+      if (item.action === "conflict") appendImportDiff(preview, item.local, item.incoming);
       if (item.action !== "conflict") return;
       var label = el("label", { className: "import-copy-label" });
       var cb = el("input", { type: "checkbox", id: "backup-copy-" + index });
@@ -1586,6 +1792,7 @@
     preview.appendChild(el("p", { text: actionLabel }));
 
     if (plan.action === "conflict") {
+      appendImportDiff(preview, plan.local, plan.incoming);
       var conflictBox = el("div", { className: "import-conflict" });
       conflictBox.appendChild(
         el("p", {

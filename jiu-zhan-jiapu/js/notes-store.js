@@ -195,12 +195,53 @@
 
     if (mutation.type === "delete-evidence") {
       var trimmed = clone(latest);
-      trimmed.evidence = (trimmed.evidence || []).filter(function (ev) {
-        return ev && ev.id !== mutation.evidenceId;
-      });
+      var evList = trimmed.evidence || [];
+      if (typeof mutation.evidenceIndex === "number") {
+        if (
+          mutation.evidenceIndex < 0 ||
+          mutation.evidenceIndex >= evList.length ||
+          (mutation.evidenceId &&
+            evList[mutation.evidenceIndex] &&
+            evList[mutation.evidenceIndex].id !== mutation.evidenceId)
+        ) {
+          return { ok: false, reason: "bad-mutation" };
+        }
+        evList.splice(mutation.evidenceIndex, 1);
+      } else {
+        var removedOne = false;
+        evList = evList.filter(function (ev) {
+          if (removedOne) return true;
+          if (ev && ev.id === mutation.evidenceId) {
+            removedOne = true;
+            return false;
+          }
+          return true;
+        });
+      }
+      trimmed.evidence = evList;
       trimmed.updatedAt = mutation.updatedAt;
       list[idx] = trimmed;
       return { ok: true, sites: list, saved: trimmed };
+    }
+
+    if (mutation.type === "update-evidence") {
+      if (typeof mutation.evidenceIndex !== "number" || !mutation.evidence) {
+        return { ok: false, reason: "bad-mutation" };
+      }
+      var edited = clone(latest);
+      var rows = edited.evidence || [];
+      var at = mutation.evidenceIndex;
+      if (at < 0 || at >= rows.length || !rows[at]) {
+        return { ok: false, reason: "bad-mutation" };
+      }
+      if (mutation.evidenceId && rows[at].id !== mutation.evidenceId) {
+        return { ok: false, reason: "bad-mutation" };
+      }
+      rows[at] = clone(mutation.evidence);
+      edited.evidence = rows;
+      edited.updatedAt = mutation.updatedAt;
+      list[idx] = edited;
+      return { ok: true, sites: list, saved: edited };
     }
 
     return { ok: false, reason: "bad-mutation" };
@@ -248,19 +289,26 @@
     return schema;
   }
 
-  function sanitizeSource(url, problems) {
+  function sanitizeSource(url, problems, label) {
+    label = label || "来源";
     if (url === undefined || url === null || url === "") return null;
     if (typeof url !== "string") {
-      problems.push("来源不是字符串，已丢弃");
+      problems.push(label + "不是字符串，已丢弃");
       return null;
     }
     var trimmed = url.trim();
     if (!trimmed) return null;
     if (!isHttpUrl(trimmed)) {
-      problems.push("来源非 http(s)，已丢弃：" + trimmed.slice(0, 80));
+      problems.push(label + "非 http(s)，已丢弃：" + trimmed.slice(0, 80));
       return null;
     }
     return trimmed;
+  }
+
+  function putUrl(ev, key, raw, problems, label) {
+    var url = sanitizeSource(raw, problems, label);
+    if (url) ev[key] = url;
+    else delete ev[key];
   }
 
   function normalizeEvidence(raw, problems) {
@@ -282,11 +330,35 @@
     ev.claim = claim;
     ev.status = status;
     ev.source = sanitizeSource(raw.source, problems);
+    putUrl(ev, "originalUrl", raw.originalUrl, problems, "原始 URL");
+    putUrl(ev, "archiveUrl", raw.archiveUrl, problems, "存档 URL");
     ev.dateType = String(raw.dateType || "unknown").trim() || "unknown";
     ev.eventDate = emptyToNull(raw.eventDate);
     ev.snapshotTime = emptyToNull(raw.snapshotTime);
     ev.queryTime = emptyToNull(raw.queryTime);
     return ev;
+  }
+
+  function duplicateEvidenceNotes(list) {
+    var counts = {};
+    (list || []).forEach(function (ev) {
+      if (!ev || !ev.id) return;
+      var id = String(ev.id);
+      counts[id] = (counts[id] || 0) + 1;
+    });
+    var notes = [];
+    Object.keys(counts).forEach(function (id) {
+      if (counts[id] > 1) {
+        notes.push(
+          "证据 ID「" +
+            id +
+            "」出现 " +
+            counts[id] +
+            " 次。全部保留，没有合并，也没有丢弃。"
+        );
+      }
+    });
+    return notes;
   }
 
   function normalizeSiteRecord(siteObj, evidenceRaw, problems) {
@@ -315,6 +387,9 @@
     site.evidence = evidenceRaw.map(function (ev) {
       return normalizeEvidence(ev, problems);
     });
+    duplicateEvidenceNotes(site.evidence).forEach(function (note) {
+      problems.push(note);
+    });
     return site;
   }
 
@@ -326,6 +401,8 @@
         claim: String(ev.claim || ""),
         status: String(ev.status || ""),
         source: ev.source || null,
+        originalUrl: ev.originalUrl || null,
+        archiveUrl: ev.archiveUrl || null,
         dateType: String(ev.dateType || "unknown"),
         eventDate: emptyToNull(ev.eventDate),
         snapshotTime: emptyToNull(ev.snapshotTime),
@@ -347,6 +424,121 @@
 
   function sameContent(a, b) {
     return JSON.stringify(canonicalizeSite(a)) === JSON.stringify(canonicalizeSite(b));
+  }
+
+  function showDiffVal(value) {
+    if (value == null || value === "") return "（空）";
+    return String(value);
+  }
+
+  function viewEvidence(ev) {
+    ev = ev || {};
+    return {
+      id: ev.id || null,
+      title: String(ev.title || ""),
+      claim: String(ev.claim || ""),
+      status: String(ev.status || ""),
+      source: ev.source || null,
+      originalUrl: ev.originalUrl || null,
+      archiveUrl: ev.archiveUrl || null,
+      dateType: String(ev.dateType || "unknown"),
+      eventDate: emptyToNull(ev.eventDate),
+      snapshotTime: emptyToNull(ev.snapshotTime),
+      queryTime: emptyToNull(ev.queryTime)
+    };
+  }
+
+  var EVIDENCE_DIFF_LABELS = {
+    title: "标题",
+    claim: "结论",
+    status: "核验结果",
+    source: "来源",
+    originalUrl: "原始 URL",
+    archiveUrl: "存档 URL",
+    dateType: "日期类型",
+    eventDate: "事件日期",
+    snapshotTime: "存档捕获时间",
+    queryTime: "最后核验时间"
+  };
+
+  function diffSites(local, incoming) {
+    var lines = [];
+    var left = local || {};
+    var right = incoming || {};
+    [
+      ["name", "名称"],
+      ["summary", "摘要"]
+    ].forEach(function (pair) {
+      var key = pair[0];
+      var a = String(left[key] || "");
+      var b = String(right[key] || "");
+      if (a !== b) {
+        lines.push({
+          text: pair[1] + "：本机「" + showDiffVal(a) + "」／导入「" + showDiffVal(b) + "」"
+        });
+      }
+    });
+    var aList = left.evidence || [];
+    var bList = right.evidence || [];
+    var n = Math.max(aList.length, bList.length);
+    var i;
+    for (i = 0; i < n; i++) {
+      if (!aList[i] || !bList[i]) {
+        var only = aList[i] || bList[i];
+        lines.push({
+          text:
+            "证据第 " +
+            (i + 1) +
+            " 条只在" +
+            (aList[i] ? "本机" : "导入") +
+            "出现，ID「" +
+            showDiffVal(only && only.id) +
+            "」。没有合并或丢弃另一条。"
+        });
+        continue;
+      }
+      var va = viewEvidence(aList[i]);
+      var vb = viewEvidence(bList[i]);
+      if (String(va.id || "") !== String(vb.id || "")) {
+        lines.push({
+          text:
+            "证据第 " +
+            (i + 1) +
+            " 条 ID：本机「" +
+            showDiffVal(va.id) +
+            "」／导入「" +
+            showDiffVal(vb.id) +
+            "」"
+        });
+      }
+      Object.keys(EVIDENCE_DIFF_LABELS).forEach(function (key) {
+        if (va[key] === vb[key]) return;
+        lines.push({
+          field: key,
+          evidenceIndex: i,
+          evidenceId: va.id || vb.id,
+          local: va[key],
+          incoming: vb[key],
+          text:
+            "证据「" +
+            showDiffVal(va.id || vb.id) +
+            "」" +
+            EVIDENCE_DIFF_LABELS[key] +
+            "：本机「" +
+            showDiffVal(va[key]) +
+            "」／导入「" +
+            showDiffVal(vb[key]) +
+            "」"
+        });
+      });
+    }
+    duplicateEvidenceNotes(aList).forEach(function (note) {
+      lines.push({ text: "本机" + note });
+    });
+    duplicateEvidenceNotes(bList).forEach(function (note) {
+      lines.push({ text: "导入" + note });
+    });
+    return lines;
   }
 
   function singleConflictSignature(plan) {
@@ -567,6 +759,7 @@
     rebasePlan: rebasePlan,
     applyPlan: applyPlan,
     sameContent: sameContent,
+    diffSites: diffSites,
     isHttpUrl: isHttpUrl
   };
 })(typeof window !== "undefined" ? window : this);
