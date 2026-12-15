@@ -1,0 +1,47 @@
+{
+  "queryDate": "2026-12-15",
+  "timezone": "Asia/Shanghai",
+  "findings": [
+    {
+      "id": "R8-ROOT-F01",
+      "title": "Cloudy两次旧下载跳转的ARC载体元数据已核实，文件标为私有",
+      "evidenceGrade": "L2",
+      "gradeScope": "公开项目metadata与既有302记录的文件名匹配；不验证ARC内部或MIDI本体。",
+      "queryDate": "2026-12-15",
+      "timezone": "Asia/Shanghai",
+      "source": "https://archive.org/metadata/EF_6_0_crawl27_.20051106135425-c",
+      "additionalSources": [
+        "https://archive.org/metadata/ED_crawl27.20050507121634-c"
+      ],
+      "eventDate": null,
+      "snapshotTime": null,
+      "claim": "两次既有Cloudy下载302记录指向的ARC文件名在相应Archive.org项目metadata中存在；两个ARC、两个对应CDX及两个项目索引和元索引均标private=true。未尝试下载这些8项受限文件。",
+      "limits": "这只能定位既有重定向记录的档案载体；不能推断ARC内存在cloudy.mid或任何目标音频。metadata能读取不表示媒体可公开下载。",
+      "sourceResponses": [
+        {
+          "id": "R8-H01-arc-2005nov",
+          "queryTimeUTC": "2026-12-15T04:42:48.735972+00:00",
+          "source": "https://archive.org/metadata/EF_6_0_crawl27_.20051106135425-c",
+          "httpStatus": 200,
+          "sha256": "e47118613383b8d98cc03b4663cb566aa6ad10000d9677cad25d17ed0afe0e6b",
+          "bytes": 356825
+        },
+        {
+          "id": "R8-H02-arc-2005may",
+          "queryTimeUTC": "2026-12-15T04:42:48.736943+00:00",
+          "source": "https://archive.org/metadata/ED_crawl27.20050507121634-c",
+          "httpStatus": 200,
+          "sha256": "23587f179c6edc53b35b0ee7faa3ad8310c46015dc49200be869a428afed8805",
+          "bytes": 327867
+        }
+      ],
+      "supportingFiles": [
+        "arc-metadata-selected.json",
+        "archive-carrier-provenance.json"
+      ]
+    }
+  ],
+  "originalMidiRecovered": 0,
+  "newTargetAudioRetrieved": 0,
+  "restrictedFileRequests": 0
+}

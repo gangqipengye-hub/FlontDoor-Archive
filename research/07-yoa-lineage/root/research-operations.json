@@ -1,0 +1,1159 @@
+[
+  {
+    "id": "root-initial-card-web",
+    "branch": "root",
+    "queryDate": "2026-12-15",
+    "timezone": "Asia/Shanghai",
+    "operation": "open",
+    "source": "https://github.com/gangqipengye-hub/FlontDoor-Archive/blob/8b3ec576e7ac6f473d8b9795fc98982b329987f3/jiu-zhan-jiapu/exports/yoa-lineage-card.json",
+    "result": "网页工具不可读；随后用已授权GitHub只读接口取得固定提交内容。",
+    "evidenceGrade": null,
+    "outcome": "tool_unavailable"
+  },
+  {
+    "id": "root_web_01-open-1",
+    "branch": "root",
+    "queryDate": "2026-12-15",
+    "timezone": "Asia/Shanghai",
+    "operation": "open",
+    "request": {
+      "ref_id": "https://raymaykikou.com/aboutus.html"
+    },
+    "source": "https://raymaykikou.com/aboutus.html",
+    "result": "网页工具返回正文；实际历史日期与结论以已核对的来源记录为准。",
+    "evidenceGrade": "L2-元数据留存",
+    "outcome": "page_text_returned",
+    "webRef": "turn650111639view0"
+  },
+  {
+    "id": "root_web_01-open-2",
+    "branch": "root",
+    "queryDate": "2026-12-15",
+    "timezone": "Asia/Shanghai",
+    "operation": "open",
+    "request": {
+      "ref_id": "https://dawnsystem20th.netlify.app/"
+    },
+    "source": "https://dawnsystem20th.netlify.app/",
+    "result": "网页检索工具未返回可读正文；不据此推断原站或存档不存在。",
+    "evidenceGrade": null,
+    "outcome": "tool_unavailable",
+    "webRef": "turn650111639view1"
+  },
+  {
+    "id": "root_web_01-open-3",
+    "branch": "root",
+    "queryDate": "2026-12-15",
+    "timezone": "Asia/Shanghai",
+    "operation": "open",
+    "request": {
+      "ref_id": "https://link-map.jp/links/6BzcwuEd"
+    },
+    "source": "https://link-map.jp/links/6BzcwuEd",
+    "result": "网页检索工具未返回可读正文；不据此推断原站或存档不存在。",
+    "evidenceGrade": null,
+    "outcome": "tool_unavailable",
+    "webRef": "turn650111639view2"
+  },
+  {
+    "id": "root_web_01-system1_search_query-1",
+    "branch": "root",
+    "queryDate": "2026-12-15",
+    "timezone": "Asia/Shanghai",
+    "operation": "system1_search_query",
+    "request": {
+      "q": "\"ewyn\" \"Cloudy\""
+    },
+    "query": "\"ewyn\" \"Cloudy\"",
+    "source": "public_web_index:system1_search_query",
+    "result": "本批检索返回既有2023发行页及无关同名结果；未新增可核验原MIDI。作者沿革网页单独核读。",
+    "resultGroup": "root_web_01",
+    "returnedSources": [
+      {
+        "title": "曇雲 - dawn-booth-system - BOOTH",
+        "url": "https://booth.pm/en/items/4721179",
+        "ref": "turn650111639search0"
+      },
+      {
+        "title": "BAMPOSTのEasy Does Itからの楽曲Cloudy WindowをAmazon Musicで",
+        "url": "https://music.amazon.co.jp/tracks/B0HRHLSWZZ",
+        "ref": "turn650111639search1"
+      },
+      {
+        "title": "What to Wear in Shifang, China Today",
+        "url": "https://whats-the-wear.com/cn/shifang/",
+        "ref": "turn650111639search2"
+      },
+      {
+        "title": "New Arrivals: Arc'teryx and Moncler | VIETTI – Switzerland (CHF)",
+        "url": "https://viettishop.com/en-ch/collections/new-arrivals",
+        "ref": "turn650111639search3"
+      },
+      {
+        "title": "흐린 창가 - By the Cloudy Window - YouTube",
+        "url": "https://www.youtube.com/watch?v=5lQXVDdYF8o",
+        "ref": "turn650111639youtube5"
+      },
+      {
+        "title": "Cloudy Window song by Mini Classic from Easy Classical Piano for Beginners on Amazon Music",
+        "url": "https://music.amazon.in/tracks/B07R7HGJST",
+        "ref": "turn650111639search4"
+      },
+      {
+        "title": "About us < 黎明機構",
+        "url": "https://raymaykikou.com/aboutus.html",
+        "ref": "turn650111639view0"
+      }
+    ],
+    "evidenceGrade": "L2-元数据留存",
+    "scope": "批次合并结果，工具没有逐问命中归属；不是原MIDI的实体或身份验证。"
+  },
+  {
+    "id": "root_web_01-system1_search_query-2",
+    "branch": "root",
+    "queryDate": "2026-12-15",
+    "timezone": "Asia/Shanghai",
+    "operation": "system1_search_query",
+    "request": {
+      "q": "\"Cloudy Window\" midi -site:github.com -site:booth.pm"
+    },
+    "query": "\"Cloudy Window\" midi -site:github.com -site:booth.pm",
+    "source": "public_web_index:system1_search_query",
+    "result": "本批检索返回既有2023发行页及无关同名结果；未新增可核验原MIDI。作者沿革网页单独核读。",
+    "resultGroup": "root_web_01",
+    "returnedSources": [
+      {
+        "title": "曇雲 - dawn-booth-system - BOOTH",
+        "url": "https://booth.pm/en/items/4721179",
+        "ref": "turn650111639search0"
+      },
+      {
+        "title": "BAMPOSTのEasy Does Itからの楽曲Cloudy WindowをAmazon Musicで",
+        "url": "https://music.amazon.co.jp/tracks/B0HRHLSWZZ",
+        "ref": "turn650111639search1"
+      },
+      {
+        "title": "What to Wear in Shifang, China Today",
+        "url": "https://whats-the-wear.com/cn/shifang/",
+        "ref": "turn650111639search2"
+      },
+      {
+        "title": "New Arrivals: Arc'teryx and Moncler | VIETTI – Switzerland (CHF)",
+        "url": "https://viettishop.com/en-ch/collections/new-arrivals",
+        "ref": "turn650111639search3"
+      },
+      {
+        "title": "흐린 창가 - By the Cloudy Window - YouTube",
+        "url": "https://www.youtube.com/watch?v=5lQXVDdYF8o",
+        "ref": "turn650111639youtube5"
+      },
+      {
+        "title": "Cloudy Window song by Mini Classic from Easy Classical Piano for Beginners on Amazon Music",
+        "url": "https://music.amazon.in/tracks/B07R7HGJST",
+        "ref": "turn650111639search4"
+      },
+      {
+        "title": "About us < 黎明機構",
+        "url": "https://raymaykikou.com/aboutus.html",
+        "ref": "turn650111639view0"
+      }
+    ],
+    "evidenceGrade": "L2-元数据留存",
+    "scope": "批次合并结果，工具没有逐问命中归属；不是原MIDI的实体或身份验证。"
+  },
+  {
+    "id": "root_web_01-system1_search_query-3",
+    "branch": "root",
+    "queryDate": "2026-12-15",
+    "timezone": "Asia/Shanghai",
+    "operation": "system1_search_query",
+    "request": {
+      "q": "\"週休５日\" \"midi\""
+    },
+    "query": "\"週休５日\" \"midi\"",
+    "source": "public_web_index:system1_search_query",
+    "result": "本批检索返回既有2023发行页及无关同名结果；未新增可核验原MIDI。作者沿革网页单独核读。",
+    "resultGroup": "root_web_01",
+    "returnedSources": [
+      {
+        "title": "曇雲 - dawn-booth-system - BOOTH",
+        "url": "https://booth.pm/en/items/4721179",
+        "ref": "turn650111639search0"
+      },
+      {
+        "title": "BAMPOSTのEasy Does Itからの楽曲Cloudy WindowをAmazon Musicで",
+        "url": "https://music.amazon.co.jp/tracks/B0HRHLSWZZ",
+        "ref": "turn650111639search1"
+      },
+      {
+        "title": "What to Wear in Shifang, China Today",
+        "url": "https://whats-the-wear.com/cn/shifang/",
+        "ref": "turn650111639search2"
+      },
+      {
+        "title": "New Arrivals: Arc'teryx and Moncler | VIETTI – Switzerland (CHF)",
+        "url": "https://viettishop.com/en-ch/collections/new-arrivals",
+        "ref": "turn650111639search3"
+      },
+      {
+        "title": "흐린 창가 - By the Cloudy Window - YouTube",
+        "url": "https://www.youtube.com/watch?v=5lQXVDdYF8o",
+        "ref": "turn650111639youtube5"
+      },
+      {
+        "title": "Cloudy Window song by Mini Classic from Easy Classical Piano for Beginners on Amazon Music",
+        "url": "https://music.amazon.in/tracks/B07R7HGJST",
+        "ref": "turn650111639search4"
+      },
+      {
+        "title": "About us < 黎明機構",
+        "url": "https://raymaykikou.com/aboutus.html",
+        "ref": "turn650111639view0"
+      }
+    ],
+    "evidenceGrade": "L2-元数据留存",
+    "scope": "批次合并结果，工具没有逐问命中归属；不是原MIDI的实体或身份验证。"
+  },
+  {
+    "id": "root_web_02-system2_search_query-1",
+    "branch": "root",
+    "queryDate": "2026-12-15",
+    "timezone": "Asia/Shanghai",
+    "operation": "system2_search_query",
+    "request": {
+      "q": "\"Cloudy Window\" \"yoa\" -site:booth.pm -site:raymaykikou.com -site:github.com"
+    },
+    "query": "\"Cloudy Window\" \"yoa\" -site:booth.pm -site:raymaykikou.com -site:github.com",
+    "source": "public_web_index:system2_search_query",
+    "result": "本批精确题名/署名检索主要返回既有BOOTH及无关结果；未定位新原MIDI或可信镜像。",
+    "resultGroup": "root_web_02",
+    "returnedSources": [
+      {
+        "title": "曇雲 - dawn-booth-system - BOOTH",
+        "url": "https://booth.pm/en/items/4721179",
+        "ref": "turn189474415search0"
+      },
+      {
+        "title": "沖縄県のお茶の販売の求人 | Indeed (インディード)",
+        "url": "https://jp.indeed.com/q-%E3%81%8A%E8%8C%B6%E3%81%AE%E8%B2%A9%E5%A3%B2-l-%E6%B2%96%E7%B8%84%E7%9C%8C-%E6%B1%82%E4%BA%BA.html",
+        "ref": "turn189474415search1"
+      },
+      {
+        "title": "[タグ]インスト - 同人音楽info",
+        "url": "https://www.dojin-music.info/tags/%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88",
+        "ref": "turn189474415search2"
+      },
+      {
+        "title": "沖縄県 浦添市の安波茶の求人 | Indeed (インディード)",
+        "url": "https://jp.indeed.com/q-%E5%AE%89%E6%B3%A2%E8%8C%B6-l-%E6%B2%96%E7%B8%84%E7%9C%8C-%E6%B5%A6%E6%B7%BB%E5%B8%82-%E6%B1%82%E4%BA%BA.html?l=%E6%B2%96%E7%B8%84%E7%9C%8C+%E6%B5%A6%E6%B7%BB%E5%B8%82&q=%E5%AE%89%E6%B3%A2%E8%8C%B6",
+        "ref": "turn189474415search3"
+      },
+      {
+        "title": "SuperYacht Times - News | Yachting News | Yachts & Superyachts",
+        "url": "https://www.superyachttimes.com/news?count=248&filter=Owner+Experience%2CLargest+Yachts%2CBuild+Reports%2CTenders+%26+Toys",
+        "ref": "turn189474415search4"
+      },
+      {
+        "title": "SuperYacht Times - News | Yachting News | Yachts & Superyachts",
+        "url": "https://www.superyachttimes.com/news?count=288&filter=Ask+the+expert%2COwner+Experience%2CTravel+Inspiration",
+        "ref": "turn189474415search5"
+      },
+      {
+        "title": "『レクサスは何故あんなに高いのですか？近いうち、新車...』 レクサス のみんなの質問",
+        "url": "https://carview.yahoo.co.jp/ncar/catalog/lexus/chiebukuro/detail/?qid=10297873220",
+        "ref": "turn189474415search6"
+      },
+      {
+        "title": "573 C3a02 | PDF",
+        "url": "https://www.scribd.com/document/1010939322/573-c3a02",
+        "ref": "turn189474415search7"
+      }
+    ],
+    "evidenceGrade": "L2-元数据留存",
+    "scope": "批次合并结果，工具没有逐问命中归属；不是原MIDI的实体或身份验证。"
+  },
+  {
+    "id": "root_web_02-system2_search_query-2",
+    "branch": "root",
+    "queryDate": "2026-12-15",
+    "timezone": "Asia/Shanghai",
+    "operation": "system2_search_query",
+    "request": {
+      "q": "\"週休５日\" \"yoa\" -site:booth.pm -site:raymaykikou.com -site:github.com"
+    },
+    "query": "\"週休５日\" \"yoa\" -site:booth.pm -site:raymaykikou.com -site:github.com",
+    "source": "public_web_index:system2_search_query",
+    "result": "本批精确题名/署名检索主要返回既有BOOTH及无关结果；未定位新原MIDI或可信镜像。",
+    "resultGroup": "root_web_02",
+    "returnedSources": [
+      {
+        "title": "曇雲 - dawn-booth-system - BOOTH",
+        "url": "https://booth.pm/en/items/4721179",
+        "ref": "turn189474415search0"
+      },
+      {
+        "title": "沖縄県のお茶の販売の求人 | Indeed (インディード)",
+        "url": "https://jp.indeed.com/q-%E3%81%8A%E8%8C%B6%E3%81%AE%E8%B2%A9%E5%A3%B2-l-%E6%B2%96%E7%B8%84%E7%9C%8C-%E6%B1%82%E4%BA%BA.html",
+        "ref": "turn189474415search1"
+      },
+      {
+        "title": "[タグ]インスト - 同人音楽info",
+        "url": "https://www.dojin-music.info/tags/%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88",
+        "ref": "turn189474415search2"
+      },
+      {
+        "title": "沖縄県 浦添市の安波茶の求人 | Indeed (インディード)",
+        "url": "https://jp.indeed.com/q-%E5%AE%89%E6%B3%A2%E8%8C%B6-l-%E6%B2%96%E7%B8%84%E7%9C%8C-%E6%B5%A6%E6%B7%BB%E5%B8%82-%E6%B1%82%E4%BA%BA.html?l=%E6%B2%96%E7%B8%84%E7%9C%8C+%E6%B5%A6%E6%B7%BB%E5%B8%82&q=%E5%AE%89%E6%B3%A2%E8%8C%B6",
+        "ref": "turn189474415search3"
+      },
+      {
+        "title": "SuperYacht Times - News | Yachting News | Yachts & Superyachts",
+        "url": "https://www.superyachttimes.com/news?count=248&filter=Owner+Experience%2CLargest+Yachts%2CBuild+Reports%2CTenders+%26+Toys",
+        "ref": "turn189474415search4"
+      },
+      {
+        "title": "SuperYacht Times - News | Yachting News | Yachts & Superyachts",
+        "url": "https://www.superyachttimes.com/news?count=288&filter=Ask+the+expert%2COwner+Experience%2CTravel+Inspiration",
+        "ref": "turn189474415search5"
+      },
+      {
+        "title": "『レクサスは何故あんなに高いのですか？近いうち、新車...』 レクサス のみんなの質問",
+        "url": "https://carview.yahoo.co.jp/ncar/catalog/lexus/chiebukuro/detail/?qid=10297873220",
+        "ref": "turn189474415search6"
+      },
+      {
+        "title": "573 C3a02 | PDF",
+        "url": "https://www.scribd.com/document/1010939322/573-c3a02",
+        "ref": "turn189474415search7"
+      }
+    ],
+    "evidenceGrade": "L2-元数据留存",
+    "scope": "批次合并结果，工具没有逐问命中归属；不是原MIDI的实体或身份验证。"
+  },
+  {
+    "id": "root_web_02-system2_search_query-3",
+    "branch": "root",
+    "queryDate": "2026-12-15",
+    "timezone": "Asia/Shanghai",
+    "operation": "system2_search_query",
+    "request": {
+      "q": "\"Cloudy Window\" \"FlontDoor\""
+    },
+    "query": "\"Cloudy Window\" \"FlontDoor\"",
+    "source": "public_web_index:system2_search_query",
+    "result": "本批精确题名/署名检索主要返回既有BOOTH及无关结果；未定位新原MIDI或可信镜像。",
+    "resultGroup": "root_web_02",
+    "returnedSources": [
+      {
+        "title": "曇雲 - dawn-booth-system - BOOTH",
+        "url": "https://booth.pm/en/items/4721179",
+        "ref": "turn189474415search0"
+      },
+      {
+        "title": "沖縄県のお茶の販売の求人 | Indeed (インディード)",
+        "url": "https://jp.indeed.com/q-%E3%81%8A%E8%8C%B6%E3%81%AE%E8%B2%A9%E5%A3%B2-l-%E6%B2%96%E7%B8%84%E7%9C%8C-%E6%B1%82%E4%BA%BA.html",
+        "ref": "turn189474415search1"
+      },
+      {
+        "title": "[タグ]インスト - 同人音楽info",
+        "url": "https://www.dojin-music.info/tags/%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88",
+        "ref": "turn189474415search2"
+      },
+      {
+        "title": "沖縄県 浦添市の安波茶の求人 | Indeed (インディード)",
+        "url": "https://jp.indeed.com/q-%E5%AE%89%E6%B3%A2%E8%8C%B6-l-%E6%B2%96%E7%B8%84%E7%9C%8C-%E6%B5%A6%E6%B7%BB%E5%B8%82-%E6%B1%82%E4%BA%BA.html?l=%E6%B2%96%E7%B8%84%E7%9C%8C+%E6%B5%A6%E6%B7%BB%E5%B8%82&q=%E5%AE%89%E6%B3%A2%E8%8C%B6",
+        "ref": "turn189474415search3"
+      },
+      {
+        "title": "SuperYacht Times - News | Yachting News | Yachts & Superyachts",
+        "url": "https://www.superyachttimes.com/news?count=248&filter=Owner+Experience%2CLargest+Yachts%2CBuild+Reports%2CTenders+%26+Toys",
+        "ref": "turn189474415search4"
+      },
+      {
+        "title": "SuperYacht Times - News | Yachting News | Yachts & Superyachts",
+        "url": "https://www.superyachttimes.com/news?count=288&filter=Ask+the+expert%2COwner+Experience%2CTravel+Inspiration",
+        "ref": "turn189474415search5"
+      },
+      {
+        "title": "『レクサスは何故あんなに高いのですか？近いうち、新車...』 レクサス のみんなの質問",
+        "url": "https://carview.yahoo.co.jp/ncar/catalog/lexus/chiebukuro/detail/?qid=10297873220",
+        "ref": "turn189474415search6"
+      },
+      {
+        "title": "573 C3a02 | PDF",
+        "url": "https://www.scribd.com/document/1010939322/573-c3a02",
+        "ref": "turn189474415search7"
+      }
+    ],
+    "evidenceGrade": "L2-元数据留存",
+    "scope": "批次合并结果，工具没有逐问命中归属；不是原MIDI的实体或身份验证。"
+  },
+  {
+    "id": "root_web_02-system2_search_query-4",
+    "branch": "root",
+    "queryDate": "2026-12-15",
+    "timezone": "Asia/Shanghai",
+    "operation": "system2_search_query",
+    "request": {
+      "q": "\"ewyn\" \"MIDI\" \"yoa\""
+    },
+    "query": "\"ewyn\" \"MIDI\" \"yoa\"",
+    "source": "public_web_index:system2_search_query",
+    "result": "本批精确题名/署名检索主要返回既有BOOTH及无关结果；未定位新原MIDI或可信镜像。",
+    "resultGroup": "root_web_02",
+    "returnedSources": [
+      {
+        "title": "曇雲 - dawn-booth-system - BOOTH",
+        "url": "https://booth.pm/en/items/4721179",
+        "ref": "turn189474415search0"
+      },
+      {
+        "title": "沖縄県のお茶の販売の求人 | Indeed (インディード)",
+        "url": "https://jp.indeed.com/q-%E3%81%8A%E8%8C%B6%E3%81%AE%E8%B2%A9%E5%A3%B2-l-%E6%B2%96%E7%B8%84%E7%9C%8C-%E6%B1%82%E4%BA%BA.html",
+        "ref": "turn189474415search1"
+      },
+      {
+        "title": "[タグ]インスト - 同人音楽info",
+        "url": "https://www.dojin-music.info/tags/%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88",
+        "ref": "turn189474415search2"
+      },
+      {
+        "title": "沖縄県 浦添市の安波茶の求人 | Indeed (インディード)",
+        "url": "https://jp.indeed.com/q-%E5%AE%89%E6%B3%A2%E8%8C%B6-l-%E6%B2%96%E7%B8%84%E7%9C%8C-%E6%B5%A6%E6%B7%BB%E5%B8%82-%E6%B1%82%E4%BA%BA.html?l=%E6%B2%96%E7%B8%84%E7%9C%8C+%E6%B5%A6%E6%B7%BB%E5%B8%82&q=%E5%AE%89%E6%B3%A2%E8%8C%B6",
+        "ref": "turn189474415search3"
+      },
+      {
+        "title": "SuperYacht Times - News | Yachting News | Yachts & Superyachts",
+        "url": "https://www.superyachttimes.com/news?count=248&filter=Owner+Experience%2CLargest+Yachts%2CBuild+Reports%2CTenders+%26+Toys",
+        "ref": "turn189474415search4"
+      },
+      {
+        "title": "SuperYacht Times - News | Yachting News | Yachts & Superyachts",
+        "url": "https://www.superyachttimes.com/news?count=288&filter=Ask+the+expert%2COwner+Experience%2CTravel+Inspiration",
+        "ref": "turn189474415search5"
+      },
+      {
+        "title": "『レクサスは何故あんなに高いのですか？近いうち、新車...』 レクサス のみんなの質問",
+        "url": "https://carview.yahoo.co.jp/ncar/catalog/lexus/chiebukuro/detail/?qid=10297873220",
+        "ref": "turn189474415search6"
+      },
+      {
+        "title": "573 C3a02 | PDF",
+        "url": "https://www.scribd.com/document/1010939322/573-c3a02",
+        "ref": "turn189474415search7"
+      }
+    ],
+    "evidenceGrade": "L2-元数据留存",
+    "scope": "批次合并结果，工具没有逐问命中归属；不是原MIDI的实体或身份验证。"
+  },
+  {
+    "id": "root_web_03-system1_search_query-1",
+    "branch": "root",
+    "queryDate": "2026-12-15",
+    "timezone": "Asia/Shanghai",
+    "operation": "system1_search_query",
+    "request": {
+      "q": "\"Cloudy Window\" \"yoa\" -booth -github -amazon"
+    },
+    "query": "\"Cloudy Window\" \"yoa\" -booth -github -amazon",
+    "source": "public_web_index:system1_search_query",
+    "result": "本批返回已知发行页和旧站外链目录候选；已把旧站外链线索交归档支线核查。",
+    "resultGroup": "root_web_03",
+    "returnedSources": [
+      {
+        "title": "曇雲 - dawn-booth-system - BOOTH",
+        "url": "https://booth.pm/ja/items/4721179",
+        "ref": "turn361805958search0"
+      },
+      {
+        "title": "夜明けを探す旅の追想曲 - dawn-booth-system - BOOTH",
+        "url": "https://booth.pm/ja/items/7441917",
+        "ref": "turn361805958search1"
+      },
+      {
+        "title": "究極のLR2IRリンク集 ~楽曲サイト編~｜solitarywalker",
+        "url": "https://note.com/solitary_walker/n/n255f2a02e6c1",
+        "ref": "turn361805958search2"
+      },
+      {
+        "title": "OMISSION-0 > Dancing☆Onigiri (リンク)",
+        "url": "https://cw7.sakura.ne.jp/art/ds0007/",
+        "ref": "turn361805958search3"
+      },
+      {
+        "title": "[タグ]インスト - 同人音楽info",
+        "url": "https://www.dojin-music.info/tags/%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88",
+        "ref": "turn361805958search4"
+      },
+      {
+        "title": "曇雲 - dawn-booth-system - BOOTH",
+        "url": "https://booth.pm/en/items/4721179",
+        "ref": "turn361805958search5"
+      },
+      {
+        "title": "夜明けを探す旅の追想曲 - dawn-booth-system - BOOTH",
+        "url": "https://booth.pm/zh-tw/items/7441917",
+        "ref": "turn361805958search6"
+      },
+      {
+        "title": "CLOUDY WINDOW FIXER LTD filing history - Find and update company information - GOV.UK",
+        "url": "https://find-and-update.company-information.service.gov.uk/company/13455988/filing-history",
+        "ref": "turn361805958search7"
+      },
+      {
+        "title": "BAMPOSTのEasy Does Itからの楽曲Cloudy WindowをAmazon Musicで",
+        "url": "https://music.amazon.co.jp/tracks/B0HRHLSWZZ",
+        "ref": "turn361805958search8"
+      }
+    ],
+    "evidenceGrade": "L2-元数据留存",
+    "scope": "批次合并结果，工具没有逐问命中归属；不是原MIDI的实体或身份验证。"
+  },
+  {
+    "id": "root_web_03-system1_search_query-2",
+    "branch": "root",
+    "queryDate": "2026-12-15",
+    "timezone": "Asia/Shanghai",
+    "operation": "system1_search_query",
+    "request": {
+      "q": "\"ハイオクノスタルジィ\" \"cloudy\""
+    },
+    "query": "\"ハイオクノスタルジィ\" \"cloudy\"",
+    "source": "public_web_index:system1_search_query",
+    "result": "本批返回已知发行页和旧站外链目录候选；已把旧站外链线索交归档支线核查。",
+    "resultGroup": "root_web_03",
+    "returnedSources": [
+      {
+        "title": "曇雲 - dawn-booth-system - BOOTH",
+        "url": "https://booth.pm/ja/items/4721179",
+        "ref": "turn361805958search0"
+      },
+      {
+        "title": "夜明けを探す旅の追想曲 - dawn-booth-system - BOOTH",
+        "url": "https://booth.pm/ja/items/7441917",
+        "ref": "turn361805958search1"
+      },
+      {
+        "title": "究極のLR2IRリンク集 ~楽曲サイト編~｜solitarywalker",
+        "url": "https://note.com/solitary_walker/n/n255f2a02e6c1",
+        "ref": "turn361805958search2"
+      },
+      {
+        "title": "OMISSION-0 > Dancing☆Onigiri (リンク)",
+        "url": "https://cw7.sakura.ne.jp/art/ds0007/",
+        "ref": "turn361805958search3"
+      },
+      {
+        "title": "[タグ]インスト - 同人音楽info",
+        "url": "https://www.dojin-music.info/tags/%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88",
+        "ref": "turn361805958search4"
+      },
+      {
+        "title": "曇雲 - dawn-booth-system - BOOTH",
+        "url": "https://booth.pm/en/items/4721179",
+        "ref": "turn361805958search5"
+      },
+      {
+        "title": "夜明けを探す旅の追想曲 - dawn-booth-system - BOOTH",
+        "url": "https://booth.pm/zh-tw/items/7441917",
+        "ref": "turn361805958search6"
+      },
+      {
+        "title": "CLOUDY WINDOW FIXER LTD filing history - Find and update company information - GOV.UK",
+        "url": "https://find-and-update.company-information.service.gov.uk/company/13455988/filing-history",
+        "ref": "turn361805958search7"
+      },
+      {
+        "title": "BAMPOSTのEasy Does Itからの楽曲Cloudy WindowをAmazon Musicで",
+        "url": "https://music.amazon.co.jp/tracks/B0HRHLSWZZ",
+        "ref": "turn361805958search8"
+      }
+    ],
+    "evidenceGrade": "L2-元数据留存",
+    "scope": "批次合并结果，工具没有逐问命中归属；不是原MIDI的实体或身份验证。"
+  },
+  {
+    "id": "root_web_03-system1_search_query-3",
+    "branch": "root",
+    "queryDate": "2026-12-15",
+    "timezone": "Asia/Shanghai",
+    "operation": "system1_search_query",
+    "request": {
+      "q": "\"週休５日\" \"後木\""
+    },
+    "query": "\"週休５日\" \"後木\"",
+    "source": "public_web_index:system1_search_query",
+    "result": "本批返回已知发行页和旧站外链目录候选；已把旧站外链线索交归档支线核查。",
+    "resultGroup": "root_web_03",
+    "returnedSources": [
+      {
+        "title": "曇雲 - dawn-booth-system - BOOTH",
+        "url": "https://booth.pm/ja/items/4721179",
+        "ref": "turn361805958search0"
+      },
+      {
+        "title": "夜明けを探す旅の追想曲 - dawn-booth-system - BOOTH",
+        "url": "https://booth.pm/ja/items/7441917",
+        "ref": "turn361805958search1"
+      },
+      {
+        "title": "究極のLR2IRリンク集 ~楽曲サイト編~｜solitarywalker",
+        "url": "https://note.com/solitary_walker/n/n255f2a02e6c1",
+        "ref": "turn361805958search2"
+      },
+      {
+        "title": "OMISSION-0 > Dancing☆Onigiri (リンク)",
+        "url": "https://cw7.sakura.ne.jp/art/ds0007/",
+        "ref": "turn361805958search3"
+      },
+      {
+        "title": "[タグ]インスト - 同人音楽info",
+        "url": "https://www.dojin-music.info/tags/%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88",
+        "ref": "turn361805958search4"
+      },
+      {
+        "title": "曇雲 - dawn-booth-system - BOOTH",
+        "url": "https://booth.pm/en/items/4721179",
+        "ref": "turn361805958search5"
+      },
+      {
+        "title": "夜明けを探す旅の追想曲 - dawn-booth-system - BOOTH",
+        "url": "https://booth.pm/zh-tw/items/7441917",
+        "ref": "turn361805958search6"
+      },
+      {
+        "title": "CLOUDY WINDOW FIXER LTD filing history - Find and update company information - GOV.UK",
+        "url": "https://find-and-update.company-information.service.gov.uk/company/13455988/filing-history",
+        "ref": "turn361805958search7"
+      },
+      {
+        "title": "BAMPOSTのEasy Does Itからの楽曲Cloudy WindowをAmazon Musicで",
+        "url": "https://music.amazon.co.jp/tracks/B0HRHLSWZZ",
+        "ref": "turn361805958search8"
+      }
+    ],
+    "evidenceGrade": "L2-元数据留存",
+    "scope": "批次合并结果，工具没有逐问命中归属；不是原MIDI的实体或身份验证。"
+  },
+  {
+    "id": "root_web_04-open-1",
+    "branch": "root",
+    "queryDate": "2026-12-15",
+    "timezone": "Asia/Shanghai",
+    "operation": "open",
+    "request": {
+      "ref_id": "https://raymaykikou.com/works/bwcd2502.html"
+    },
+    "source": "https://raymaykikou.com/works/bwcd2502.html",
+    "result": "网页检索工具未返回可读正文；不据此推断原站或存档不存在。",
+    "evidenceGrade": null,
+    "outcome": "tool_unavailable",
+    "webRef": "turn523063031view0"
+  },
+  {
+    "id": "root_web_04-open-2",
+    "branch": "root",
+    "queryDate": "2026-12-15",
+    "timezone": "Asia/Shanghai",
+    "operation": "open",
+    "request": {
+      "ref_id": "https://booth.pm/ja/items/4721179"
+    },
+    "source": "https://booth.pm/ja/items/4721179",
+    "result": "网页工具返回正文；实际历史日期与结论以已核对的来源记录为准。",
+    "evidenceGrade": "L2-元数据留存",
+    "outcome": "page_text_returned",
+    "webRef": "turn523063031view1"
+  },
+  {
+    "id": "root_web_04-open-3",
+    "branch": "root",
+    "queryDate": "2026-12-15",
+    "timezone": "Asia/Shanghai",
+    "operation": "open",
+    "request": {
+      "ref_id": "https://www.dojin-music.info/artist/3087"
+    },
+    "source": "https://www.dojin-music.info/artist/3087",
+    "result": "网页工具返回正文；实际历史日期与结论以已核对的来源记录为准。",
+    "evidenceGrade": "L2-元数据留存",
+    "outcome": "page_text_returned",
+    "webRef": "turn523063031view2"
+  },
+  {
+    "id": "root_web_05-open-1",
+    "branch": "root",
+    "queryDate": "2026-12-15",
+    "timezone": "Asia/Shanghai",
+    "operation": "open",
+    "request": {
+      "ref_id": "https://web.archive.org/web/20160417002737/http://ennui.in/yoa/main.html"
+    },
+    "source": "https://web.archive.org/web/20160417002737/http://ennui.in/yoa/main.html",
+    "result": "网页检索工具未返回可读正文；不据此推断原站或存档不存在。",
+    "evidenceGrade": null,
+    "outcome": "tool_unavailable",
+    "webRef": "turn503242438view0"
+  },
+  {
+    "id": "root_web_05-open-2",
+    "branch": "root",
+    "queryDate": "2026-12-15",
+    "timezone": "Asia/Shanghai",
+    "operation": "open",
+    "request": {
+      "ref_id": "https://web.archive.org/web/20150325000527/http://fdist.ps.land.to/bms/music_bms.html"
+    },
+    "source": "https://web.archive.org/web/20150325000527/http://fdist.ps.land.to/bms/music_bms.html",
+    "result": "网页检索工具未返回可读正文；不据此推断原站或存档不存在。",
+    "evidenceGrade": null,
+    "outcome": "tool_unavailable",
+    "webRef": "turn503242438view1"
+  },
+  {
+    "id": "root_web_05-open-3",
+    "branch": "root",
+    "queryDate": "2026-12-15",
+    "timezone": "Asia/Shanghai",
+    "operation": "open",
+    "request": {
+      "ref_id": "https://itunes.apple.com/lookup?id=1890099385&entity=song&country=jp"
+    },
+    "source": "https://itunes.apple.com/lookup?id=1890099385&entity=song&country=jp",
+    "result": "网页检索工具未返回可读正文；不据此推断原站或存档不存在。",
+    "evidenceGrade": null,
+    "outcome": "tool_unavailable",
+    "webRef": "turn503242438view2"
+  },
+  {
+    "id": "root_web_06-open-1",
+    "branch": "root",
+    "queryDate": "2026-12-15",
+    "timezone": "Asia/Shanghai",
+    "operation": "open",
+    "request": {
+      "ref_id": "turn738641267view0"
+    },
+    "source": "https://web.archive.org/web/20160417002737/http://ennui.in/yoa/main.html",
+    "result": "网页工具返回正文；实际历史日期与结论以已核对的来源记录为准。",
+    "evidenceGrade": "L2-元数据留存",
+    "outcome": "page_text_returned",
+    "webRef": "turn155850169view0"
+  },
+  {
+    "id": "root_web_06-open-2",
+    "branch": "root",
+    "queryDate": "2026-12-15",
+    "timezone": "Asia/Shanghai",
+    "operation": "open",
+    "request": {
+      "ref_id": "turn226170043view0"
+    },
+    "source": "turn226170043view0",
+    "result": "网页检索工具未返回可读正文；不据此推断原站或存档不存在。",
+    "evidenceGrade": null,
+    "outcome": "tool_unavailable",
+    "webRef": "turn155850169view1"
+  },
+  {
+    "id": "root_web_07-open-1",
+    "branch": "root",
+    "queryDate": "2026-12-15",
+    "timezone": "Asia/Shanghai",
+    "operation": "open",
+    "request": {
+      "ref_id": "https://music.apple.com/jp/album/1890099385?i=1890099388"
+    },
+    "source": "https://music.apple.com/jp/album/1890099385?i=1890099388",
+    "result": "网页检索工具未返回可读正文；不据此推断原站或存档不存在。",
+    "evidenceGrade": null,
+    "outcome": "tool_unavailable",
+    "webRef": "turn222707886view0"
+  },
+  {
+    "id": "root_web_07-open-2",
+    "branch": "root",
+    "queryDate": "2026-12-15",
+    "timezone": "Asia/Shanghai",
+    "operation": "open",
+    "request": {
+      "ref_id": "https://music.apple.com/jp/album/1890099385?i=1890099390"
+    },
+    "source": "https://music.apple.com/jp/album/1890099385?i=1890099390",
+    "result": "网页检索工具未返回可读正文；不据此推断原站或存档不存在。",
+    "evidenceGrade": null,
+    "outcome": "tool_unavailable",
+    "webRef": "turn222707886view1"
+  },
+  {
+    "id": "root_web_07-open-3",
+    "branch": "root",
+    "queryDate": "2026-12-15",
+    "timezone": "Asia/Shanghai",
+    "operation": "open",
+    "request": {
+      "ref_id": "https://soundcloud.com/yoakemae/yoake2025xfade"
+    },
+    "source": "https://soundcloud.com/yoakemae/yoake2025xfade",
+    "result": "网页检索工具未返回可读正文；不据此推断原站或存档不存在。",
+    "evidenceGrade": null,
+    "outcome": "tool_unavailable",
+    "webRef": "turn222707886view2"
+  },
+  {
+    "id": "root_web_07-open-4",
+    "branch": "root",
+    "queryDate": "2026-12-15",
+    "timezone": "Asia/Shanghai",
+    "operation": "open",
+    "request": {
+      "ref_id": "https://soundcloud.com/yoakemae/kumorigumo_2023xfade"
+    },
+    "source": "https://soundcloud.com/yoakemae/kumorigumo_2023xfade",
+    "result": "网页检索工具未返回可读正文；不据此推断原站或存档不存在。",
+    "evidenceGrade": null,
+    "outcome": "tool_unavailable",
+    "webRef": "turn222707886view3"
+  },
+  {
+    "id": "root_web_08-system1_search_query-1",
+    "branch": "root",
+    "queryDate": "2026-12-15",
+    "timezone": "Asia/Shanghai",
+    "operation": "system1_search_query",
+    "request": {
+      "q": "\"highoc-nostalgy.hp.infoseek.co.jp\" \"midi\""
+    },
+    "query": "\"highoc-nostalgy.hp.infoseek.co.jp\" \"midi\"",
+    "source": "public_web_index:system1_search_query",
+    "result": "本批旧域/题名检索只出现相关BMS活动下载表；没有验证两首目标的MIDI。",
+    "resultGroup": "root_web_08",
+    "returnedSources": [
+      {
+        "title": "東方音弾遊戯4 > ダウンロードアドレス一覧",
+        "url": "https://yaruki0.sakura.ne.jp/event/ondanyugi4/downloads.cgi",
+        "ref": "turn827041159search0"
+      }
+    ],
+    "evidenceGrade": "L2-元数据留存",
+    "scope": "批次合并结果，工具没有逐问命中归属；不是原MIDI的实体或身份验证。"
+  },
+  {
+    "id": "root_web_08-system1_search_query-2",
+    "branch": "root",
+    "queryDate": "2026-12-15",
+    "timezone": "Asia/Shanghai",
+    "operation": "system1_search_query",
+    "request": {
+      "q": "\"highoc-nostalgy\" \"週休\""
+    },
+    "query": "\"highoc-nostalgy\" \"週休\"",
+    "source": "public_web_index:system1_search_query",
+    "result": "本批旧域/题名检索只出现相关BMS活动下载表；没有验证两首目标的MIDI。",
+    "resultGroup": "root_web_08",
+    "returnedSources": [
+      {
+        "title": "東方音弾遊戯4 > ダウンロードアドレス一覧",
+        "url": "https://yaruki0.sakura.ne.jp/event/ondanyugi4/downloads.cgi",
+        "ref": "turn827041159search0"
+      }
+    ],
+    "evidenceGrade": "L2-元数据留存",
+    "scope": "批次合并结果，工具没有逐问命中归属；不是原MIDI的实体或身份验证。"
+  },
+  {
+    "id": "root_web_08-system1_search_query-3",
+    "branch": "root",
+    "queryDate": "2026-12-15",
+    "timezone": "Asia/Shanghai",
+    "operation": "system1_search_query",
+    "request": {
+      "q": "\"highoc-nostalgy\" \"Cloudy\""
+    },
+    "query": "\"highoc-nostalgy\" \"Cloudy\"",
+    "source": "public_web_index:system1_search_query",
+    "result": "本批旧域/题名检索只出现相关BMS活动下载表；没有验证两首目标的MIDI。",
+    "resultGroup": "root_web_08",
+    "returnedSources": [
+      {
+        "title": "東方音弾遊戯4 > ダウンロードアドレス一覧",
+        "url": "https://yaruki0.sakura.ne.jp/event/ondanyugi4/downloads.cgi",
+        "ref": "turn827041159search0"
+      }
+    ],
+    "evidenceGrade": "L2-元数据留存",
+    "scope": "批次合并结果，工具没有逐问命中归属；不是原MIDI的实体或身份验证。"
+  },
+  {
+    "id": "root_web_08-system1_search_query-4",
+    "branch": "root",
+    "queryDate": "2026-12-15",
+    "timezone": "Asia/Shanghai",
+    "operation": "system1_search_query",
+    "request": {
+      "q": "\"fdist.ps.land.to\" \"MIDI\""
+    },
+    "query": "\"fdist.ps.land.to\" \"MIDI\"",
+    "source": "public_web_index:system1_search_query",
+    "result": "本批旧域/题名检索只出现相关BMS活动下载表；没有验证两首目标的MIDI。",
+    "resultGroup": "root_web_08",
+    "returnedSources": [
+      {
+        "title": "東方音弾遊戯4 > ダウンロードアドレス一覧",
+        "url": "https://yaruki0.sakura.ne.jp/event/ondanyugi4/downloads.cgi",
+        "ref": "turn827041159search0"
+      }
+    ],
+    "evidenceGrade": "L2-元数据留存",
+    "scope": "批次合并结果，工具没有逐问命中归属；不是原MIDI的实体或身份验证。"
+  },
+  {
+    "id": "root_web_09-open-1",
+    "branch": "root",
+    "queryDate": "2026-12-15",
+    "timezone": "Asia/Shanghai",
+    "operation": "open",
+    "request": {
+      "ref_id": "https://web.archive.org/web/20120806095748/http://ennui.in/yoa/dtm2011.html"
+    },
+    "source": "https://web.archive.org/web/20120806095748/http://ennui.in/yoa/dtm2011.html",
+    "result": "网页检索工具未返回可读正文；不据此推断原站或存档不存在。",
+    "evidenceGrade": null,
+    "outcome": "tool_unavailable",
+    "webRef": "turn914720974view0"
+  },
+  {
+    "id": "root_web_09-open-2",
+    "branch": "root",
+    "queryDate": "2026-12-15",
+    "timezone": "Asia/Shanghai",
+    "operation": "open",
+    "request": {
+      "ref_id": "https://web.archive.org/web/20120806095513/http://ennui.in/yoa/linktop.html"
+    },
+    "source": "https://web.archive.org/web/20120806095513/http://ennui.in/yoa/linktop.html",
+    "result": "网页检索工具未返回可读正文；不据此推断原站或存档不存在。",
+    "evidenceGrade": null,
+    "outcome": "tool_unavailable",
+    "webRef": "turn914720974view1"
+  },
+  {
+    "id": "root_web_09-open-3",
+    "branch": "root",
+    "queryDate": "2026-12-15",
+    "timezone": "Asia/Shanghai",
+    "operation": "open",
+    "request": {
+      "ref_id": "https://web.archive.org/web/20120806101135/http://ennui.in/yoa/main.html"
+    },
+    "source": "https://web.archive.org/web/20120806101135/http://ennui.in/yoa/main.html",
+    "result": "网页检索工具未返回可读正文；不据此推断原站或存档不存在。",
+    "evidenceGrade": null,
+    "outcome": "tool_unavailable",
+    "webRef": "turn914720974view2"
+  },
+  {
+    "id": "root_web_10-open-1",
+    "branch": "root",
+    "queryDate": "2026-12-15",
+    "timezone": "Asia/Shanghai",
+    "operation": "open",
+    "request": {
+      "ref_id": "turn381271733view0"
+    },
+    "source": "https://raymaykikou.com/works/bwcd2502.html",
+    "result": "网页工具返回正文；实际历史日期与结论以已核对的来源记录为准。",
+    "evidenceGrade": "L2-元数据留存",
+    "outcome": "page_text_returned",
+    "webRef": "turn237051843view0"
+  },
+  {
+    "id": "root_web_10-open-2",
+    "branch": "root",
+    "queryDate": "2026-12-15",
+    "timezone": "Asia/Shanghai",
+    "operation": "open",
+    "request": {
+      "ref_id": "turn381271733view1"
+    },
+    "source": "https://dawnsystem20th.netlify.app/",
+    "result": "网页工具返回正文；实际历史日期与结论以已核对的来源记录为准。",
+    "evidenceGrade": "L2-元数据留存",
+    "outcome": "page_text_returned",
+    "webRef": "turn237051843view1"
+  },
+  {
+    "id": "root_web_10-open-3",
+    "branch": "root",
+    "queryDate": "2026-12-15",
+    "timezone": "Asia/Shanghai",
+    "operation": "open",
+    "request": {
+      "ref_id": "turn471029020view0"
+    },
+    "source": "https://link-map.jp/links/6BzcwuEd",
+    "result": "网页工具返回正文；实际历史日期与结论以已核对的来源记录为准。",
+    "evidenceGrade": "L2-元数据留存",
+    "outcome": "page_text_returned",
+    "webRef": "turn237051843view2"
+  },
+  {
+    "id": "root_web_10-open-4",
+    "branch": "root",
+    "queryDate": "2026-12-15",
+    "timezone": "Asia/Shanghai",
+    "operation": "open",
+    "request": {
+      "ref_id": "turn910838379view1"
+    },
+    "source": "https://music.apple.com/us/album/cloudy-window/1890099385?i=1890099390",
+    "result": "网页工具返回正文；实际历史日期与结论以已核对的来源记录为准。",
+    "evidenceGrade": "L2-元数据留存",
+    "outcome": "page_text_returned",
+    "webRef": "turn237051843view3"
+  },
+  {
+    "id": "root-baseline-1",
+    "branch": "root",
+    "queryDate": "2026-12-15",
+    "timezone": "Asia/Shanghai",
+    "operation": "github_read_only",
+    "source": "https://github.com/gangqipengye-hub/FlontDoor-Archive/blob/8b3ec576e7ac6f473d8b9795fc98982b329987f3/jiu-zhan-jiapu/exports/yoa-lineage-card.json",
+    "result": "已读取7条基线证据，作为去重与结论边界。",
+    "evidenceGrade": "L2-元数据留存",
+    "scope": "已有研究/程序基线读取，非新增独立历史证据"
+  },
+  {
+    "id": "root-baseline-2",
+    "branch": "root",
+    "queryDate": "2026-12-15",
+    "timezone": "Asia/Shanghai",
+    "operation": "github_read_only",
+    "source": "https://github.com/gangqipengye-hub/FlontDoor-Archive/tree/8b3ec576e7ac6f473d8b9795fc98982b329987f3",
+    "result": "读取固定提交目录树，定位导入模块与说明。",
+    "evidenceGrade": "L2-元数据留存",
+    "scope": "已有研究/程序基线读取，非新增独立历史证据"
+  },
+  {
+    "id": "root-baseline-3",
+    "branch": "root",
+    "queryDate": "2026-12-15",
+    "timezone": "Asia/Shanghai",
+    "operation": "github_read_only",
+    "source": "https://github.com/gangqipengye-hub/FlontDoor-Archive/pull/13",
+    "result": "只读核对PR当前head仍为8b3ec576e7ac6f473d8b9795fc98982b329987f3。",
+    "evidenceGrade": "L2-元数据留存",
+    "scope": "已有研究/程序基线读取，非新增独立历史证据"
+  },
+  {
+    "id": "root-baseline-4",
+    "branch": "root",
+    "queryDate": "2026-12-15",
+    "timezone": "Asia/Shanghai",
+    "operation": "github_read_only",
+    "source": "https://github.com/gangqipengye-hub/FlontDoor-Archive/blob/8b3ec576e7ac6f473d8b9795fc98982b329987f3/jiu-zhan-jiapu/js/notes-store.js",
+    "result": "取得原始导入逻辑；本地副本Git blobSHA匹配，后用于新卡验证。",
+    "evidenceGrade": "L2-元数据留存",
+    "scope": "已有研究/程序基线读取，非新增独立历史证据"
+  },
+  {
+    "id": "root-baseline-5",
+    "branch": "root",
+    "queryDate": "2026-12-15",
+    "timezone": "Asia/Shanghai",
+    "operation": "github_read_only",
+    "source": "https://github.com/gangqipengye-hub/FlontDoor-Archive/blob/8b3ec576e7ac6f473d8b9795fc98982b329987f3/jiu-zhan-jiapu/README.md",
+    "result": "核对单卡导入格式、支持状态和冲突行为。",
+    "evidenceGrade": "L2-元数据留存",
+    "scope": "已有研究/程序基线读取，非新增独立历史证据"
+  },
+  {
+    "id": "root-baseline-6",
+    "branch": "root",
+    "queryDate": "2026-12-15",
+    "timezone": "Asia/Shanghai",
+    "operation": "github_read_only",
+    "source": "https://github.com/gangqipengye-hub/FlontDoor-Archive/blob/8b3ec576e7ac6f473d8b9795fc98982b329987f3/jiu-zhan-jiapu/exports/yoa-two-works-lineage.json",
+    "result": "读取较早同题导出，确认其不是当前索引基线。",
+    "evidenceGrade": "L2-元数据留存",
+    "scope": "已有研究/程序基线读取，非新增独立历史证据"
+  },
+  {
+    "id": "root-baseline-7",
+    "branch": "root",
+    "queryDate": "2026-12-15",
+    "timezone": "Asia/Shanghai",
+    "operation": "github_read_only",
+    "source": "https://github.com/gangqipengye-hub/FlontDoor-Archive/tree/449f6695dd9c81b836b32b1edd35149c9dec76ca",
+    "result": "只读查找此前检索日志和作者来源。",
+    "evidenceGrade": "L2-元数据留存",
+    "scope": "已有研究/程序基线读取，非新增独立历史证据"
+  },
+  {
+    "id": "root-baseline-8",
+    "branch": "root",
+    "queryDate": "2026-12-15",
+    "timezone": "Asia/Shanghai",
+    "operation": "github_read_only",
+    "source": "https://github.com/gangqipengye-hub/FlontDoor-Archive/blob/449f6695dd9c81b836b32b1edd35149c9dec76ca/research/04-creator-sources/Creator-Sources.md",
+    "result": "确认已查曲目与旧来源，避免把复查算新增。",
+    "evidenceGrade": "L2-元数据留存",
+    "scope": "已有研究/程序基线读取，非新增独立历史证据"
+  },
+  {
+    "id": "root-baseline-9",
+    "branch": "root",
+    "queryDate": "2026-12-15",
+    "timezone": "Asia/Shanghai",
+    "operation": "github_read_only",
+    "source": "https://github.com/gangqipengye-hub/FlontDoor-Archive/blob/449f6695dd9c81b836b32b1edd35149c9dec76ca/research/04-creator-sources/evidence/http-probes.jsonl",
+    "result": "读取既有ewyn、3868、3902及cloudy.mid请求结果。",
+    "evidenceGrade": "L2-元数据留存",
+    "scope": "已有研究/程序基线读取，非新增独立历史证据"
+  },
+  {
+    "id": "root-baseline-10",
+    "branch": "root",
+    "queryDate": "2026-12-15",
+    "timezone": "Asia/Shanghai",
+    "operation": "github_read_only",
+    "source": "https://github.com/gangqipengye-hub/FlontDoor-Archive/blob/449f6695dd9c81b836b32b1edd35149c9dec76ca/research/04-creator-sources/evidence/search-queries.jsonl",
+    "result": "读取此前公开检索式，优先追加旧站与实际链接。",
+    "evidenceGrade": "L2-元数据留存",
+    "scope": "已有研究/程序基线读取，非新增独立历史证据"
+  },
+  {
+    "id": "root-baseline-11",
+    "branch": "root",
+    "queryDate": "2026-12-15",
+    "timezone": "Asia/Shanghai",
+    "operation": "github_read_only",
+    "source": "https://github.com/gangqipengye-hub/FlontDoor-Archive/blob/449f6695dd9c81b836b32b1edd35149c9dec76ca/research/04-creator-sources/evidence/authors-2005.csv",
+    "result": "复核已知ewyn→yoa目录映射及作者页URL。",
+    "evidenceGrade": "L2-元数据留存",
+    "scope": "已有研究/程序基线读取，非新增独立历史证据"
+  },
+  {
+    "id": "root-baseline-12",
+    "branch": "root",
+    "queryDate": "2026-12-15",
+    "timezone": "Asia/Shanghai",
+    "operation": "github_read_only",
+    "source": "https://github.com/gangqipengye-hub/FlontDoor-Archive/blob/449f6695dd9c81b836b32b1edd35149c9dec76ca/research/01-investigation/Investigation.md",
+    "result": "读取原有L1–L5证据用词，统一本轮等级和范围。",
+    "evidenceGrade": "L2-元数据留存",
+    "scope": "已有研究/程序基线读取，非新增独立历史证据"
+  },
+  {
+    "id": "root-baseline-report",
+    "branch": "root",
+    "queryDate": "2026-12-15",
+    "timezone": "Asia/Shanghai",
+    "operation": "library_read",
+    "source": "private-context:FlontDoor-Round6-Report.md",
+    "result": "读取第六轮报告；其主要新增为KV/カルビ，未把这些成果计入本次两首目标。",
+    "evidenceGrade": "L2-元数据留存",
+    "scope": "既有研究上下文",
+    "publicationNote": "既有私人上下文读取；个人文件标识已省略；不作为新增独立历史证据。"
+  }
+]

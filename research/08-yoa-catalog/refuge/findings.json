@@ -1,0 +1,103 @@
+{
+  "branch": "refuge",
+  "round": 8,
+  "queryDate": "2026-12-15",
+  "timezone": "Asia/Shanghai",
+  "newOperations": 21,
+  "originalMidiRecovered": 0,
+  "newTargetAudioVerified": 0,
+  "audioIdentityComparisons": 0,
+  "repositoryMutations": 0,
+  "fullPagesIncluded": false,
+  "findings": [
+    {
+      "id": "RF-F01",
+      "title": "避难所分支的CDX索引本轮成功返回38个路径",
+      "evidenceGrade": "L2",
+      "sourceOperation": "RF-H04",
+      "source": "https://web.archive.org/cdx/search/cdx?url=fdist.ps.land.to%2F&matchType=prefix&output=json&collapse=urlkey&fl=timestamp,original,mimetype,statuscode,digest&limit=200",
+      "claim": "规范域名前缀查询取得38个折叠路径，其中历史状态200为20条、302为9条、404为9条。返回路径没有目标标题或.mid后缀。",
+      "limits": "未下载索引中的音频/ZIP；不能排除其他捕获、别名、压缩包内部或未索引文件。不同于上轮失败的MIDI过滤查询。",
+      "supportingFile": "fdist-url-index.json"
+    },
+    {
+      "id": "RF-F02",
+      "title": "2012 BMS目录实际使用yasuragi下载域名",
+      "evidenceGrade": "L1",
+      "sourceOperation": "RF-H07",
+      "source": "https://web.archive.org/web/20120806095952/http://fdist.ps.land.to/bms/music_bms.html",
+      "originalUrl": "http://fdist.ps.land.to/bms/music_bms.html",
+      "snapshotTime": "2012-08-06T09:59:52Z",
+      "eventDate": null,
+      "claim": "2012目录的实际下载href含yasuragi.is.land.to/bms/，并链接旧TmBox试听；这是一条可追查的镜像/托管关系线索。",
+      "limits": "正文未命中两首题名、gw.mid、ewyn或旧编号；BMS作品不能凭作者关系等同目标。新域名根CDX请求超时；未查询/music/，该路径由其他分支处理。",
+      "supportingFile": "observed-bms-links.json",
+      "responseSha256": "67ae0aede311ea7cb70d5cfe21b8be3f073ff6ca23b62a7c35856473ed4d9b32"
+    },
+    {
+      "id": "RF-F03",
+      "title": "mixi公开介绍再次直接指向GeoCities避难所地址",
+      "evidenceGrade": "L1",
+      "sourceOperation": "RF-O02",
+      "source": "https://mixi.jp/view_community.pl?id=542228",
+      "sourceRef": "turn646755537view0",
+      "claim": "当前公开社区介绍明确提及FlontDoor消失后建立避难所，直接链接http://music.geocities.jp/xhqjs083/flont_door/。",
+      "sourceRevisionDate": "2020-04-02",
+      "historicalDateText": [
+        "2006/06/30",
+        "2006/07/28"
+      ],
+      "snapshotTime": null,
+      "limits": "读取的是当前公开页面，历史文字不是本次取得的2006网页捕获；未登录、未读取私密资料，未确认目标作品保存于该站。"
+    },
+    {
+      "id": "RF-F04",
+      "title": "GeoCities精确路径与账户索引仍未取得目录",
+      "evidenceGrade": null,
+      "sourceOperations": [
+        "RF-H01",
+        "RF-H02",
+        "RF-H03",
+        "RF-H06"
+      ],
+      "source": "http://music.geocities.jp/xhqjs083/flont_door/",
+      "claim": "根路径Availability为空；避难所前缀CDX超时，账户前缀CDX为503；Archive.org item元数据精确账号查询为0。",
+      "limits": "上述返回互相不能替代；空Availability/item元数据不覆盖全部URL，503/超时不是无存档。未凭空构造OoCities/Geocities.ws账户镜像URL。"
+    },
+    {
+      "id": "RF-F05",
+      "title": "大型GeoCities MIDI集合受限且曾重命名，停止该路线",
+      "evidenceGrade": "L1",
+      "sourceOperation": "RF-C01",
+      "source": "https://archive.org/details/archiveteam-geocities-midi-collection-2009",
+      "claim": "公开item描述明确显示Access-restricted-item=true，且说明部分MIDI文件经任意重命名。",
+      "limits": "仅核验公开描述，没有请求受限媒体或文件清单；未认定该2009国际GeoCities集合包含日本账号。",
+      "supportingFile": "access-restriction-decision.json"
+    },
+    {
+      "id": "RF-F06",
+      "title": "日本GeoCities有独立保存项目，不能套用国际镜像路径",
+      "evidenceGrade": "L1",
+      "sourceOperation": "RF-O04",
+      "source": "https://wiki.archiveteam.org/index.php/GeoCities_Japan",
+      "sourceRef": "turn891719269view0",
+      "claim": "ArchiveTeam日本项目页明确区别于2009关闭的国际服务，标记部分保存，并列带锁的数据集合与WARC access restricted类别。",
+      "limits": "仅项目说明；未跟进受限WARC，也未推断xhqjs083已被保存。镜像路径不能根据同一账号名直接替换域名。"
+    },
+    {
+      "id": "RF-F07",
+      "title": "2006建立者博客目前只有检索索引内容可用",
+      "evidenceGrade": "L2",
+      "sourceOperations": [
+        "RF-S03-1",
+        "RF-O01",
+        "RF-H05",
+        "RF-H08"
+      ],
+      "source": "https://blog.livedoor.jp/dtm_0714/archives/50517192.html",
+      "sourceRef": "turn563782113search1",
+      "claim": "搜索返回标题FlontDoor、页面日期2006-06-30及建立避难所的自述。",
+      "limits": "网页工具打开失败、匿名GET503，HTTPS精确URL的Availability为空；本轮没有获得可独立解析的博客正文或真实出站href，所以不升级为已读取一手页面。"
+    }
+  ]
+}

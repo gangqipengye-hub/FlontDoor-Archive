@@ -1,0 +1,39 @@
+{
+  "queryDate": "2026-12-15",
+  "sourceOperation": "RF-H07",
+  "source": "https://web.archive.org/web/20120806095952/http://fdist.ps.land.to/bms/music_bms.html",
+  "actualSnapshotTime": "2012-08-06T09:59:52Z",
+  "encoding": "CP932",
+  "responseSha256": "67ae0aede311ea7cb70d5cfe21b8be3f073ff6ca23b62a7c35856473ed4d9b32",
+  "observedLinks": [
+    {
+      "hrefAsReturned": "https://web.archive.org/web/20120806095952/http://yasuragi.is.land.to/bms/backpacker.lzh",
+      "resolvedOriginalUrl": "http://yasuragi.is.land.to/bms/backpacker.lzh"
+    },
+    {
+      "hrefAsReturned": "https://web.archive.org/web/20120806095952/http://yasuragi.is.land.to/bms/sml10_ogg.zip",
+      "resolvedOriginalUrl": "http://yasuragi.is.land.to/bms/sml10_ogg.zip"
+    },
+    {
+      "hrefAsReturned": "https://web.archive.org/web/20120806095952/http://yasuragi.is.land.to/bms/S13P.zip",
+      "resolvedOriginalUrl": "http://yasuragi.is.land.to/bms/S13P.zip"
+    },
+    {
+      "hrefAsReturned": "https://web.archive.org/web/20120806095952/http://yasuragi.is.land.to/bms/koribakko.zip",
+      "resolvedOriginalUrl": "http://yasuragi.is.land.to/bms/koribakko.zip"
+    },
+    {
+      "hrefAsReturned": "https://web.archive.org/web/20120806095952/http://yasuragi.is.land.to/bms/egocrash.zip",
+      "resolvedOriginalUrl": "http://yasuragi.is.land.to/bms/egocrash.zip"
+    },
+    {
+      "hrefAsReturned": "https://web.archive.org/web/20120806095952/http://yasuragi.is.land.to/bms/feelmixture.zip",
+      "resolvedOriginalUrl": "http://yasuragi.is.land.to/bms/feelmixture.zip"
+    },
+    {
+      "hrefAsReturned": "https://web.archive.org/web/20120806095952/http://yasuragi.is.land.to/bms/yoa_makina_ogg.zip",
+      "resolvedOriginalUrl": "http://yasuragi.is.land.to/bms/yoa_makina_ogg.zip"
+    }
+  ],
+  "scope": "真实BMS下载href；不等于目标Cloudy/週休文件，不将域名直接等同个人主页。"
+}

@@ -1,0 +1,20 @@
+{
+  "id": "RF-STOP-01",
+  "queryDate": "2026-12-15",
+  "timezone": "Asia/Shanghai",
+  "sourceOperation": "RF-C01",
+  "source": "https://archive.org/details/archiveteam-geocities-midi-collection-2009",
+  "sourceRef": "turn840180016view0",
+  "observedPublicFields": {
+    "Access-restricted-item": "true",
+    "Identifier": "archiveteam-geocities-midi-collection-2009",
+    "Publication date": "2009-11",
+    "Addeddate": "2012-05-29 22:51:42"
+  },
+  "descriptionSummary": "集合公开描述说明：从国际GeoCities旧社区取得MIDI后按首字符平铺，部分文件任意重命名；文件名不能当作原站文件名。",
+  "decision": "停止该集合的媒体与文件清单获取，不尝试其他服务器地址、认证或限制绕过。",
+  "mediaRequestsAfterRestriction": 0,
+  "fileListRequestsAfterRestriction": 0,
+  "publicMetadataOnly": true,
+  "limits": "没有声称集合包含日本music.geocities.jp账户或两首目标；不从同名推定音源同一。"
+}

@@ -1,0 +1,104 @@
+{
+  "source": "https://link-map.jp/links/6BzcwuEd",
+  "queryDate": "2026-12-15",
+  "timezone": "Asia/Shanghai",
+  "links": [
+    {
+      "name": "Apple Music (ストリーミング)",
+      "url": "https://music.apple.com/jp/album/%E5%A4%9C%E6%98%8E%E3%81%91%E3%82%92%E6%8E%A2%E3%81%99%E6%97%85%E3%81%AE%E8%BF%BD%E6%83%B3%E6%9B%B2/1890099385?ls=1&app=music"
+    },
+    {
+      "name": "Amazon Music Unlimited (ストリーミング)",
+      "url": "https://music.amazon.co.jp/search/dawn-system+夜明けを探す旅の追想曲?filter=IsLibrary%7Cfalse&sc=none"
+    },
+    {
+      "name": "Spotify (ストリーミング)",
+      "url": "https://open.spotify.com/album/3minV4XGtStzp4wMNZ5Oyv"
+    },
+    {
+      "name": "YouTube Music (ストリーミング)",
+      "url": "https://music.youtube.com/playlist?list=OLAK5uy_mWPialUmzDfbjDERqdMueWAg4nnngob7k"
+    },
+    {
+      "name": "AWA (ストリーミング)",
+      "url": "https://s.awa.fm/album/6918b4f9322ea2b8d626"
+    },
+    {
+      "name": "KKBOX (ストリーミング)",
+      "url": "https://www.kkbox.com/"
+    },
+    {
+      "name": "dヒッツ powered by レコチョク (ストリーミング)",
+      "url": "https://dhits.docomo.ne.jp/"
+    },
+    {
+      "name": "楽天 MUSIC (ストリーミング)",
+      "url": "https://music.rakuten.co.jp/link/search/?q=夜明けを探す旅の追想曲"
+    },
+    {
+      "name": "Deezer (ストリーミング)",
+      "url": "https://www.deezer.com/"
+    },
+    {
+      "name": "Melon",
+      "url": "https://www.melon.com/search/album/index.htm?q=dawn-system%20夜明けを探す旅の追想曲"
+    },
+    {
+      "name": "Naver VIBE (ストリーミング)",
+      "url": "https://vibe.naver.com/search?query=dawn-system%20夜明けを探す旅の追想曲"
+    },
+    {
+      "name": "FLO (ストリーミング)",
+      "url": "https://www.music-flo.com/search/all?keyword=dawn-system%20Remembrance of journey to seeking for dawn"
+    },
+    {
+      "name": "Genie(ストリーミング)",
+      "url": "https://www.genie.co.kr/"
+    },
+    {
+      "name": "Bugs! (ストリーミング)",
+      "url": "https://music.bugs.co.kr/search/integrated?q=dawn-system%20夜明けを探す旅の追想曲"
+    },
+    {
+      "name": "TIDAL (ストリーミング)",
+      "url": "https://listen.tidal.com/search?q=dawn-system%20夜明けを探す旅の追想曲"
+    },
+    {
+      "name": "qobuz (ストリーミング)",
+      "url": "https://www.qobuz.com/"
+    },
+    {
+      "name": "OTORAKU (ストリーミング)",
+      "url": "https://otoraku.jp/"
+    },
+    {
+      "name": "auミュージックパス (ストリーミング)",
+      "url": "https://au.utapass.auone.jp/"
+    },
+    {
+      "name": "iTunes (ダウンロード)",
+      "url": "https://itunes.apple.com/jp/album/%E5%A4%9C%E6%98%8E%E3%81%91%E3%82%92%E6%8E%A2%E3%81%99%E6%97%85%E3%81%AE%E8%BF%BD%E6%83%B3%E6%9B%B2/1890099385?ls=1&app=itunes"
+    },
+    {
+      "name": "Amazonデジタルミュージックストア (ダウンロード)",
+      "url": "https://www.amazon.co.jp/s?k=dawn-system+夜明けを探す旅の追想曲&i=digital-music"
+    },
+    {
+      "name": "mora (ダウンロード)",
+      "url": "https://mora.jp/search/top?keyWord=dawn-system%20夜明けを探す旅の追想曲"
+    },
+    {
+      "name": "レコチョク (ダウンロード)",
+      "url": "https://recochoku.jp/"
+    },
+    {
+      "name": "dミュージック powered by レコチョク (ダウンロード)",
+      "url": "https://dmusic.docomo.ne.jp/"
+    },
+    {
+      "name": "Music Store powered by レコチョク (ダウンロード)",
+      "url": "https://musicstore.auone.jp/"
+    }
+  ],
+  "scope": "公开页面 data-link-url；列表不意味着各目的地均已验证播放"
+}

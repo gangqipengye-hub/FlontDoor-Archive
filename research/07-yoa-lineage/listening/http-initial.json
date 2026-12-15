@@ -1,0 +1,69 @@
+[
+  {
+    "query_date": "2026-12-15",
+    "timezone": "Asia/Shanghai",
+    "method": "GET",
+    "url": "https://link-map.jp/links/6BzcwuEd",
+    "kind": "public-html",
+    "status": 200,
+    "final_url": "https://link-map.jp/links/6BzcwuEd",
+    "content_type": "text/html; charset=UTF-8",
+    "size": 39464,
+    "sha256": "6d3db994cadc4e88cc2cdc227286ec52b5f8228d94de4f10b21448c88a8e3494",
+    "statusText": "匿名公开GET成功",
+    "evidenceGrade": "L1-实体可验证",
+    "gradeScope": "该HTTP实体可读取；无原MIDI/音源同一性推论"
+  },
+  {
+    "query_date": "2026-12-15",
+    "timezone": "Asia/Shanghai",
+    "method": "GET",
+    "url": "https://dawnsystem20th.netlify.app/",
+    "kind": "public-html",
+    "status": 200,
+    "final_url": "https://dawnsystem20th.netlify.app/",
+    "content_type": "text/html; charset=UTF-8",
+    "size": 25667,
+    "sha256": "c19de1a89d2d3dd70820da0290c78701aeff38096603b15d55dcc858e2de2dfa",
+    "statusText": "匿名公开GET成功",
+    "evidenceGrade": "L1-实体可验证",
+    "gradeScope": "该HTTP实体可读取；无原MIDI/音源同一性推论"
+  },
+  {
+    "query_date": "2026-12-15",
+    "timezone": "Asia/Shanghai",
+    "method": "GET",
+    "url": "https://soundcloud.com/yoakemae/",
+    "kind": "public-html",
+    "status": 200,
+    "final_url": "https://soundcloud.com/yoakemae",
+    "content_type": "text/html",
+    "size": 130421,
+    "sha256": "9dec7f2bac97942c8941a8616d7fd929127fff30130d36d715f8ce82edca9e8d",
+    "statusText": "匿名公开GET成功",
+    "evidenceGrade": "L1-实体可验证",
+    "gradeScope": "该HTTP实体可读取；无原MIDI/音源同一性推论"
+  },
+  {
+    "query_date": "2026-12-15",
+    "timezone": "Asia/Shanghai",
+    "method": "GET",
+    "url": "https://booth.pm/ja/items/7441917",
+    "kind": "public-html",
+    "error": "HTTP Error 403: Forbidden",
+    "statusText": "查询受阻",
+    "evidenceGrade": null,
+    "gradeScope": "未绕过限制；失败不证明文件不存在"
+  },
+  {
+    "query_date": "2026-12-15",
+    "timezone": "Asia/Shanghai",
+    "method": "GET",
+    "url": "https://booth.pm/ja/items/4721179",
+    "kind": "public-html",
+    "error": "HTTP Error 403: Forbidden",
+    "statusText": "查询受阻",
+    "evidenceGrade": null,
+    "gradeScope": "未绕过限制；失败不证明文件不存在"
+  }
+]

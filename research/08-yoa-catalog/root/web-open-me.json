@@ -1,0 +1,14 @@
+[
+  {
+    "id": "R8-W02",
+    "queryTimeUTC": "2026-12-15 04:51:17 UTC",
+    "queryDate": "2026-12-15",
+    "timezone": "Asia/Shanghai",
+    "operation": "web_open",
+    "source": "https://web.archive.org/web/20080207061335/http://highoc-nostalgy.hp.infoseek.co.jp:80/music/music_1/music_me.html",
+    "result": "网页工具将嵌套URL显示为http%3A/后报告不可访问；catalog分支已通过普通HTTP取得准确正文，两个结果分别记录。",
+    "httpStatus": null,
+    "evidenceGrade": null,
+    "gradeScope": "仅该网页工具访问失败，不替代普通HTTP已取得的证据。"
+  }
+]

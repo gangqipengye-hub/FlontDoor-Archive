@@ -1,0 +1,48 @@
+{
+  "reviewDate": "2026-12-15",
+  "timezone": "Asia/Shanghai",
+  "reviewer": "public_listening independent review",
+  "inputFile": "cloudy/ennui-dtm2011-replay-2012.body",
+  "inputSha256": "502fd71bb77b0c5ebfb6382e9cb32a257c65e4a3b3be2d9ecf47b04d8612ad19",
+  "decoding": {
+    "encoding": "cp932",
+    "strictDecodeSucceeded": true,
+    "replacementCharacters": 0
+  },
+  "observedProvenance": {
+    "originalUrl": "http://ennui.in/yoa/dtm2011.html",
+    "waybackTimestamp": "20120806095748",
+    "snapshotTime": "2012-08-06 09:57:48 UTC",
+    "selfReportedRevisionDate": "2011/02/26",
+    "revisionLabel": "改訂",
+    "baseElementPresent": false
+  },
+  "checks": [
+    {
+      "section": "Q001",
+      "result": "页面回答者署名yoa。"
+    },
+    {
+      "section": "Q016",
+      "result": "《週休５日》实际a元素href为./music/music1/gw.mid。",
+      "resolvedOriginalUrl": "http://ennui.in/yoa/music/music1/gw.mid",
+      "scope": "作者个人站的明确题名→文件链接。尚未取得该MIDI，不证明与FlontDoor No.3902是同一文件或版本。"
+    },
+    {
+      "section": "Q070",
+      "result": "作者把Cloudy Window -Long Version-写为计划制作。",
+      "scope": "只能证明当时有长版计划，不可写已完成、已发行或把它直接等同2023 long WIP。"
+    },
+    {
+      "section": "Q072",
+      "result": "作者自述Cloudy Window从想到副歌到脑内构成花了三年，随后再现。",
+      "scope": "未给这三年的起止年份；不能凭此独立推出2002—2004或MIDI写入日期。"
+    },
+    {
+      "section": "Q083/Q085",
+      "result": "作者明确自述曾在FlontDoor注册并发表原创作品。",
+      "scope": "支持作者与社区的关系，没有列出No.3868/3902，不是两个具体文件相同的证明。"
+    }
+  ],
+  "overall": "提取正确；需要保持网页修订日、捕获日、文件链接、文件实体、旧曲库编号之间的证据边界。"
+}

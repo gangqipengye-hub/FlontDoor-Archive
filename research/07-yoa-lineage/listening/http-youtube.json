@@ -1,0 +1,32 @@
+[
+  {
+    "query_date": "2026-12-15",
+    "timezone": "Asia/Shanghai",
+    "method": "GET",
+    "url": "https://music.youtube.com/playlist?list=OLAK5uy_mWPialUmzDfbjDERqdMueWAg4nnngob7k",
+    "kind": "public-page",
+    "status": 200,
+    "final_url": "https://music.youtube.com/playlist?list=OLAK5uy_mWPialUmzDfbjDERqdMueWAg4nnngob7k",
+    "content_type": "text/html; charset=utf-8",
+    "size": 5457,
+    "sha256": "92a605c1da10418d2a4aec089f1e802f9d044501966eec71f6cadf29ca90c257",
+    "statusText": "匿名公开GET成功",
+    "evidenceGrade": "L1-实体可验证",
+    "gradeScope": "该HTTP实体可读取；无原MIDI/音源同一性推论"
+  },
+  {
+    "query_date": "2026-12-15",
+    "timezone": "Asia/Shanghai",
+    "method": "GET",
+    "url": "https://www.youtube.com/watch?v=XOoYSsVH6Q8",
+    "kind": "public-page",
+    "status": 200,
+    "final_url": "https://www.youtube.com/watch?v=XOoYSsVH6Q8",
+    "content_type": "text/html; charset=utf-8",
+    "size": 1491863,
+    "sha256": "bf8358f20212a6514519590ccf64e7a22fa53a578d6ef517269b8ec4c16b1247",
+    "statusText": "匿名公开GET成功",
+    "evidenceGrade": "L1-实体可验证",
+    "gradeScope": "该HTTP实体可读取；无原MIDI/音源同一性推论"
+  }
+]

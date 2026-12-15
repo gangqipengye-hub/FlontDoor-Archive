@@ -1,0 +1,94 @@
+[
+  {
+    "item": "EF_6_0_crawl27_.20051106135425-c",
+    "source": "https://archive.org/metadata/EF_6_0_crawl27_.20051106135425-c",
+    "title": "Crawldata from Alexa Internet from 2005-11-06T13:54:25PDT to 2005-11-09T09:09:45PDT",
+    "files": [
+      {
+        "name": "EF_6_0_crawl27_.20051106135425-c.cdx.gz",
+        "source": "original",
+        "format": "Item CDX Index",
+        "size": "208954208",
+        "private": "true",
+        "md5": "750424e99bd1fe801144d430bec603a7",
+        "sha1": "c73cb374302ffd7e19cf4f165a34b0976db3caba"
+      },
+      {
+        "name": "EF_6_0_crawl27_.20051106135425-c.cdx.idx",
+        "source": "original",
+        "format": "Item CDX Meta-Index",
+        "size": "176418",
+        "private": "true",
+        "md5": "08375b6ac4a16e8d8f87e3297780fe2d",
+        "sha1": "bbdc2ceae728f03e2b1079a7d5d4cb3370f81a43"
+      },
+      {
+        "name": "EF_6_0_crawl27_.20051109070835.arc.gz",
+        "source": "original",
+        "format": "Internet Archive ARC GZ",
+        "size": "101808059",
+        "private": "true",
+        "md5": "9288c6990021721fa67ebb6f5de99e5f",
+        "sha1": "a2268b87584d75790665c310d598a57732405013"
+      },
+      {
+        "name": "EF_6_0_crawl27_.20051109070835.arc.os.cdx.gz",
+        "source": "derivative",
+        "format": "ARC CDX Index",
+        "size": "585373",
+        "private": "true",
+        "original": "EF_6_0_crawl27_.20051109070835.arc.gz",
+        "md5": "961a1d5431809ed20560eb2bba212056",
+        "sha1": "f80a316ccec684abfe02438f08e99357a4908628"
+      }
+    ],
+    "decision": "目标ARC及索引均标private=true；没有请求下载、Range读取或替代主机。仅登记公开元数据。",
+    "limits": "这两个ARC是既有302记录的来源，不是已确认含cloudy.mid音频；未检查其内部内容。"
+  },
+  {
+    "item": "ED_crawl27.20050507121634-c",
+    "source": "https://archive.org/metadata/ED_crawl27.20050507121634-c",
+    "title": "Crawldata from Alexa Internet from 2005-05-07T12:16:34PDT to 2005-05-07T20:55:17PDT",
+    "files": [
+      {
+        "name": "ED_crawl27.20050507121634-c.cdx.gz",
+        "source": "original",
+        "format": "Item CDX Index",
+        "size": "239705937",
+        "private": "true",
+        "md5": "d466176215dc156e1d2c3eb089b9b012",
+        "sha1": "3e7ae8c0e44c1eb0088be6d4e0e03d83774d55f5"
+      },
+      {
+        "name": "ED_crawl27.20050507121634-c.cdx.idx",
+        "source": "original",
+        "format": "Item CDX Meta-Index",
+        "size": "202135",
+        "private": "true",
+        "md5": "4c76e873c95dc0124a3f5e0caa4987d3",
+        "sha1": "0ba80fa9a27d031582c56c69856473b27e412142"
+      },
+      {
+        "name": "ED_crawl27.20050507150409.arc.gz",
+        "source": "original",
+        "format": "Internet Archive ARC GZ",
+        "size": "100001879",
+        "private": "true",
+        "md5": "9198d6f83ea21e96f4dc8f9ca6c84b1f",
+        "sha1": "557a20a7dd2cd86d1cfbe9852c315d81d128479a"
+      },
+      {
+        "name": "ED_crawl27.20050507150409.arc.os.cdx.gz",
+        "source": "derivative",
+        "format": "ARC CDX Index",
+        "size": "1034544",
+        "private": "true",
+        "original": "ED_crawl27.20050507150409.arc.gz",
+        "md5": "0b8411c4ac9819f3eca19514729eb33e",
+        "sha1": "0857b34777f65f1e031b5a6b7ffe2fa0cb7fb65a"
+      }
+    ],
+    "decision": "目标ARC及索引均标private=true；没有请求下载、Range读取或替代主机。仅登记公开元数据。",
+    "limits": "这两个ARC是既有302记录的来源，不是已确认含cloudy.mid音频；未检查其内部内容。"
+  }
+]

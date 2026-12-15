@@ -1,0 +1,568 @@
+{
+  "schemaVersion": "0.1.0",
+  "exportedAt": "2026-12-15T04:13:29.000Z",
+  "timezoneNote": "本轮检索日2026-12-15按Asia/Shanghai记录。Wayback捕获时间保留UTC；作者页事件日期按来源原文；SoundCloud原始时间字段单独保留。未把检索日填入未知历史日期。",
+  "kind": "custom-site",
+  "site": {
+    "id": "site-yoa-lineage-round7-20261215",
+    "name": "yoa 两首作品｜第七轮新增证据（2026-12-15）",
+    "summary": "本卡仅含14条新增证据，使用独立ID，不替换原卡的7条记录。新增作者旧域名、音乐室目录、週休５日→gw.mid真实链接、Cloudy长版计划、FlontDoor投稿自述、2012旧作停止公开、名义沿革及2段已解码的2025官方约30秒短试听。原站MIDI恢复数仍为0，跨版本音频比对数为0。既有卡中后续发行页并未写出FlontDoor No.3868/No.3902；旧编号与后来发行的关系应理解为文献关联，不能当作来源原文或音源同一性结论。L1表示本条限定的网页或短试听实体已验证；不自动表示2005原MIDI已恢复。关键等级及边界已写入每条标题与结论。",
+    "isTestSample": false,
+    "unverified": false,
+    "createdAt": "2026-12-15T04:13:29.000Z",
+    "updatedAt": "2026-12-15T04:13:29.000Z",
+    "research": {
+      "checkedDate": "2026-12-15",
+      "timezone": "Asia/Shanghai",
+      "pinnedCommit": "8b3ec576e7ac6f473d8b9795fc98982b329987f3",
+      "baselineSiteId": "site-yoa-lineage-20261208",
+      "additionOnly": true,
+      "originalEvidenceCopied": 0,
+      "originalMidiRecovered": 0,
+      "verifiedPublicPreviewCount": 2,
+      "audioIdentityComparisonsPerformed": 0,
+      "repositoryModified": false,
+      "repositoryPushed": false,
+      "audioIncluded": false,
+      "sourceFullPagesIncluded": false
+    },
+    "evidenceGradePolicy": {
+      "L1-实体可验证": "具体网页正文或预览字节可取得；适用范围在各条sourceGradeScope及标题/结论中限定",
+      "L2-元数据留存": "保留目录、题名或链接，目标音乐字节未取得",
+      "L3-第三方转述": "非作者/发行来源的转述",
+      "L4-推断假设": "尚待一手证据验证的候选",
+      "L5-未检索到": "仅限本次有边界的查询未检出；不证明不存在",
+      "查询受阻": "访问失败单列状态，证据等级为null，不冒充负结论"
+    }
+  },
+  "evidence": [
+    {
+      "id": "ev-yoa-r7-infoseek-domain",
+      "title": "【L1-实体可验证｜网页】旧站链接说明保留 Infoseek 域名及署名",
+      "claim": "2012 年捕获的作者链接说明明示旧址 http://highoc-nostalgy.hp.infoseek.co.jp/，站名为ハイオクノスタルジィ／High-oc nostalgy.，管理人署名为 yoa／後木夜明。只确认站点与署名关联；页面未给两首目标的具体音源路径，原 MIDI 未取得。",
+      "status": "仅有目录/跳转",
+      "source": "https://web.archive.org/web/20120806095513/http://ennui.in/yoa/linktop.html",
+      "originalUrl": "http://ennui.in/yoa/linktop.html",
+      "dateType": "snapshot",
+      "eventDate": null,
+      "snapshotTime": "2012-08-06 09:55:13 UTC",
+      "queryTime": "2026-12-15（Asia/Shanghai；本轮检索日）",
+      "evidenceGrade": "L1-实体可验证",
+      "sourceGradeScope": "仅已读取的来源网页正文；不证明2005原始音源身份",
+      "audioIdentityVerified": false,
+      "archiveUrl": "https://web.archive.org/web/20120806095513/http://ennui.in/yoa/linktop.html",
+      "sourceResponse": {
+        "httpStatus": 200,
+        "bytes": 12004,
+        "sha256": "fb4409229024cbf2c307895cfa5462faf938289850fcd062bcef3780452f5ee9",
+        "encoding": "CP932",
+        "hashScope": "本轮网页回放响应，非音乐文件"
+      },
+      "observedTextUrl": "http://highoc-nostalgy.hp.infoseek.co.jp/",
+      "researchRecordIds": [
+        "CW-F01"
+      ]
+    },
+    {
+      "id": "ev-yoa-r7-refugee-camp-link",
+      "title": "【L1-实体可验证｜网页链接】2007 作者首页指向 FlontDoor 难民营",
+      "claim": "2007-01-30 的作者首页捕获含通向 http://music.geocities.jp/xhqjs083/flont_door/ 的实际出站链接，标为 FlontDoor 難民キャンプ(暫定)。这是作者站与社区后续站点的关联；未证实避难营保存两首目标的 MIDI。页内末次更新仅写 1/20，不据捕获年份补成完整事件日期。",
+      "status": "仅有目录/跳转",
+      "source": "https://web.archive.org/web/20070130170754/http://highoc-nostalgy.hp.infoseek.co.jp/main.html",
+      "originalUrl": "http://highoc-nostalgy.hp.infoseek.co.jp/main.html",
+      "dateType": "snapshot",
+      "eventDate": null,
+      "snapshotTime": "2007-01-30 17:07:54 UTC",
+      "queryTime": "2026-12-15（Asia/Shanghai；本轮检索日）",
+      "evidenceGrade": "L1-实体可验证",
+      "sourceGradeScope": "仅已读取的来源网页正文；不证明2005原始音源身份",
+      "audioIdentityVerified": false,
+      "archiveUrl": "https://web.archive.org/web/20070130170754/http://highoc-nostalgy.hp.infoseek.co.jp/main.html",
+      "sourceResponse": {
+        "httpStatus": 200,
+        "bytes": 11604,
+        "sha256": "21ca6fb4d3029208bf281a973ae97279520bfd6813aff9a32694c6736b3efbfb",
+        "encoding": "CP932",
+        "hashScope": "本轮网页回放响应，非音乐文件"
+      },
+      "observedLinks": [
+        {
+          "label": "FlontDoor 難民キャンプ(暫定)",
+          "originalUrl": "http://music.geocities.jp/xhqjs083/flont_door/"
+        }
+      ],
+      "sourceRevisionDateRaw": "1/20",
+      "researchRecordIds": [
+        "CW-F07"
+      ]
+    },
+    {
+      "id": "ev-yoa-r7-musicroom-menu",
+      "title": "【L1-实体可验证｜菜单】2009 音乐室分出第一期／MIDIFlick；未取曲目本体",
+      "claim": "2009-09-05 捕获的 yoa 音乐室说明其主要公开 MIDI，并把第一期／MIDIFlick 链接到 ./music_1/music_1.html，第二期链接到 ./music_2/music_2.html。这提供了真实目录路径；本轮两目录回放为 404，未取得目标曲目录或音乐字节，不能由菜单推断两首在其中。",
+      "status": "仅有目录/跳转",
+      "source": "https://web.archive.org/web/20090905060121/http://highoc-nostalgy.hp.infoseek.co.jp/music/musicroom.html",
+      "originalUrl": "http://highoc-nostalgy.hp.infoseek.co.jp/music/musicroom.html",
+      "dateType": "snapshot",
+      "eventDate": null,
+      "snapshotTime": "2009-09-05 06:01:21 UTC",
+      "queryTime": "2026-12-15（Asia/Shanghai；本轮检索日）",
+      "evidenceGrade": "L1-实体可验证",
+      "sourceGradeScope": "仅已读取的来源网页正文；不证明2005原始音源身份",
+      "audioIdentityVerified": false,
+      "archiveUrl": "https://web.archive.org/web/20090905060121/http://highoc-nostalgy.hp.infoseek.co.jp/music/musicroom.html",
+      "sourceResponse": {
+        "httpStatus": 200,
+        "bytes": 11802,
+        "sha256": "adb9118acd2948254ba505bf2438a2526341504baf777abcb4b9e8ef7a3c88d1",
+        "encoding": "CP932",
+        "hashScope": "本轮网页回放响应，非音乐文件"
+      },
+      "observedLinks": [
+        {
+          "href": "./music_1/music_1.html",
+          "originalUrl": "http://highoc-nostalgy.hp.infoseek.co.jp/music/music_1/music_1.html"
+        },
+        {
+          "href": "./music_2/music_2.html",
+          "originalUrl": "http://highoc-nostalgy.hp.infoseek.co.jp/music/music_2/music_2.html"
+        }
+      ],
+      "researchRecordIds": [
+        "CW-F02"
+      ]
+    },
+    {
+      "id": "ev-yoa-r7-3902-gw-link",
+      "title": "【L2-元数据留存｜未取文件】《週休５日》明确链接到作者站 gw.mid",
+      "claim": "作者问卷 Q016 将《週休５日》直接链接到 ./music/music1/gw.mid；按原页面解析为 http://ennui.in/yoa/music/music1/gw.mid。页面自报 2011-02-26 修订，实际捕获为 2012-08-06；曲目初次发表日未知。本轮未取得 MIDI：实时地址返回 503，精确 CDX 返回空数组，Availability 未给快照。这不证明文件灭失，也未证明与 FlontDoor No.3902 是同一版本。",
+      "status": "仅有目录/跳转",
+      "source": "https://web.archive.org/web/20120806095748/http://ennui.in/yoa/dtm2011.html",
+      "originalUrl": "http://ennui.in/yoa/dtm2011.html",
+      "dateType": "snapshot",
+      "eventDate": null,
+      "snapshotTime": "2012-08-06 09:57:48 UTC",
+      "queryTime": "2026-12-15（Asia/Shanghai；本轮检索日）",
+      "evidenceGrade": "L2-元数据留存",
+      "sourceGradeScope": "关于 MIDI 的证据限于作者网页中的曲名—真实 href 映射；来源网页已读，但目标文件字节未取得",
+      "audioIdentityVerified": false,
+      "archiveUrl": "https://web.archive.org/web/20120806095748/http://ennui.in/yoa/dtm2011.html",
+      "sourceRevisionDate": "2011-02-26",
+      "sourceRevisionDateMeaning": "问卷页自报改訂日，不是曲目初发日",
+      "sourceResponse": {
+        "httpStatus": 200,
+        "bytes": 28782,
+        "sha256": "502fd71bb77b0c5ebfb6382e9cb32a257c65e4a3b3be2d9ecf47b04d8612ad19",
+        "encoding": "CP932",
+        "hashScope": "本轮取得的完整网页回放响应，含 Wayback 注入；不是 MIDI 文件哈希"
+      },
+      "relatedCatalogueNumber": 3902,
+      "observedLink": {
+        "label": "週休５日",
+        "href": "./music/music1/gw.mid",
+        "resolvedOriginalUrl": "http://ennui.in/yoa/music/music1/gw.mid",
+        "baseElementPresent": false
+      },
+      "retrievalChecks": [
+        {
+          "kind": "live-file",
+          "url": "http://ennui.in/yoa/music/music1/gw.mid",
+          "status": "查询受阻",
+          "httpStatus": 503,
+          "evidenceGrade": null
+        },
+        {
+          "kind": "exact-cdx",
+          "url": "https://web.archive.org/cdx/search/cdx?url=http%3A%2F%2Fennui.in%2Fyoa%2Fmusic%2Fmusic1%2Fgw.mid&output=json",
+          "httpStatus": 200,
+          "result": "[]",
+          "scope": "本次精确查询未返回记录，不等于完整证明无捕获"
+        },
+        {
+          "kind": "availability",
+          "url": "https://archive.org/wayback/available?url=http%3A%2F%2Fennui.in%2Fyoa%2Fmusic%2Fmusic1%2Fgw.mid&timestamp=20120806095748",
+          "httpStatus": 200,
+          "result": "archived_snapshots 为空"
+        }
+      ],
+      "researchRecordIds": [
+        "CW-F03",
+        "gw-live",
+        "gw-cdx",
+        "gw-availability-2012"
+      ]
+    },
+    {
+      "id": "ev-yoa-r7-3868-long-plan",
+      "title": "【L1-实体可验证｜作者自述】Cloudy 长版仍是计划；三年构思无起止年份",
+      "claim": "自报 2011-02-26 修订的问卷中，Q070 把 Cloudy Window -Long Version- 写为计划制作；Q072 回忆从想到副歌到脑内形成花了三年，随后再现。此处确认的是作者陈述。不能写成长版当时已完成或发行，不能由三年推算起止年份，也不能把计划直接等同 2023 long WIP 或 2025 录音。",
+      "status": "使用迹象",
+      "source": "https://web.archive.org/web/20120806095748/http://ennui.in/yoa/dtm2011.html",
+      "originalUrl": "http://ennui.in/yoa/dtm2011.html",
+      "dateType": "snapshot",
+      "eventDate": null,
+      "snapshotTime": "2012-08-06 09:57:48 UTC",
+      "queryTime": "2026-12-15（Asia/Shanghai；本轮检索日）",
+      "evidenceGrade": "L1-实体可验证",
+      "sourceGradeScope": "仅已读取的来源网页正文；不证明2005原始音源身份",
+      "audioIdentityVerified": false,
+      "archiveUrl": "https://web.archive.org/web/20120806095748/http://ennui.in/yoa/dtm2011.html",
+      "sourceRevisionDate": "2011-02-26",
+      "sourceRevisionDateMeaning": "问卷自报修订日；长版计划形成日期及三年起止未知",
+      "sourceResponse": {
+        "httpStatus": 200,
+        "bytes": 28782,
+        "sha256": "502fd71bb77b0c5ebfb6382e9cb32a257c65e4a3b3be2d9ecf47b04d8612ad19",
+        "encoding": "CP932",
+        "hashScope": "本轮取得的完整网页回放响应，含 Wayback 注入；不是 MIDI 文件哈希"
+      },
+      "relatedCatalogueNumber": 3868,
+      "sections": [
+        "Q070",
+        "Q072"
+      ],
+      "researchRecordIds": [
+        "CW-F04"
+      ]
+    },
+    {
+      "id": "ev-yoa-r7-flontdoor-selfreport",
+      "title": "【L1-实体可验证｜作者自述】曾在 FlontDoor 注册投稿；未列作品编号",
+      "claim": "问卷 Q083 与 Q085 明确自述曾在 FlontDoor 注册并发表原创曲。这加强了作者个人站与 FlontDoor 社区的关系；问卷未列 No.3868、No.3902 或账号 ewyn，不能据此单独确定两个旧下载文件。2011-02-26 是页内修订日，注册和投稿事件日期未知。",
+      "status": "使用迹象",
+      "source": "https://web.archive.org/web/20120806095748/http://ennui.in/yoa/dtm2011.html",
+      "originalUrl": "http://ennui.in/yoa/dtm2011.html",
+      "dateType": "snapshot",
+      "eventDate": null,
+      "snapshotTime": "2012-08-06 09:57:48 UTC",
+      "queryTime": "2026-12-15（Asia/Shanghai；本轮检索日）",
+      "evidenceGrade": "L1-实体可验证",
+      "sourceGradeScope": "仅已读取的来源网页正文；不证明2005原始音源身份",
+      "audioIdentityVerified": false,
+      "archiveUrl": "https://web.archive.org/web/20120806095748/http://ennui.in/yoa/dtm2011.html",
+      "sourceRevisionDate": "2011-02-26",
+      "sourceRevisionDateMeaning": "问卷自报修订日，不是注册或投稿日期",
+      "sourceResponse": {
+        "httpStatus": 200,
+        "bytes": 28782,
+        "sha256": "502fd71bb77b0c5ebfb6382e9cb32a257c65e4a3b3be2d9ecf47b04d8612ad19",
+        "encoding": "CP932",
+        "hashScope": "本轮取得的完整网页回放响应，含 Wayback 注入；不是 MIDI 文件哈希"
+      },
+      "sections": [
+        "Q083",
+        "Q085"
+      ],
+      "researchRecordIds": [
+        "CW-F05"
+      ]
+    },
+    {
+      "id": "ev-yoa-r7-2012-withdrawal",
+      "title": "【L1-实体可验证｜当年网页】2012-04-25 旧作停止公开公告；未逐曲点名",
+      "claim": "作者主页的最后更新行标为 2012-04-25，声明结束过去作品的公开并解散专辑构想；2012-08-06 捕获仍有 Music(BMS) 入口。公告未逐曲点名两首目标，不证明相关文件删除或存档不存在，也不等同 2019 年全站关闭。",
+      "status": "当年公告",
+      "source": "https://web.archive.org/web/20120806101135/http://ennui.in/yoa/main.html",
+      "originalUrl": "http://ennui.in/yoa/main.html",
+      "dateType": "event",
+      "eventDate": "2012-04-25",
+      "snapshotTime": "2012-08-06 10:11:35 UTC",
+      "queryTime": "2026-12-15（Asia/Shanghai；本轮检索日）",
+      "evidenceGrade": "L1-实体可验证",
+      "sourceGradeScope": "仅已读取的来源网页正文；不证明2005原始音源身份",
+      "audioIdentityVerified": false,
+      "archiveUrl": "https://web.archive.org/web/20120806101135/http://ennui.in/yoa/main.html",
+      "eventDateMeaning": "作者主页最后更新行所标公告日期",
+      "sourceResponse": {
+        "httpStatus": 200,
+        "bytes": 12229,
+        "sha256": "4bfac3851f9352cb4f765da60f7cbf0f7ad88c0dd6d82049f7fb2f84ca159923",
+        "encoding": "CP932",
+        "hashScope": "本轮网页回放响应，非音乐文件"
+      },
+      "researchRecordIds": [
+        "CW-F06"
+      ]
+    },
+    {
+      "id": "ev-yoa-r7-2019-site-migration",
+      "title": "【L1-实体可验证｜当前回顾】作者回记 2019-04-30 旧站关闭移管",
+      "claim": "当前作者介绍页回记：个人站ハイオクノスタルジィ。于 2019-04-30 关闭，其后完全移管到当前信息站。这里只核实作者现在的历史陈述，不把当前网页当作 2019 年捕获；也不将全站关闭与 2012 年旧作停止公开混为同一事件。",
+      "status": "使用迹象",
+      "source": "https://raymaykikou.com/aboutus.html",
+      "originalUrl": "https://raymaykikou.com/aboutus.html",
+      "dateType": "event",
+      "eventDate": "2019-04-30",
+      "snapshotTime": null,
+      "queryTime": "2026-12-15（Asia/Shanghai；本轮检索日）",
+      "evidenceGrade": "L1-实体可验证",
+      "sourceGradeScope": "当前作者自述网页实体已读；该日期的同时代独立证明未在本条取得",
+      "audioIdentityVerified": false,
+      "eventDateMeaning": "当前作者页回顾的旧站关闭／移管事件日；并非本页捕获日",
+      "sourceTemporalType": "current_retrospective",
+      "researchRecordIds": [
+        "CW-F08"
+      ]
+    },
+    {
+      "id": "ev-yoa-r7-2021-alias-change",
+      "title": "【L1-实体可验证｜当前回顾】yoa 于 2021-12-27 改用うしろぎよあ",
+      "claim": "当前作者介绍页明确回记 2021-12-27 将同人音乐活动中的个人名义由 yoa 改为うしろぎよあ，资料区亦列 yoa 为旧名义。这是作者名义沿革的一手回顾；没有将改名视为两首旧曲和新版录音音源一致的证据。",
+      "status": "使用迹象",
+      "source": "https://raymaykikou.com/aboutus.html",
+      "originalUrl": "https://raymaykikou.com/aboutus.html",
+      "dateType": "event",
+      "eventDate": "2021-12-27",
+      "snapshotTime": null,
+      "queryTime": "2026-12-15（Asia/Shanghai；本轮检索日）",
+      "evidenceGrade": "L1-实体可验证",
+      "sourceGradeScope": "当前作者自述网页实体已读；不是2021年网页存档或音源身份比对",
+      "audioIdentityVerified": false,
+      "eventDateMeaning": "当前作者页回顾的个人音乐名义变更日",
+      "sourceTemporalType": "current_retrospective",
+      "researchRecordIds": [
+        "CW-F08"
+      ]
+    },
+    {
+      "id": "ev-yoa-r7-official-distribution",
+      "title": "【L1-实体可验证｜网页链】作者直接指向发行平台；未验证旧版音源",
+      "claim": "作者作品页和 20 周年特设站直接链接到 narasu/link-map 的发行入口，该页列专辑第 3 首《週休５日（20年後）》和第 5 首《Cloudy Window ～曇った窓ガラス～》。公开 HTML 的真实平台链接指向 Apple Music 专辑 1890099385。这确认其属于作者当前发行链；多个平台同源元数据不作为独立的 2005 证据，亦不证明旧 MIDI 与新版同一。",
+      "status": "仅有目录/跳转",
+      "source": "https://link-map.jp/links/6BzcwuEd",
+      "originalUrl": "https://link-map.jp/links/6BzcwuEd",
+      "dateType": "unknown",
+      "eventDate": null,
+      "snapshotTime": null,
+      "queryTime": "2026-12-15（Asia/Shanghai；本轮检索日）",
+      "evidenceGrade": "L1-实体可验证",
+      "sourceGradeScope": "公开作者出站链接、发行商曲单与真实data-link-url；不涉及音乐身份判断",
+      "audioIdentityVerified": false,
+      "supportingLinks": [
+        {
+          "relation": "author-work-page",
+          "url": "https://raymaykikou.com/works/bwcd2502.html"
+        },
+        {
+          "relation": "author-anniversary-site",
+          "url": "https://dawnsystem20th.netlify.app/"
+        },
+        {
+          "relation": "official-apple-album",
+          "url": "https://music.apple.com/jp/album/%E5%A4%9C%E6%98%8E%E3%81%91%E3%82%92%E6%8E%A2%E3%81%99%E6%97%85%E3%81%AE%E8%BF%BD%E6%83%B3%E6%9B%B2/1890099385?ls=1&app=music"
+        }
+      ],
+      "sourceResponse": {
+        "httpStatus": 200,
+        "bytes": 39464,
+        "sha256": "6d3db994cadc4e88cc2cdc227286ec52b5f8228d94de4f10b21448c88a8e3494",
+        "hashScope": "本轮公开发行入口HTML响应"
+      },
+      "researchRecordIds": [
+        "listening-official-distribution-chain"
+      ]
+    },
+    {
+      "id": "ev-yoa-r7-3902-preview-2025",
+      "title": "【L1-实体可验证】2025《週休5日(20年後)》约30秒公开短试听；非原 MIDI",
+      "claim": "官方 iTunes API 将专辑 1890099385 的第 3 首《週休5日(20年後)》、trackId 1890099388 与专属 previewUrl 关联。本轮匿名 GET 200，取得 1,091,441 字节，AAC／44.1 kHz／双声道，实际长度 30.016009 秒；完整解码通过。仅验证 2025 发行版公开短试听可取得，不是完整购买音源或 2005 原 MIDI，未与旧版比对。",
+      "status": "已验证文件",
+      "source": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e3/5f/98/e35f98ce-dbdd-d266-48b3-6b7132f53958/mzaf_11831879142943931275.plus.aac.p.m4a",
+      "originalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e3/5f/98/e35f98ce-dbdd-d266-48b3-6b7132f53958/mzaf_11831879142943931275.plus.aac.p.m4a",
+      "dateType": "event",
+      "eventDate": "2025-10-26",
+      "snapshotTime": null,
+      "queryTime": "2026-12-15（Asia/Shanghai；本轮检索日）",
+      "evidenceGrade": "L1-实体可验证",
+      "sourceGradeScope": "仅官方公开促销预览的可取得性与解码有效性；不验证早期MIDI或跨版本音源同一性",
+      "audioIdentityVerified": false,
+      "eventDateMeaning": "平台发行元数据所列日期，不是预览字节创建时间或2005原作日期",
+      "relatedCatalogueNumber": 3902,
+      "platformMetadata": {
+        "provider": "Apple iTunes",
+        "collectionId": 1890099385,
+        "trackId": 1890099388,
+        "trackNumber": 3,
+        "trackName": "週休5日(20年後)",
+        "artistName": "dawn-system",
+        "albumName": "夜明けを探す旅の追想曲",
+        "fullTrackTimeMillis": 96000,
+        "rawReleaseDate": "2025-10-26T12:00:00Z"
+      },
+      "supportingLinks": [
+        {
+          "relation": "official-track-mapping-api",
+          "url": "https://itunes.apple.com/lookup?id=1890099385&entity=song&country=jp"
+        },
+        {
+          "relation": "official-track-page",
+          "url": "https://music.apple.com/jp/album/%E9%80%B1%E4%BC%915%E6%97%A5-20%E5%B9%B4%E5%BE%8C/1890099385?i=1890099388&uo=4"
+        }
+      ],
+      "artifactValidation": {
+        "kind": "public_promotional_preview",
+        "httpStatus": 200,
+        "bytes": 1091441,
+        "sha256": "6e46fda4953a87119b8381e00a836726b5a48abb477b31fd6680b58bd9324c54",
+        "contentType": "audio/x-m4p",
+        "codec": "aac",
+        "sampleRateHz": 44100,
+        "channels": 2,
+        "durationSeconds": 30.016009,
+        "ffprobeExitCode": 0,
+        "ffmpegFullDecodeExitCode": 0,
+        "decodeErrorOutput": "",
+        "audioIncludedInDelivery": false,
+        "isOriginalMidi": false,
+        "isCompleteRetailTrack": false
+      },
+      "researchRecordIds": [
+        "listening-3902-apple-preview"
+      ]
+    },
+    {
+      "id": "ev-yoa-r7-3868-preview-2025",
+      "title": "【L1-实体可验证】2025《Cloudy Window》约30秒公开短试听；非原 MIDI",
+      "claim": "官方 iTunes API 将专辑 1890099385 的第 5 首《Cloudy Window ～曇った窓ガラス～》、trackId 1890099390 与专属 previewUrl 关联。本轮匿名 GET 200，取得 1,007,755 字节，AAC／44.1 kHz／双声道，实际长度 30.016009 秒；完整解码通过。平台曲名未写 2025 airbrushed，该版本语来自作者作品页。此为当前发行短试听，未与 2005 MIDI 或 2023 版比对，不能因整曲同为 5:17 判同源。",
+      "status": "已验证文件",
+      "source": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ad/ac/70/adac70cf-04ab-8d4b-7581-91ab812a5452/mzaf_14680212047785488993.plus.aac.p.m4a",
+      "originalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ad/ac/70/adac70cf-04ab-8d4b-7581-91ab812a5452/mzaf_14680212047785488993.plus.aac.p.m4a",
+      "dateType": "event",
+      "eventDate": "2025-10-26",
+      "snapshotTime": null,
+      "queryTime": "2026-12-15（Asia/Shanghai；本轮检索日）",
+      "evidenceGrade": "L1-实体可验证",
+      "sourceGradeScope": "仅官方公开促销预览的可取得性与解码有效性；不验证早期MIDI或跨版本音源同一性",
+      "audioIdentityVerified": false,
+      "eventDateMeaning": "平台发行元数据所列日期，不是预览字节创建时间或2005原作日期",
+      "relatedCatalogueNumber": 3868,
+      "platformMetadata": {
+        "provider": "Apple iTunes",
+        "collectionId": 1890099385,
+        "trackId": 1890099390,
+        "trackNumber": 5,
+        "trackName": "Cloudy Window ～曇った窓ガラス～",
+        "artistName": "dawn-system",
+        "albumName": "夜明けを探す旅の追想曲",
+        "fullTrackTimeMillis": 317000,
+        "rawReleaseDate": "2025-10-26T12:00:00Z"
+      },
+      "supportingLinks": [
+        {
+          "relation": "official-track-mapping-api",
+          "url": "https://itunes.apple.com/lookup?id=1890099385&entity=song&country=jp"
+        },
+        {
+          "relation": "official-track-page",
+          "url": "https://music.apple.com/jp/album/cloudy-window-%E6%9B%87%E3%81%A3%E3%81%9F%E7%AA%93%E3%82%AC%E3%83%A9%E3%82%B9/1890099385?i=1890099390&uo=4"
+        },
+        {
+          "relation": "author-version-label",
+          "url": "https://raymaykikou.com/works/bwcd2502.html"
+        }
+      ],
+      "artifactValidation": {
+        "kind": "public_promotional_preview",
+        "httpStatus": 200,
+        "bytes": 1007755,
+        "sha256": "d3c6f39d29f3b8b53d7822e878dd539e82b09d1dd8ad7a3c1d0f5b5958848094",
+        "contentType": "audio/x-m4p",
+        "codec": "aac",
+        "sampleRateHz": 44100,
+        "channels": 2,
+        "durationSeconds": 30.016009,
+        "ffprobeExitCode": 0,
+        "ffmpegFullDecodeExitCode": 0,
+        "decodeErrorOutput": "",
+        "audioIncludedInDelivery": false,
+        "isOriginalMidi": false,
+        "isCompleteRetailTrack": false
+      },
+      "researchRecordIds": [
+        "listening-3868-apple-preview"
+      ]
+    },
+    {
+      "id": "ev-yoa-r7-2023-crossfade-exclusion",
+      "title": "【L1-实体可验证｜范围声明】2023试听标注Tr1-6；不能计作目标9／11首",
+      "claim": "作者 SoundCloud 曲目 1501340437 的标题限定《曇雲》试听为 Tr1-6 Crossfade Demo；说明把 Cloudy 与週休列为 CD 限定附加曲第 9／11 首。按作者标明范围，该入口不覆盖两首目标，不能因描述列全专辑曲单就认定目标音源已找到。只核实网页与范围声明，未逐秒听辨此串烧。",
+      "status": "仅有目录/跳转",
+      "source": "https://soundcloud.com/yoakemae/kumorigumo_2023xfade",
+      "originalUrl": "https://soundcloud.com/yoakemae/kumorigumo_2023xfade",
+      "dateType": "event",
+      "eventDate": "2023-04-27",
+      "snapshotTime": null,
+      "queryTime": "2026-12-15（Asia/Shanghai；本轮检索日）",
+      "evidenceGrade": "L1-实体可验证",
+      "sourceGradeScope": "作者公开网页的试听范围声明；不宣称已取得或逐秒审听crossfade媒体",
+      "audioIdentityVerified": false,
+      "eventDateMeaning": "公开页面数据display_date所列日期（UTC），非网页存档捕获",
+      "sourceResponse": {
+        "httpStatus": 200,
+        "bytes": 95442,
+        "sha256": "8d89d9b5b3cbdd3a32a96a42dd6560cf019c55058d107fe98733ba0f816c0d13",
+        "hashScope": "本轮SoundCloud公开页面HTML，非音频"
+      },
+      "platformMetadata": {
+        "trackId": 1501340437,
+        "created_at": "2023-04-27T12:27:28Z",
+        "display_date": "2023-04-27T12:27:28Z",
+        "release_date": "2023-04-30T00:00:00Z",
+        "downloadable": false,
+        "sharing": "public"
+      },
+      "supportingLinks": [
+        {
+          "relation": "author-cd-tracklist",
+          "url": "https://booth.pm/ja/items/4721179"
+        }
+      ],
+      "researchRecordIds": [
+        "listening-2023-crossfade-scope"
+      ]
+    },
+    {
+      "id": "ev-yoa-r7-2025-crossfade-exclusion",
+      "title": "【L1-实体可验证｜范围声明】2025串烧标注第2幕；两首目标在第1幕",
+      "claim": "特设站 SoundCloud iframe 对应曲目 2192955863，其作者页面标题明确为第2幕クロスフェードデモ；作者作品页和该页描述均把两首目标列在第1幕。因此按作者声明的范围，不能把这条串烧计作两首目标的已验证试听。未逐秒听辨，也未凭时长接近判定它与 YouTube 宣传视频是同一音源。",
+      "status": "仅有目录/跳转",
+      "source": "https://soundcloud.com/yoakemae/yoake2025xfade",
+      "originalUrl": "https://soundcloud.com/yoakemae/yoake2025xfade",
+      "dateType": "event",
+      "eventDate": "2025-10-23",
+      "snapshotTime": null,
+      "queryTime": "2026-12-15（Asia/Shanghai；本轮检索日）",
+      "evidenceGrade": "L1-实体可验证",
+      "sourceGradeScope": "作者公开网页与特设站嵌入ID的试听范围证据；非目标单曲媒体验证",
+      "audioIdentityVerified": false,
+      "eventDateMeaning": "公开页面数据display_date所列日期（UTC）；不同于created_at与专辑release_date",
+      "sourceResponse": {
+        "httpStatus": 200,
+        "bytes": 97592,
+        "sha256": "e04e5f4ad8f06098346e0ef443c5bdc97a1f9292ffbf357fcab6ccdc507d2691",
+        "hashScope": "本轮SoundCloud公开页面HTML，非音频"
+      },
+      "platformMetadata": {
+        "trackId": 2192955863,
+        "created_at": "2025-10-18T04:19:14Z",
+        "display_date": "2025-10-23T09:01:55Z",
+        "release_date": "2025-10-26T00:00:00Z",
+        "downloadable": false,
+        "sharing": "public"
+      },
+      "supportingLinks": [
+        {
+          "relation": "author-anniversary-embed",
+          "url": "https://dawnsystem20th.netlify.app/"
+        },
+        {
+          "relation": "author-act-one-tracklist",
+          "url": "https://raymaykikou.com/works/bwcd2502.html"
+        }
+      ],
+      "researchRecordIds": [
+        "listening-2025-crossfade-scope"
+      ]
+    }
+  ]
+}

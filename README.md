@@ -1,6 +1,23 @@
 # FlontDoor Archive
 
-FlontDoor 是日本早期的 MIDI 投稿站。本项目保存三轮数字考古的报告、可复查的档案来源、曲库目录，以及可复跑的 Python 工具。
+FlontDoor 是日本早期的 MIDI 投稿站。本项目保存数字考古的报告、可复查的档案来源、曲库目录，以及可复跑的 Python 工具。
+
+## yoa 两首作品：2026-12-15 第八轮研究
+
+第八轮恢复了作者 2008 年曲目表，确认《Cloudy Window》和《週休５日》各自的 MIDI、低音质 MP3 与歌词实际链接，共六条；另沿作者公开曲目表找到两条 YouTube 单曲入口。旧文件仍未取得，本轮未播放音频，跨版本音源同一性尚未判定。
+
+- [第八轮报告与完整日志](research/08-yoa-catalog/README.md)
+- [8 条新增证据的可导入 JSON](jiu-zhan-jiapu/exports/yoa-lineage-round8-2026-12-15.json)
+- [固定版本导入验证](research/08-yoa-catalog/validation/import-validation.json)：10 项通过；与最初 7 条及第七轮 14 条共存，原有 21 条保持不变。
+- 本轮逐项记录 100 次检索与核查操作；这不是 100 个独立来源。
+
+## yoa 两首作品：第七轮研究
+
+第七轮调查定位了《週休５日》的作者站实际 MIDI 链接，并核验两首 2025 发行版的官方短试听。两首 2005 原始 MIDI 仍未取得，未作跨版本音源同一性判定。
+
+- [研究报告与完整日志](research/07-yoa-lineage/README.md)
+- [14 条新增证据的可导入 JSON](jiu-zhan-jiapu/exports/yoa-lineage-additions-2026-12-15.json)
+- [固定版本导入验证](research/07-yoa-lineage/validation/import-validation.json)：10 项通过；原有七条证据保持不变。
 
 ## 已核验成果
 

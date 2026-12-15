@@ -1,0 +1,331 @@
+{
+  "schemaVersion": 1,
+  "branch": "catalog",
+  "round": 8,
+  "checkedDate": "2026-12-15",
+  "timezone": "Asia/Shanghai",
+  "completed": true,
+  "summary": {
+    "networkOperations": 31,
+    "firstQueryTimeUTC": "2026-12-15T04:42:41.342485Z",
+    "lastQueryTimeUTC": "2026-12-15T04:53:29.875043Z",
+    "evidenceGradeCounts": {
+      "L5": 17,
+      "null": 3,
+      "L2": 11
+    },
+    "restoredTargetCatalogPages": 1,
+    "restoredTargetMidiFiles": 0,
+    "restoredTargetMp3FilesByThisBranch": 0,
+    "restoredTargetLyricsFiles": 0,
+    "mainResult": "恢复2008作者Me曲目表，找到两首作品各自真实MIDI/MP3/歌词地址；音源实体尚未恢复。"
+  },
+  "primarySource": {
+    "operation": "R8-CAT-023",
+    "pageHeading": "yoa's Music Room (Me)",
+    "originalUrl": "http://highoc-nostalgy.hp.infoseek.co.jp:80/music/music_1/music_me.html",
+    "normalizedOriginalUrl": "http://highoc-nostalgy.hp.infoseek.co.jp/music/music_1/music_me.html",
+    "replayUrl": "https://web.archive.org/web/20080207061335/http://highoc-nostalgy.hp.infoseek.co.jp:80/music/music_1/music_me.html",
+    "snapshotTimeUTC": "2008-02-07T06:13:35Z",
+    "requestedSnapshotTimestamp": "20080207061335",
+    "mementoDatetime": "2008-02-07T06:13:35Z",
+    "httpStatus": 200,
+    "responseSha256": "4d2c54f2b61f85b9e338928b5017a2e1440c382368402f1217a15473160db045",
+    "sha256Subject": "本次HTTP响应正文含Wayback包装，不是MIDI或MP3哈希。",
+    "decoding": "CP932 strict，正文无替换字符",
+    "baseTagPresent": false,
+    "sameTableRowAssociationsVerified": true,
+    "independentLocalReview": "github_sync_review已独立确认响应哈希、CP932解码、两表行/六href、页首陈述及无base。"
+  },
+  "targetRows": [
+    {
+      "title": "Cloudy Window",
+      "archiveRecordContext": {
+        "recordId": 3868,
+        "basis": "任务指定的研究对象；作者目录本身不载FlontDoor编号。"
+      },
+      "sourceOperation": "R8-CAT-023",
+      "sourceUrl": "https://web.archive.org/web/20080207061335/http://highoc-nostalgy.hp.infoseek.co.jp:80/music/music_1/music_me.html",
+      "snapshotTimeUTC": "2008-02-07T06:13:35Z",
+      "evidenceGrade": "L2",
+      "gradeScope": "作者目录同一表行明确列题名、曲风、推荐音源及三个真实链接；不等于恢复该链接文件，也不证明与2005/2023/2025版本相同。",
+      "genre": "Rainy pop",
+      "recommendedSoundSystem": "XG",
+      "authorCommentParaphrase": "作者说明曾在脑中用约三年构思此曲；没有给出起止年份。",
+      "links": {
+        "lyrics": {
+          "href": "cloudy.txt",
+          "resolvedOriginalUrl": "http://highoc-nostalgy.hp.infoseek.co.jp:80/music/music_1/cloudy.txt",
+          "normalizedOriginalUrl": "http://highoc-nostalgy.hp.infoseek.co.jp/music/music_1/cloudy.txt",
+          "columnLabel": "歌詞",
+          "verification": {
+            "operations": [
+              "R8-CAT-027"
+            ],
+            "cdxResult": [],
+            "bytesRetrieved": false,
+            "evidenceGrade": "L5",
+            "scope": "仅此实际歌词URL的公开精确CDX；未取歌词正文。"
+          }
+        },
+        "midi": {
+          "href": "cloudy.mid",
+          "resolvedOriginalUrl": "http://highoc-nostalgy.hp.infoseek.co.jp:80/music/music_1/cloudy.mid",
+          "normalizedOriginalUrl": "http://highoc-nostalgy.hp.infoseek.co.jp/music/music_1/cloudy.mid",
+          "columnLabel": "MIDI",
+          "verification": {
+            "operations": [
+              "R8-CAT-025",
+              "R8-CAT-030"
+            ],
+            "cdxResult": [],
+            "availabilityResult": {},
+            "bytesRetrieved": false,
+            "evidenceGrade": "L5",
+            "scope": "仅这条实际旧URL的公开精确CDX及一次Availability查询；不否认历史发布或其他副本。"
+          }
+        },
+        "mp3": {
+          "href": "cloudy.mp3",
+          "resolvedOriginalUrl": "http://highoc-nostalgy.hp.infoseek.co.jp:80/music/music_1/cloudy.mp3",
+          "normalizedOriginalUrl": "http://highoc-nostalgy.hp.infoseek.co.jp/music/music_1/cloudy.mp3",
+          "columnLabel": "mp3(LQ)",
+          "verification": {
+            "handledByBranch": "mirrors",
+            "bytesRetrievedByCatalogBranch": false,
+            "note": "由public_listening分支记录精确MP3检索，详见其日志；本分支不重复计数。"
+          }
+        }
+      }
+    },
+    {
+      "title": "週休５日",
+      "archiveRecordContext": {
+        "recordId": 3902,
+        "basis": "任务指定的研究对象；作者目录本身不载FlontDoor编号。"
+      },
+      "sourceOperation": "R8-CAT-023",
+      "sourceUrl": "https://web.archive.org/web/20080207061335/http://highoc-nostalgy.hp.infoseek.co.jp:80/music/music_1/music_me.html",
+      "snapshotTimeUTC": "2008-02-07T06:13:35Z",
+      "evidenceGrade": "L2",
+      "gradeScope": "作者目录同一表行明确列题名、曲风、推荐音源及三个真实链接；不等于恢复该链接文件，也不证明与2005/2023/2025版本相同。",
+      "genre": "piano ambient pop",
+      "recommendedSoundSystem": "XG",
+      "authorCommentParaphrase": "作者简注将此曲放在间歇连休之间的忧郁情绪中。",
+      "links": {
+        "lyrics": {
+          "href": "gw.txt",
+          "resolvedOriginalUrl": "http://highoc-nostalgy.hp.infoseek.co.jp:80/music/music_1/gw.txt",
+          "normalizedOriginalUrl": "http://highoc-nostalgy.hp.infoseek.co.jp/music/music_1/gw.txt",
+          "columnLabel": "歌詞",
+          "verification": {
+            "operations": [
+              "R8-CAT-028"
+            ],
+            "cdxResult": [],
+            "bytesRetrieved": false,
+            "evidenceGrade": "L5",
+            "scope": "仅此实际歌词URL的公开精确CDX；未取歌词正文。"
+          }
+        },
+        "midi": {
+          "href": "gw.mid",
+          "resolvedOriginalUrl": "http://highoc-nostalgy.hp.infoseek.co.jp:80/music/music_1/gw.mid",
+          "normalizedOriginalUrl": "http://highoc-nostalgy.hp.infoseek.co.jp/music/music_1/gw.mid",
+          "columnLabel": "MIDI",
+          "verification": {
+            "operations": [
+              "R8-CAT-026",
+              "R8-CAT-031"
+            ],
+            "cdxResult": [],
+            "availabilityResult": {},
+            "bytesRetrieved": false,
+            "evidenceGrade": "L5",
+            "scope": "仅这条实际旧URL的公开精确CDX及一次Availability查询；不否认历史发布或其他副本。"
+          }
+        },
+        "mp3": {
+          "href": "gw.mp3",
+          "resolvedOriginalUrl": "http://highoc-nostalgy.hp.infoseek.co.jp:80/music/music_1/gw.mp3",
+          "normalizedOriginalUrl": "http://highoc-nostalgy.hp.infoseek.co.jp/music/music_1/gw.mp3",
+          "columnLabel": "mp3(LQ)",
+          "verification": {
+            "handledByBranch": "mirrors",
+            "bytesRetrievedByCatalogBranch": false,
+            "note": "由public_listening分支记录精确MP3检索，详见其日志；本分支不重复计数。"
+          }
+        }
+      }
+    }
+  ],
+  "pageLevelStatements": {
+    "sourceOperation": "R8-CAT-023",
+    "evidenceGrade": "L2",
+    "authorStatesAllWorksInThisSectionCreatedWith": "MIDIFlick",
+    "xgRecommendationSourceSpelling": "YAMAHA SoftSyhthesizer S-YXG50",
+    "xgRecommendationNormalizedDeviceName": "YAMAHA S-YXG50",
+    "mp3ColumnDescription": "页面将MP3列标为LQ，并建议无推荐设备的听众使用低音质MP3。",
+    "scope": "制作软件是作者自述，设备是推荐音源；未取得MIDI，未检验SysEx，不能推断实际录音音色或编码参数。"
+  },
+  "menuVersions": {
+    "evidenceGrade": "L2",
+    "observations2008": [
+      {
+        "operation": "R8-CAT-018",
+        "sourceUrl": "https://web.archive.org/web/20080113193119/http://highoc-nostalgy.hp.infoseek.co.jp:80/music/musicroom.html",
+        "snapshotTimeUTC": "2008-01-13T19:31:19Z",
+        "responseSha256": "12a0488474f0fcb39a408080fc93ba81e0295e1e2fba6161baed650700986487",
+        "meActualHref": "./music_1/music_me.html",
+        "xpActualHref": "./music_2/music_xp.html"
+      },
+      {
+        "operation": "R8-CAT-019",
+        "sourceUrl": "https://web.archive.org/web/20080423052356/http://highoc-nostalgy.hp.infoseek.co.jp:80/music/musicroom.html",
+        "snapshotTimeUTC": "2008-04-23T05:23:56Z",
+        "responseSha256": "ba86454b23105e1c525e1db4c16f4dbf1a513c96bda643359983462ac0b58ee7",
+        "meActualHref": "./music_1/music_me.html",
+        "xpActualHref": "./music_2/music_xp.html"
+      },
+      {
+        "operation": "R8-CAT-020",
+        "sourceUrl": "https://web.archive.org/web/20080828130705/http://highoc-nostalgy.hp.infoseek.co.jp/music/musicroom.html",
+        "snapshotTimeUTC": "2008-08-28T13:07:05Z",
+        "responseSha256": "618542ea2e0dcf0deff840e72f23a97fea34c8a2dcec7c0b5827f311f7905c53",
+        "meActualHref": "./music_1/music_me.html",
+        "xpActualHref": "./music_2/music_xp.html"
+      }
+    ],
+    "known2009Observation": {
+      "provenance": "第七轮已保存来源，本轮仅本地复读，未重复下载。",
+      "sourceUrl": "https://web.archive.org/web/20090905060121/http://highoc-nostalgy.hp.infoseek.co.jp/music/musicroom.html",
+      "snapshotTimeUTC": "2009-09-05T06:01:21Z",
+      "firstPeriodActualHref": "./music_1/music_1.html",
+      "secondPeriodActualHref": "./music_2/music_2.html"
+    },
+    "scope": "所见2008与2009捕获的目录href不同；不知道实际改动时间，也没有证明新旧目录内容逐字相同。"
+  },
+  "additionalObservedPaths": [
+    {
+      "id": "catalog-2021-mermaid-audio-host-links",
+      "operation": "R8-CAT-011",
+      "sourceUrl": "https://web.archive.org/web/20211203070343/http://ennui.in/yoa/music/mermaid.html",
+      "snapshotTimeUTC": "2021-12-03T07:03:43Z",
+      "evidenceGrade": "L2",
+      "result": "另一首作品的发行介绍署名Music: yoa，并实际指向yasuragi的两条试听。",
+      "pageStatedEventDate": "2008年3月",
+      "actualOriginalLinks": [
+        "http://yasuragi.is.land.to/music/01_mermaid_demo.mp3",
+        "http://yasuragi.is.land.to/music/02_ikaros_demo.mp3"
+      ],
+      "scope": "只建立这份页面的署名及外链。不是两首目标音源；2008活动信息与2021捕获时间分开；不推断域所有权。"
+    },
+    {
+      "id": "catalog-yasuragi-index-only",
+      "operation": "R8-CAT-014",
+      "sourceUrl": "https://web.archive.org/cdx/search/cdx?url=http%3A%2F%2Fyasuragi.is.land.to%2Fmusic%2F&matchType=prefix&output=json&fl=timestamp%2Coriginal%2Cstatuscode%2Cmimetype%2Cdigest&collapse=urlkey&limit=100",
+      "evidenceGrade": "L2",
+      "result": "/music/公开CDX只返回一条其他ZIP记录。",
+      "indexedOriginalUrl": "http://yasuragi.is.land.to/music/kazekiri_ost.zip",
+      "indexedSnapshotTimeUTC": "2012-08-06T09:59:06Z",
+      "indexedStatusCode": "200",
+      "indexedMimeType": "application/zip",
+      "indexedOpaqueDigest": "J26LTTMDGAZOXR25JHLVPUHO7MF3JDLP",
+      "downloaded": false,
+      "scope": "只保留索引。没有建立与目标作品的关联，按父代理收束决定不下载。"
+    },
+    {
+      "id": "catalog-xp-no-target-title",
+      "operation": "R8-CAT-024",
+      "sourceUrl": "https://web.archive.org/web/20080110224052/http://highoc-nostalgy.hp.infoseek.co.jp:80/music/music_2/music_xp.html",
+      "snapshotTimeUTC": "2008-01-10T22:40:52Z",
+      "evidenceGrade": "L2",
+      "result": "另一份XP音乐表恢复成功，返回正文未列两首目标；实际包含album.html链接。",
+      "scope": "仅此捕获正文。"
+    },
+    {
+      "id": "catalog-2017-bms-no-target-title",
+      "operation": "R8-CAT-012",
+      "sourceUrl": "https://web.archive.org/web/20171030182747/http://ennui.in/yoa/music_bms.html",
+      "snapshotTimeUTC": "2017-10-30T18:27:47Z",
+      "evidenceGrade": "L2",
+      "result": "2017 BMS目录正文恢复成功，未列两首目标；可见作者公开音乐平台和托管下载外链。",
+      "scope": "仅此目录正文；没有下载其中非目标文件。"
+    }
+  ],
+  "boundedNegativeResults": [
+    {
+      "operations": [
+        "R8-CAT-001",
+        "R8-CAT-002",
+        "R8-CAT-003",
+        "R8-CAT-004",
+        "R8-CAT-016",
+        "R8-CAT-017"
+      ],
+      "evidenceGrade": "L5",
+      "scope": "2009音乐菜单两条目录URL，各首次精确Wayback Availability/CDX及Arquivo.pt URL-history。",
+      "result": "Availability={}，CDX=[]，Arquivo估计结果0。它们不覆盖2008使用的music_me/music_xp目录名。"
+    },
+    {
+      "operations": [
+        "R8-CAT-005",
+        "R8-CAT-006",
+        "R8-CAT-009"
+      ],
+      "evidenceGrade": null,
+      "scope": "旧域music_1/music_2窄前缀与旧域HTML路径索引。",
+      "result": "两个读超时、一个HTTP503；未获得可判读索引，不记为未检出。"
+    },
+    {
+      "operations": [
+        "R8-CAT-007",
+        "R8-CAT-008",
+        "R8-CAT-010"
+      ],
+      "evidenceGrade": "L5",
+      "scope": "实际UNDER/COPY/BMS菜单href的精确Availability。",
+      "result": "三条均为空。"
+    },
+    {
+      "operations": [
+        "R8-CAT-013"
+      ],
+      "evidenceGrade": "L5",
+      "scope": "mermaid页实际相对评论链接mermaid_data.html。",
+      "result": "Wayback未归档404，无实际捕获时间。"
+    },
+    {
+      "operations": [
+        "R8-CAT-025",
+        "R8-CAT-026",
+        "R8-CAT-027",
+        "R8-CAT-028",
+        "R8-CAT-030",
+        "R8-CAT-031"
+      ],
+      "evidenceGrade": "L5",
+      "scope": "2008表行实际cloudy.mid/gw.mid/cloudy.txt/gw.txt，精确CDX；另对两MIDI做一次20080207061335目标Availability。",
+      "result": "四CDX空、两Availability空；没有取得目标MIDI或歌词字节。"
+    },
+    {
+      "operations": [
+        "R8-CAT-029"
+      ],
+      "evidenceGrade": "L5",
+      "scope": "Me/XP实际链接的/music/album.html精确CDX。",
+      "result": "空数组；未找到可沿用的专辑打包页面。"
+    }
+  ],
+  "identityLimits": {
+    "sameAsFlontDoor2005File": "not established",
+    "sameAs2023Or2025Audio": "not compared",
+    "reason": "本轮新增作者目录与文件路径元数据，未取得两首旧MIDI或MP3，不根据同名、相似路径、曲长或推荐音源判断音源相同。"
+  },
+  "publicFiles": [
+    "findings.json",
+    "log.jsonl",
+    "notes.md"
+  ],
+  "excludedFromPublicDelivery": "internal目录含完整原页、完整解析和工作脚本，仅供本地复核，不进入最终交付。"
+}

@@ -1,0 +1,151 @@
+{
+  "validationDate": "2026-12-15",
+  "timezone": "Asia/Shanghai",
+  "executedAtUTC": "2026-12-15T04:17:27.934Z",
+  "pinnedCommit": "8b3ec576e7ac6f473d8b9795fc98982b329987f3",
+  "scope": "Unmodified pinned notes-store.js import and backup pure logic under Node VM",
+  "runtime": {
+    "node": "v24.24.0",
+    "platform": "linux",
+    "arch": "x64"
+  },
+  "browserUITested": false,
+  "windowsUITested": false,
+  "repositoryModified": false,
+  "networkUsedByValidation": false,
+  "checks": [
+    {
+      "name": "pinned_original_importer_and_baseline_provenance",
+      "passed": true,
+      "detail": {
+        "exactCommit": "8b3ec576e7ac6f473d8b9795fc98982b329987f3",
+        "baselineEvidenceCount": 7
+      }
+    },
+    {
+      "name": "schema_ids_statuses_and_additions_only",
+      "passed": true,
+      "detail": {
+        "incomingEvidenceCount": 14,
+        "originalEvidenceCopied": 0,
+        "siteId": "site-yoa-lineage-round7-20261215"
+      }
+    },
+    {
+      "name": "file_status_limited_to_two_current_public_previews",
+      "passed": true,
+      "detail": {
+        "verifiedFileRows": 2,
+        "originalMidiRows": 0
+      }
+    },
+    {
+      "name": "unknown_history_dates_and_actual_snapshot_times_remain_separate",
+      "passed": true,
+      "detail": {
+        "queryDate": "2026-12-15",
+        "unknownEventDatesKeptNull": 7
+      }
+    },
+    {
+      "name": "empty_collection_add",
+      "passed": true,
+      "detail": {
+        "planAction": "add",
+        "problems": [],
+        "addedSites": 1
+      }
+    },
+    {
+      "name": "add_alongside_original_card_without_change",
+      "passed": true,
+      "detail": {
+        "existingSiteCount": 1,
+        "finalSiteCount": 2,
+        "originalEvidenceCount": 7,
+        "originalCardUnchanged": true
+      }
+    },
+    {
+      "name": "reimport_same_card_is_skip_and_noop",
+      "passed": true,
+      "detail": {
+        "planAction": "skip",
+        "addedSites": 0,
+        "allCardsUnchanged": true
+      }
+    },
+    {
+      "name": "all_core_and_extra_site_evidence_fields_preserved_on_import",
+      "passed": true,
+      "detail": {
+        "evidenceRowsFullyEqual": 14,
+        "extraFieldsChecked": [
+          "evidenceGrade",
+          "sourceGradeScope",
+          "sourceResponse",
+          "supportingLinks",
+          "sourceRevisionDate",
+          "platformMetadata",
+          "artifactValidation",
+          "observedLink",
+          "retrievalChecks"
+        ],
+        "allDatesUrlsHashesAndLimitsPreserved": true
+      }
+    },
+    {
+      "name": "pure_logic_backup_roundtrip_preserves_all_fields",
+      "passed": true,
+      "detail": {
+        "restoredSiteCount": 2,
+        "restoredEvidenceCounts": [
+          7,
+          14
+        ],
+        "allFieldsEqual": true
+      }
+    },
+    {
+      "name": "input_files_and_payloads_unchanged",
+      "passed": true,
+      "detail": {
+        "sourceFilesUnchanged": true,
+        "originalPayloadsUnchanged": true
+      }
+    }
+  ],
+  "limitations": [
+    "Does not test browser DOM, native file chooser, localStorage persistence or Windows.",
+    "Does not independently repeat network requests or audio decoding; those are separately recorded research checks.",
+    "Additional evidence fields survive initial import and pure-logic backup round-trip. The pinned single-card sameContent comparison uses core fields only, so changing only extra metadata may still be classified as skip.",
+    "Only additions to a separate new site ID are tested; original seven evidence records are neither rewritten nor merged."
+  ],
+  "inputs": {
+    "importer": {
+      "path": "baseline/notes-store.js",
+      "bytes": 25352,
+      "sha256": "3db9ea547ee1815db96270800df7a37b7e93533fe55042b59ec5f1dc77962aab",
+      "gitBlobSha1": "abb3b0aad9c34f8d168f8bd1037963c95180569a"
+    },
+    "baseline": {
+      "path": "baseline/yoa-lineage-card.json",
+      "bytes": 6323,
+      "sha256": "25b422cadede91360faf330168bd5b3bab455c59d5fd48291491b621bc1d0749",
+      "gitBlobSha1": "672235796f40a8bcdc770a5e84ee2425705e3df0"
+    },
+    "card": {
+      "path": "deliverables/yoa-lineage-additions-2026-12-15.json",
+      "bytes": 29950,
+      "sha256": "56705d0a0827fa4b3b0ff5e435bd0ae75597a86512dc7431ee4df9c92e776903"
+    }
+  },
+  "passed": true,
+  "summary": {
+    "checksPassed": 10,
+    "checksFailed": 0,
+    "additions": 14,
+    "originalEvidenceUntouched": 7,
+    "verifiedPublicPreviews": 2
+  }
+}

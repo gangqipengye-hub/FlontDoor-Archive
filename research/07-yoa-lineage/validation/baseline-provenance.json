@@ -1,0 +1,19 @@
+{
+  "commit": "8b3ec576e7ac6f473d8b9795fc98982b329987f3",
+  "files": [
+    {
+      "path": "baseline/notes-store.js",
+      "git_blob_sha1": "abb3b0aad9c34f8d168f8bd1037963c95180569a",
+      "sha256": "3db9ea547ee1815db96270800df7a37b7e93533fe55042b59ec5f1dc77962aab",
+      "bytes": 25352,
+      "matched_pinned_blob": true
+    },
+    {
+      "path": "baseline/yoa-lineage-card.json",
+      "git_blob_sha1": "672235796f40a8bcdc770a5e84ee2425705e3df0",
+      "sha256": "25b422cadede91360faf330168bd5b3bab455c59d5fd48291491b621bc1d0749",
+      "bytes": 6323,
+      "matched_pinned_blob": true
+    }
+  ]
+}
