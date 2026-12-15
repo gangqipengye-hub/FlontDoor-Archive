@@ -1,0 +1,812 @@
+{
+  "schemaVersion": "0.1.0",
+  "exportedAt": "2026-12-15T05:00:58Z",
+  "timezoneNote": "核查日期为2026-12-15（Asia/Shanghai）。实际Wayback捕获时间保留UTC；发行日与视频上传日分开；未知事件日期留空。未恢复旧音源、未实际播放本轮视频、未做音频同一性比对。",
+  "kind": "custom-site",
+  "site": {
+    "id": "site-yoa-lineage-round8-20261215",
+    "name": "yoa 两首作品｜第八轮：2008曲目表与单曲入口",
+    "summary": "本卡仅含8条新增记录，独立于最初7条和第七轮14条。恢复2008作者Me曲目表及两首各自MIDI／MP3／歌词实际href，补足2008/2009菜单差异、其他作品托管线索、作者外链自述和两条作者来源链明确的2025版YouTube单曲入口。目录与平台元数据可核查，旧MIDI／MP3／歌词字节仍未取得；没有音源同一性结论。",
+    "isTestSample": false,
+    "unverified": false,
+    "createdAt": "2026-12-15T05:00:58Z",
+    "updatedAt": "2026-12-15T05:00:58Z",
+    "research": {
+      "checkedDate": "2026-12-15",
+      "timezone": "Asia/Shanghai",
+      "baselineCommit": "441a6ebecae04c5bbcac17ed0dd3f221a8f7cb46",
+      "importerCommit": "8b3ec576e7ac6f473d8b9795fc98982b329987f3",
+      "previousSiteIds": [
+        "site-yoa-lineage-20261208",
+        "site-yoa-lineage-round7-20261215"
+      ],
+      "additionOnly": true,
+      "previousEvidenceCopied": 0,
+      "originalMidiRecoveredThisRound": 0,
+      "oldMp3RecoveredThisRound": 0,
+      "newAudioFilesRetrieved": 0,
+      "audioPlaybackPerformed": false,
+      "audioIdentityComparisonsPerformed": 0,
+      "newAuthorLinkedYouTubeEntries": 2,
+      "audioIncluded": false,
+      "sourceFullPagesIncluded": false
+    },
+    "evidenceGradePolicy": {
+      "L1": "仅所列网页或作者自述可核查，不自动代表目标文件恢复。",
+      "L2": "目录、真实href、平台或档案元数据；音乐文件身份未核验。",
+      "L5": "仅本次所列查询未检出，不证明从未存在。",
+      "访问受阻": "超时、503及工具失败单列，等级留空。"
+    }
+  },
+  "evidence": [
+    {
+      "id": "ev-yoa-r8-menu-2008",
+      "title": "【L2】2008真实菜单使用music_me/music_xp；与2009所见路径不同",
+      "claim": "2008年1月、4月、8月三份作者音乐菜单实际链接music_1/music_me.html与music_2/music_xp.html；第七轮2009捕获使用music_1.html/music_2.html。只确认所见捕获链接不同，不推定实际改动日或目录内容相同。",
+      "status": "仅有目录/跳转",
+      "source": "https://web.archive.org/web/20080113193119/http://highoc-nostalgy.hp.infoseek.co.jp:80/music/musicroom.html",
+      "originalUrl": "http://highoc-nostalgy.hp.infoseek.co.jp:80/music/musicroom.html",
+      "archiveUrl": "https://web.archive.org/web/20080113193119/http://highoc-nostalgy.hp.infoseek.co.jp:80/music/musicroom.html",
+      "dateType": "snapshot",
+      "eventDate": null,
+      "snapshotTime": "2008-01-13 19:31:19 UTC",
+      "queryTime": "2026-12-15（Asia/Shanghai；第八轮检索日）",
+      "evidenceGrade": "L2",
+      "sourceGradeScope": "历史菜单及真实href；不代表目标音乐文件已恢复。",
+      "audioIdentityVerified": false,
+      "audioRetrievedThisRound": false,
+      "menuObservations": {
+        "evidenceGrade": "L2",
+        "observations2008": [
+          {
+            "operation": "R8-CAT-018",
+            "sourceUrl": "https://web.archive.org/web/20080113193119/http://highoc-nostalgy.hp.infoseek.co.jp:80/music/musicroom.html",
+            "snapshotTimeUTC": "2008-01-13T19:31:19Z",
+            "responseSha256": "12a0488474f0fcb39a408080fc93ba81e0295e1e2fba6161baed650700986487",
+            "meActualHref": "./music_1/music_me.html",
+            "xpActualHref": "./music_2/music_xp.html"
+          },
+          {
+            "operation": "R8-CAT-019",
+            "sourceUrl": "https://web.archive.org/web/20080423052356/http://highoc-nostalgy.hp.infoseek.co.jp:80/music/musicroom.html",
+            "snapshotTimeUTC": "2008-04-23T05:23:56Z",
+            "responseSha256": "ba86454b23105e1c525e1db4c16f4dbf1a513c96bda643359983462ac0b58ee7",
+            "meActualHref": "./music_1/music_me.html",
+            "xpActualHref": "./music_2/music_xp.html"
+          },
+          {
+            "operation": "R8-CAT-020",
+            "sourceUrl": "https://web.archive.org/web/20080828130705/http://highoc-nostalgy.hp.infoseek.co.jp/music/musicroom.html",
+            "snapshotTimeUTC": "2008-08-28T13:07:05Z",
+            "responseSha256": "618542ea2e0dcf0deff840e72f23a97fea34c8a2dcec7c0b5827f311f7905c53",
+            "meActualHref": "./music_1/music_me.html",
+            "xpActualHref": "./music_2/music_xp.html"
+          }
+        ],
+        "known2009Observation": {
+          "provenance": "第七轮已保存来源，本轮仅本地复读，未重复下载。",
+          "sourceUrl": "https://web.archive.org/web/20090905060121/http://highoc-nostalgy.hp.infoseek.co.jp/music/musicroom.html",
+          "snapshotTimeUTC": "2009-09-05T06:01:21Z",
+          "firstPeriodActualHref": "./music_1/music_1.html",
+          "secondPeriodActualHref": "./music_2/music_2.html"
+        },
+        "scope": "所见2008与2009捕获的目录href不同；不知道实际改动时间，也没有证明新旧目录内容逐字相同。"
+      }
+    },
+    {
+      "id": "ev-yoa-r8-cloudy-2008",
+      "title": "【L2】2008作者曲目表《Cloudy Window》：MIDI／MP3／歌词真实链接，文件未恢复",
+      "claim": "2008-02-07作者Me曲目表在《Cloudy Window》同一行列出cloudy.mid、cloudy.mp3、cloudy.txt，曲风为Rainy pop，推荐音源标XG；网页没有base覆盖，相对链接位于music/music_1/。页首把本分区制作工具自述为MIDIFlick、XG推荐设备列为YAMAHA S-YXG50。这些是作者网页的目录和推荐配置；没有取得音乐/歌词字节，未检验MIDI内部消息。作者页没有FlontDoor旧编号，不能据此认定等于2005原件或后来发行音源。",
+      "status": "仅有目录/跳转",
+      "source": "https://web.archive.org/web/20080207061335/http://highoc-nostalgy.hp.infoseek.co.jp:80/music/music_1/music_me.html",
+      "originalUrl": "http://highoc-nostalgy.hp.infoseek.co.jp:80/music/music_1/music_me.html",
+      "archiveUrl": "https://web.archive.org/web/20080207061335/http://highoc-nostalgy.hp.infoseek.co.jp:80/music/music_1/music_me.html",
+      "dateType": "snapshot",
+      "eventDate": null,
+      "snapshotTime": "2008-02-07 06:13:35 UTC",
+      "queryTime": "2026-12-15（Asia/Shanghai；第八轮检索日）",
+      "evidenceGrade": "L2",
+      "sourceGradeScope": "作者目录同一表行明确列题名、曲风、推荐音源及三个真实链接；不等于恢复该链接文件，也不证明与2005/2023/2025版本相同。",
+      "audioIdentityVerified": false,
+      "audioRetrievedThisRound": false,
+      "sourceResponse": {
+        "operation": "R8-CAT-023",
+        "pageHeading": "yoa's Music Room (Me)",
+        "originalUrl": "http://highoc-nostalgy.hp.infoseek.co.jp:80/music/music_1/music_me.html",
+        "normalizedOriginalUrl": "http://highoc-nostalgy.hp.infoseek.co.jp/music/music_1/music_me.html",
+        "replayUrl": "https://web.archive.org/web/20080207061335/http://highoc-nostalgy.hp.infoseek.co.jp:80/music/music_1/music_me.html",
+        "snapshotTimeUTC": "2008-02-07T06:13:35Z",
+        "requestedSnapshotTimestamp": "20080207061335",
+        "mementoDatetime": "2008-02-07T06:13:35Z",
+        "httpStatus": 200,
+        "responseSha256": "4d2c54f2b61f85b9e338928b5017a2e1440c382368402f1217a15473160db045",
+        "sha256Subject": "本次HTTP响应正文含Wayback包装，不是MIDI或MP3哈希。",
+        "decoding": "CP932 strict，正文无替换字符",
+        "baseTagPresent": false,
+        "sameTableRowAssociationsVerified": true,
+        "independentLocalReview": "github_sync_review已独立确认响应哈希、CP932解码、两表行/六href、页首陈述及无base。"
+      },
+      "observedTrack": {
+        "title": "Cloudy Window",
+        "archiveRecordContext": {
+          "recordId": 3868,
+          "basis": "任务指定的研究对象；作者目录本身不载FlontDoor编号。"
+        },
+        "sourceOperation": "R8-CAT-023",
+        "sourceUrl": "https://web.archive.org/web/20080207061335/http://highoc-nostalgy.hp.infoseek.co.jp:80/music/music_1/music_me.html",
+        "snapshotTimeUTC": "2008-02-07T06:13:35Z",
+        "evidenceGrade": "L2",
+        "gradeScope": "作者目录同一表行明确列题名、曲风、推荐音源及三个真实链接；不等于恢复该链接文件，也不证明与2005/2023/2025版本相同。",
+        "genre": "Rainy pop",
+        "recommendedSoundSystem": "XG",
+        "authorCommentParaphrase": "作者说明曾在脑中用约三年构思此曲；没有给出起止年份。",
+        "links": {
+          "lyrics": {
+            "href": "cloudy.txt",
+            "resolvedOriginalUrl": "http://highoc-nostalgy.hp.infoseek.co.jp:80/music/music_1/cloudy.txt",
+            "normalizedOriginalUrl": "http://highoc-nostalgy.hp.infoseek.co.jp/music/music_1/cloudy.txt",
+            "columnLabel": "歌詞",
+            "verification": {
+              "operations": [
+                "R8-CAT-027"
+              ],
+              "cdxResult": [],
+              "bytesRetrieved": false,
+              "evidenceGrade": "L5",
+              "scope": "仅此实际歌词URL的公开精确CDX；未取歌词正文。"
+            }
+          },
+          "midi": {
+            "href": "cloudy.mid",
+            "resolvedOriginalUrl": "http://highoc-nostalgy.hp.infoseek.co.jp:80/music/music_1/cloudy.mid",
+            "normalizedOriginalUrl": "http://highoc-nostalgy.hp.infoseek.co.jp/music/music_1/cloudy.mid",
+            "columnLabel": "MIDI",
+            "verification": {
+              "operations": [
+                "R8-CAT-025",
+                "R8-CAT-030"
+              ],
+              "cdxResult": [],
+              "availabilityResult": {},
+              "bytesRetrieved": false,
+              "evidenceGrade": "L5",
+              "scope": "仅这条实际旧URL的公开精确CDX及一次Availability查询；不否认历史发布或其他副本。"
+            }
+          },
+          "mp3": {
+            "href": "cloudy.mp3",
+            "resolvedOriginalUrl": "http://highoc-nostalgy.hp.infoseek.co.jp:80/music/music_1/cloudy.mp3",
+            "normalizedOriginalUrl": "http://highoc-nostalgy.hp.infoseek.co.jp/music/music_1/cloudy.mp3",
+            "columnLabel": "mp3(LQ)",
+            "verification": {
+              "handledByBranch": "mirrors",
+              "bytesRetrievedByCatalogBranch": false,
+              "note": "由public_listening分支记录精确MP3检索，详见其日志；本分支不重复计数。"
+            }
+          }
+        }
+      },
+      "pageLevelStatements": {
+        "sourceOperation": "R8-CAT-023",
+        "evidenceGrade": "L2",
+        "authorStatesAllWorksInThisSectionCreatedWith": "MIDIFlick",
+        "xgRecommendationSourceSpelling": "YAMAHA SoftSyhthesizer S-YXG50",
+        "xgRecommendationNormalizedDeviceName": "YAMAHA S-YXG50",
+        "mp3ColumnDescription": "页面将MP3列标为LQ，并建议无推荐设备的听众使用低音质MP3。",
+        "scope": "制作软件是作者自述，设备是推荐音源；未取得MIDI，未检验SysEx，不能推断实际录音音色或编码参数。"
+      }
+    },
+    {
+      "id": "ev-yoa-r8-weekday-2008",
+      "title": "【L2】2008作者曲目表《週休５日》：MIDI／MP3／歌词真实链接，文件未恢复",
+      "claim": "2008-02-07作者Me曲目表在《週休５日》同一行列出gw.mid、gw.mp3、gw.txt，曲风为piano ambient pop，推荐音源标XG；网页没有base覆盖，相对链接位于music/music_1/。页首把本分区制作工具自述为MIDIFlick、XG推荐设备列为YAMAHA S-YXG50。这些是作者网页的目录和推荐配置；没有取得音乐/歌词字节，未检验MIDI内部消息。作者页没有FlontDoor旧编号，不能据此认定等于2005原件或后来发行音源。",
+      "status": "仅有目录/跳转",
+      "source": "https://web.archive.org/web/20080207061335/http://highoc-nostalgy.hp.infoseek.co.jp:80/music/music_1/music_me.html",
+      "originalUrl": "http://highoc-nostalgy.hp.infoseek.co.jp:80/music/music_1/music_me.html",
+      "archiveUrl": "https://web.archive.org/web/20080207061335/http://highoc-nostalgy.hp.infoseek.co.jp:80/music/music_1/music_me.html",
+      "dateType": "snapshot",
+      "eventDate": null,
+      "snapshotTime": "2008-02-07 06:13:35 UTC",
+      "queryTime": "2026-12-15（Asia/Shanghai；第八轮检索日）",
+      "evidenceGrade": "L2",
+      "sourceGradeScope": "作者目录同一表行明确列题名、曲风、推荐音源及三个真实链接；不等于恢复该链接文件，也不证明与2005/2023/2025版本相同。",
+      "audioIdentityVerified": false,
+      "audioRetrievedThisRound": false,
+      "sourceResponse": {
+        "operation": "R8-CAT-023",
+        "pageHeading": "yoa's Music Room (Me)",
+        "originalUrl": "http://highoc-nostalgy.hp.infoseek.co.jp:80/music/music_1/music_me.html",
+        "normalizedOriginalUrl": "http://highoc-nostalgy.hp.infoseek.co.jp/music/music_1/music_me.html",
+        "replayUrl": "https://web.archive.org/web/20080207061335/http://highoc-nostalgy.hp.infoseek.co.jp:80/music/music_1/music_me.html",
+        "snapshotTimeUTC": "2008-02-07T06:13:35Z",
+        "requestedSnapshotTimestamp": "20080207061335",
+        "mementoDatetime": "2008-02-07T06:13:35Z",
+        "httpStatus": 200,
+        "responseSha256": "4d2c54f2b61f85b9e338928b5017a2e1440c382368402f1217a15473160db045",
+        "sha256Subject": "本次HTTP响应正文含Wayback包装，不是MIDI或MP3哈希。",
+        "decoding": "CP932 strict，正文无替换字符",
+        "baseTagPresent": false,
+        "sameTableRowAssociationsVerified": true,
+        "independentLocalReview": "github_sync_review已独立确认响应哈希、CP932解码、两表行/六href、页首陈述及无base。"
+      },
+      "observedTrack": {
+        "title": "週休５日",
+        "archiveRecordContext": {
+          "recordId": 3902,
+          "basis": "任务指定的研究对象；作者目录本身不载FlontDoor编号。"
+        },
+        "sourceOperation": "R8-CAT-023",
+        "sourceUrl": "https://web.archive.org/web/20080207061335/http://highoc-nostalgy.hp.infoseek.co.jp:80/music/music_1/music_me.html",
+        "snapshotTimeUTC": "2008-02-07T06:13:35Z",
+        "evidenceGrade": "L2",
+        "gradeScope": "作者目录同一表行明确列题名、曲风、推荐音源及三个真实链接；不等于恢复该链接文件，也不证明与2005/2023/2025版本相同。",
+        "genre": "piano ambient pop",
+        "recommendedSoundSystem": "XG",
+        "authorCommentParaphrase": "作者简注将此曲放在间歇连休之间的忧郁情绪中。",
+        "links": {
+          "lyrics": {
+            "href": "gw.txt",
+            "resolvedOriginalUrl": "http://highoc-nostalgy.hp.infoseek.co.jp:80/music/music_1/gw.txt",
+            "normalizedOriginalUrl": "http://highoc-nostalgy.hp.infoseek.co.jp/music/music_1/gw.txt",
+            "columnLabel": "歌詞",
+            "verification": {
+              "operations": [
+                "R8-CAT-028"
+              ],
+              "cdxResult": [],
+              "bytesRetrieved": false,
+              "evidenceGrade": "L5",
+              "scope": "仅此实际歌词URL的公开精确CDX；未取歌词正文。"
+            }
+          },
+          "midi": {
+            "href": "gw.mid",
+            "resolvedOriginalUrl": "http://highoc-nostalgy.hp.infoseek.co.jp:80/music/music_1/gw.mid",
+            "normalizedOriginalUrl": "http://highoc-nostalgy.hp.infoseek.co.jp/music/music_1/gw.mid",
+            "columnLabel": "MIDI",
+            "verification": {
+              "operations": [
+                "R8-CAT-026",
+                "R8-CAT-031"
+              ],
+              "cdxResult": [],
+              "availabilityResult": {},
+              "bytesRetrieved": false,
+              "evidenceGrade": "L5",
+              "scope": "仅这条实际旧URL的公开精确CDX及一次Availability查询；不否认历史发布或其他副本。"
+            }
+          },
+          "mp3": {
+            "href": "gw.mp3",
+            "resolvedOriginalUrl": "http://highoc-nostalgy.hp.infoseek.co.jp:80/music/music_1/gw.mp3",
+            "normalizedOriginalUrl": "http://highoc-nostalgy.hp.infoseek.co.jp/music/music_1/gw.mp3",
+            "columnLabel": "mp3(LQ)",
+            "verification": {
+              "handledByBranch": "mirrors",
+              "bytesRetrievedByCatalogBranch": false,
+              "note": "由public_listening分支记录精确MP3检索，详见其日志；本分支不重复计数。"
+            }
+          }
+        }
+      },
+      "pageLevelStatements": {
+        "sourceOperation": "R8-CAT-023",
+        "evidenceGrade": "L2",
+        "authorStatesAllWorksInThisSectionCreatedWith": "MIDIFlick",
+        "xgRecommendationSourceSpelling": "YAMAHA SoftSyhthesizer S-YXG50",
+        "xgRecommendationNormalizedDeviceName": "YAMAHA S-YXG50",
+        "mp3ColumnDescription": "页面将MP3列标为LQ，并建议无推荐设备的听众使用低音质MP3。",
+        "scope": "制作软件是作者自述，设备是推荐音源；未取得MIDI，未检验SysEx，不能推断实际录音音色或编码参数。"
+      }
+    },
+    {
+      "id": "ev-yoa-r8-external-host",
+      "title": "【L2】作者旧页与BMS目录使用yasuragi托管链接；尚未关联目标音源",
+      "claim": "另一首署名yoa的作品介绍页实际链接yasuragi.is.land.to/music/中的两段试听，2012 fdist BMS页也使用该域名下的真实下载href。它们提供托管关系线索；未证明作者拥有该域，未把这些其他作品当成两首目标。",
+      "status": "仅有目录/跳转",
+      "source": "https://web.archive.org/web/20211203070343/http://ennui.in/yoa/music/mermaid.html",
+      "originalUrl": "http://ennui.in/yoa/music/mermaid.html",
+      "archiveUrl": "https://web.archive.org/web/20211203070343/http://ennui.in/yoa/music/mermaid.html",
+      "dateType": "snapshot",
+      "eventDate": null,
+      "snapshotTime": "2021-12-03 07:03:43 UTC",
+      "queryTime": "2026-12-15（Asia/Shanghai；第八轮检索日）",
+      "evidenceGrade": "L2",
+      "sourceGradeScope": "只建立这份页面的署名及外链。不是两首目标音源；2008活动信息与2021捕获时间分开；不推断域所有权。",
+      "audioIdentityVerified": false,
+      "audioRetrievedThisRound": false,
+      "sourceEventDateText": "2008年3月",
+      "observedLinks": [
+        "http://yasuragi.is.land.to/music/01_mermaid_demo.mp3",
+        "http://yasuragi.is.land.to/music/02_ikaros_demo.mp3"
+      ],
+      "supportingSources": [
+        {
+          "id": "RF-F02",
+          "title": "2012 BMS目录实际使用yasuragi下载域名",
+          "evidenceGrade": "L1",
+          "sourceOperation": "RF-H07",
+          "source": "https://web.archive.org/web/20120806095952/http://fdist.ps.land.to/bms/music_bms.html",
+          "originalUrl": "http://fdist.ps.land.to/bms/music_bms.html",
+          "snapshotTime": "2012-08-06T09:59:52Z",
+          "eventDate": null,
+          "claim": "2012目录的实际下载href含yasuragi.is.land.to/bms/，并链接旧TmBox试听；这是一条可追查的镜像/托管关系线索。",
+          "limits": "正文未命中两首题名、gw.mid、ewyn或旧编号；BMS作品不能凭作者关系等同目标。新域名根CDX请求超时；未查询/music/，该路径由其他分支处理。",
+          "supportingFile": "observed-bms-links.json",
+          "responseSha256": "67ae0aede311ea7cb70d5cfe21b8be3f073ff6ca23b62a7c35856473ed4d9b32"
+        }
+      ],
+      "indexObservation": {
+        "id": "catalog-yasuragi-index-only",
+        "operation": "R8-CAT-014",
+        "sourceUrl": "https://web.archive.org/cdx/search/cdx?url=http%3A%2F%2Fyasuragi.is.land.to%2Fmusic%2F&matchType=prefix&output=json&fl=timestamp%2Coriginal%2Cstatuscode%2Cmimetype%2Cdigest&collapse=urlkey&limit=100",
+        "evidenceGrade": "L2",
+        "result": "/music/公开CDX只返回一条其他ZIP记录。",
+        "indexedOriginalUrl": "http://yasuragi.is.land.to/music/kazekiri_ost.zip",
+        "indexedSnapshotTimeUTC": "2012-08-06T09:59:06Z",
+        "indexedStatusCode": "200",
+        "indexedMimeType": "application/zip",
+        "indexedOpaqueDigest": "J26LTTMDGAZOXR25JHLVPUHO7MF3JDLP",
+        "downloaded": false,
+        "scope": "只保留索引。没有建立与目标作品的关联，按父代理收束决定不下载。"
+      }
+    },
+    {
+      "id": "ev-yoa-r8-author-origin-link",
+      "title": "【L1】2012作者外链页直接称MIDIFlick／FlontDoor为DTM原点",
+      "claim": "作者外链页直接描述MIDIFlick／FlontDoor与自身DTM经历的关系，实际链接原站及GeoCities避难所。该页未列两首作品编号或文件，不能凭社区关系确定音源同一。",
+      "status": "使用迹象",
+      "source": "https://web.archive.org/web/20120806095521/http://ennui.in/yoa/linkpage.html",
+      "originalUrl": "http://ennui.in/yoa/linkpage.html",
+      "archiveUrl": "https://web.archive.org/web/20120806095521/http://ennui.in/yoa/linkpage.html",
+      "dateType": "snapshot",
+      "eventDate": null,
+      "snapshotTime": "2012-08-06 09:55:21 UTC",
+      "queryTime": "2026-12-15（Asia/Shanghai；第八轮检索日）",
+      "evidenceGrade": "L1",
+      "sourceGradeScope": "仅2012捕获作者网页中原点描述及出站链接。",
+      "audioIdentityVerified": false,
+      "audioRetrievedThisRound": false,
+      "sourceResponse": {
+        "id": "R8-MIR-H01",
+        "queryTimeUTC": "2026-12-15T04:44:32.851537Z",
+        "source": "https://web.archive.org/web/20120806095513/http://ennui.in/yoa/linkpage.html",
+        "httpStatus": 200,
+        "finalUrl": "https://web.archive.org/web/20120806095521/http://ennui.in/yoa/linkpage.html",
+        "contentType": "text/html",
+        "bytes": 13908,
+        "sha256": "696833f5f5251e278c4a892797b519f9b30d3e3af77b95b8c66db2505fabbe1b"
+      },
+      "observedLinks": [
+        "http://www.rukaf.net/flontdoor/",
+        "http://music.geocities.jp/xhqjs083/flont_door/"
+      ]
+    },
+    {
+      "id": "ev-yoa-r8-youtube-weekday",
+      "title": "【L2】《週休５日（20年後）》作者来源链明确的YouTube单曲入口；未播放",
+      "claim": "作者现页实际链接的公开曲目表把《週休５日（20年後）》指向此YouTube单曲。watch页及oEmbed可读，频道为自动生成的Release - Topic，发行说明为2025-10-26，视频上传字段为2026-04-24。播放器OK仅为元数据，本轮未播放、下载或比对音频；不以题名或时长推断与早期作品文件相同。",
+      "status": "仅有目录/跳转",
+      "source": "https://www.youtube.com/watch?v=Zt5v4yn9tnE",
+      "originalUrl": "https://www.youtube.com/watch?v=Zt5v4yn9tnE",
+      "dateType": "event",
+      "eventDate": "2025-10-26",
+      "snapshotTime": null,
+      "queryTime": "2026-12-15（Asia/Shanghai；第八轮检索日）",
+      "evidenceGrade": "L2",
+      "sourceGradeScope": "官方来源链、单曲目录及YouTube元数据；不代表已试听或已取得任何原始MIDI。",
+      "audioIdentityVerified": false,
+      "audioRetrievedThisRound": false,
+      "eventDateMeaning": "YouTube发行说明的Released on字段；不是视频上传日期。",
+      "sourceChain": [
+        {
+          "source": {
+            "id": "R8-MIR-H07",
+            "queryTimeUTC": "2026-12-15T04:46:35.422193Z",
+            "source": "https://raymaykikou.com/aboutus.html",
+            "httpStatus": 200,
+            "finalUrl": "https://raymaykikou.com/aboutus.html",
+            "contentType": "text/html",
+            "bytes": 17326,
+            "sha256": "64d2ac1d0c69ae29825e75cb0deddfe7401dc9075fa5d4418ce8f43d9094a9f7"
+          },
+          "actualHref": "https://docs.google.com/spreadsheets/d/1ufmgkF-5QLDv1Rv2HTWMCob_IWK8PqI0_weO-LnAeng",
+          "nearbyLabel": "ガイドライン適用楽曲リスト"
+        },
+        {
+          "source": {
+            "id": "R8-MIR-H08",
+            "queryTimeUTC": "2026-12-15T04:47:11.073533Z",
+            "source": "https://docs.google.com/spreadsheets/d/1ufmgkF-5QLDv1Rv2HTWMCob_IWK8PqI0_weO-LnAeng",
+            "httpStatus": 200,
+            "finalUrl": "https://docs.google.com/spreadsheets/d/1ufmgkF-5QLDv1Rv2HTWMCob_IWK8PqI0_weO-LnAeng/edit",
+            "contentType": "text/html; charset=utf-8",
+            "bytes": 364017,
+            "sha256": "9375ab1d106c466f1a4f2796a6d50f1225d1f71416f20f010bfbd7dce9f27967"
+          },
+          "sheetRow": 26,
+          "actualYouTubeCellValue": "https://www.youtube.com/watch?v=Zt5v4yn9tnE"
+        },
+        {
+          "source": {
+            "id": "R8-MIR-H09",
+            "queryTimeUTC": "2026-12-15T04:48:14.165725Z",
+            "source": "https://www.youtube.com/watch?v=Zt5v4yn9tnE",
+            "httpStatus": 200,
+            "finalUrl": "https://www.youtube.com/watch?v=Zt5v4yn9tnE",
+            "contentType": "text/html; charset=utf-8",
+            "bytes": 1349740,
+            "sha256": "e2930ec769c2e0be7b86bc52a7a18fc67c228c4521667dd67e3bc9af654792fe"
+          }
+        },
+        {
+          "source": {
+            "id": "R8-MIR-H11",
+            "queryTimeUTC": "2026-12-15T04:48:14.028869Z",
+            "source": "https://www.youtube.com/oembed?url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DZt5v4yn9tnE&format=json",
+            "httpStatus": 200,
+            "finalUrl": "https://www.youtube.com/oembed?url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DZt5v4yn9tnE&format=json",
+            "contentType": "application/json",
+            "bytes": 855,
+            "sha256": "3e95991ceac99f0460dc9f14a0799368cd32fe6076a95565074bcf1b385a47ff"
+          }
+        }
+      ],
+      "officialListing": {
+        "row": 26,
+        "youtube": "https://www.youtube.com/watch?v=Zt5v4yn9tnE",
+        "salesLink": "https://dawnsystem.booth.pm/items/7441917",
+        "distributionLink": "https://link-map.jp/links/6BzcwuEd",
+        "announcementYear": "2025",
+        "albumArtist": "dawn-system",
+        "albumTitle": "夜明けを探す旅の追想曲",
+        "trackTitle": "週休５日（20年後）",
+        "displayAuthor": "dawn-system",
+        "bpm": null,
+        "lyricist": "yoa",
+        "composer": "yoa",
+        "arranger": "うしろぎよあ",
+        "vocalist": "花隈千冬",
+        "performer": "-"
+      },
+      "platformMetadata": {
+        "videoId": "Zt5v4yn9tnE",
+        "title": "週休５日（20年後）",
+        "lengthSecondsAsMetadata": 96,
+        "channelName": "Release - Topic",
+        "channelId": "UCu7iVw2qMWY7M95cZg5yeUg",
+        "channelUrl": "https://www.youtube.com/channel/UCu7iVw2qMWY7M95cZg5yeUg",
+        "distributionProvider": "BWRECORDS",
+        "releaseDate": "2025-10-26",
+        "publishDateRaw": "2026-04-24T08:02:15-07:00",
+        "uploadDateRaw": "2026-04-24T08:02:15-07:00",
+        "isPrivate": false,
+        "isUnlisted": false,
+        "playabilityStatus": "OK",
+        "playableInEmbed": true,
+        "autoGeneratedByYouTube": true,
+        "lyricist": "うしろぎよあ",
+        "composer": "yoa",
+        "arranger": "うしろぎよあ"
+      },
+      "oEmbedMetadata": {
+        "title": "週休５日（20年後）",
+        "author_name": "Release - Topic",
+        "author_url": "https://www.youtube.com/channel/UCu7iVw2qMWY7M95cZg5yeUg",
+        "type": "video",
+        "provider_name": "YouTube",
+        "provider_url": "https://www.youtube.com/"
+      },
+      "sourceCreditDifference": "表中作词为yoa；YouTube说明作词为うしろぎよあ。逐源保留，未将字段改写成一致。",
+      "limitations": [
+        "Release - Topic是本次响应中的自动生成发行频道，并非第七轮发现的dawn-system自营频道。",
+        "2025-10-26是说明列出的发行日期；2026-04-24是视频上传/发布元数据日期。",
+        "playabilityStatus=OK及oEmbed HTTP200不等于实际播放成功。",
+        "未下载音频，未听辨，未与2005 MIDI或Apple短试听做字节、旋律、速度、音色等比对。",
+        "不以相同题名或96/317秒时长推断与早期音源同一。"
+      ]
+    },
+    {
+      "id": "ev-yoa-r8-youtube-cloudy",
+      "title": "【L2】《Cloudy Window ～曇った窓ガラス～》作者来源链明确的YouTube单曲入口；未播放",
+      "claim": "作者现页实际链接的公开曲目表把《Cloudy Window ～曇った窓ガラス～》指向此YouTube单曲。watch页及oEmbed可读，频道为自动生成的Release - Topic，发行说明为2025-10-26，视频上传字段为2026-04-24。播放器OK仅为元数据，本轮未播放、下载或比对音频；不以题名或时长推断与早期作品文件相同。",
+      "status": "仅有目录/跳转",
+      "source": "https://www.youtube.com/watch?v=M9cVm6221OE",
+      "originalUrl": "https://www.youtube.com/watch?v=M9cVm6221OE",
+      "dateType": "event",
+      "eventDate": "2025-10-26",
+      "snapshotTime": null,
+      "queryTime": "2026-12-15（Asia/Shanghai；第八轮检索日）",
+      "evidenceGrade": "L2",
+      "sourceGradeScope": "官方来源链、单曲目录及YouTube元数据；不代表已试听或已取得任何原始MIDI。",
+      "audioIdentityVerified": false,
+      "audioRetrievedThisRound": false,
+      "eventDateMeaning": "YouTube发行说明的Released on字段；不是视频上传日期。",
+      "sourceChain": [
+        {
+          "source": {
+            "id": "R8-MIR-H07",
+            "queryTimeUTC": "2026-12-15T04:46:35.422193Z",
+            "source": "https://raymaykikou.com/aboutus.html",
+            "httpStatus": 200,
+            "finalUrl": "https://raymaykikou.com/aboutus.html",
+            "contentType": "text/html",
+            "bytes": 17326,
+            "sha256": "64d2ac1d0c69ae29825e75cb0deddfe7401dc9075fa5d4418ce8f43d9094a9f7"
+          },
+          "actualHref": "https://docs.google.com/spreadsheets/d/1ufmgkF-5QLDv1Rv2HTWMCob_IWK8PqI0_weO-LnAeng",
+          "nearbyLabel": "ガイドライン適用楽曲リスト"
+        },
+        {
+          "source": {
+            "id": "R8-MIR-H08",
+            "queryTimeUTC": "2026-12-15T04:47:11.073533Z",
+            "source": "https://docs.google.com/spreadsheets/d/1ufmgkF-5QLDv1Rv2HTWMCob_IWK8PqI0_weO-LnAeng",
+            "httpStatus": 200,
+            "finalUrl": "https://docs.google.com/spreadsheets/d/1ufmgkF-5QLDv1Rv2HTWMCob_IWK8PqI0_weO-LnAeng/edit",
+            "contentType": "text/html; charset=utf-8",
+            "bytes": 364017,
+            "sha256": "9375ab1d106c466f1a4f2796a6d50f1225d1f71416f20f010bfbd7dce9f27967"
+          },
+          "sheetRow": 28,
+          "actualYouTubeCellValue": "https://www.youtube.com/watch?v=M9cVm6221OE"
+        },
+        {
+          "source": {
+            "id": "R8-MIR-H10",
+            "queryTimeUTC": "2026-12-15T04:48:14.028744Z",
+            "source": "https://www.youtube.com/watch?v=M9cVm6221OE",
+            "httpStatus": 200,
+            "finalUrl": "https://www.youtube.com/watch?v=M9cVm6221OE",
+            "contentType": "text/html; charset=utf-8",
+            "bytes": 1363439,
+            "sha256": "bba1016b495e7054005ae9b72dafe3f22462073a803ce83b7bae3645a2dc2051"
+          }
+        },
+        {
+          "source": {
+            "id": "R8-MIR-H12",
+            "queryTimeUTC": "2026-12-15T04:48:14.022560Z",
+            "source": "https://www.youtube.com/oembed?url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DM9cVm6221OE&format=json",
+            "httpStatus": 200,
+            "finalUrl": "https://www.youtube.com/oembed?url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DM9cVm6221OE&format=json",
+            "contentType": "application/json",
+            "bytes": 891,
+            "sha256": "e1c4f0f30f0aa73a48a1db642ab67acd159bb4b21b4adb8b2948ca53d329a433"
+          }
+        }
+      ],
+      "officialListing": {
+        "row": 28,
+        "youtube": "https://www.youtube.com/watch?v=M9cVm6221OE",
+        "salesLink": "https://dawnsystem.booth.pm/items/7441917",
+        "distributionLink": "https://link-map.jp/links/6BzcwuEd",
+        "announcementYear": "2025",
+        "albumArtist": "dawn-system",
+        "albumTitle": "夜明けを探す旅の追想曲",
+        "trackTitle": "Cloudy Window ～曇った窓ガラス～",
+        "displayAuthor": "dawn-system",
+        "bpm": "104?",
+        "lyricist": "yoa",
+        "composer": "yoa",
+        "arranger": "うしろぎよあ",
+        "vocalist": "Protects-AI",
+        "performer": "dawn-system"
+      },
+      "platformMetadata": {
+        "videoId": "M9cVm6221OE",
+        "title": "Cloudy Window ～曇った窓ガラス～",
+        "lengthSecondsAsMetadata": 317,
+        "channelName": "Release - Topic",
+        "channelId": "UCu7iVw2qMWY7M95cZg5yeUg",
+        "channelUrl": "https://www.youtube.com/channel/UCu7iVw2qMWY7M95cZg5yeUg",
+        "distributionProvider": "BWRECORDS",
+        "releaseDate": "2025-10-26",
+        "publishDateRaw": "2026-04-24T08:01:51-07:00",
+        "uploadDateRaw": "2026-04-24T08:01:51-07:00",
+        "isPrivate": false,
+        "isUnlisted": false,
+        "playabilityStatus": "OK",
+        "playableInEmbed": true,
+        "autoGeneratedByYouTube": true,
+        "lyricist": "yoa",
+        "composer": "yoa",
+        "arranger": "yoa"
+      },
+      "oEmbedMetadata": {
+        "title": "Cloudy Window ～曇った窓ガラス～",
+        "author_name": "Release - Topic",
+        "author_url": "https://www.youtube.com/channel/UCu7iVw2qMWY7M95cZg5yeUg",
+        "type": "video",
+        "provider_name": "YouTube",
+        "provider_url": "https://www.youtube.com/"
+      },
+      "sourceCreditDifference": "表中编曲为うしろぎよあ；YouTube说明编曲为yoa。逐源保留，未将字段改写成一致。",
+      "limitations": [
+        "Release - Topic是本次响应中的自动生成发行频道，并非第七轮发现的dawn-system自营频道。",
+        "2025-10-26是说明列出的发行日期；2026-04-24是视频上传/发布元数据日期。",
+        "playabilityStatus=OK及oEmbed HTTP200不等于实际播放成功。",
+        "未下载音频，未听辨，未与2005 MIDI或Apple短试听做字节、旋律、速度、音色等比对。",
+        "不以相同题名或96/317秒时长推断与早期音源同一。"
+      ]
+    },
+    {
+      "id": "ev-yoa-r8-arc-carrier-access",
+      "title": "【L2】Cloudy旧302的ARC载体名称可核查；相关文件标私有",
+      "claim": "两次既有Cloudy下载302记录指向的ARC文件名在相应Archive.org项目metadata中存在；两个ARC、两个对应CDX及两个项目索引和元索引均标private=true。未尝试下载这些8项受限文件。 这只能定位既有重定向记录的档案载体；不能推断ARC内存在cloudy.mid或任何目标音频。metadata能读取不表示媒体可公开下载。",
+      "status": "仅有目录/跳转",
+      "source": "https://archive.org/metadata/EF_6_0_crawl27_.20051106135425-c",
+      "originalUrl": "https://archive.org/metadata/EF_6_0_crawl27_.20051106135425-c",
+      "dateType": "unknown",
+      "eventDate": null,
+      "snapshotTime": null,
+      "queryTime": "2026-12-15（Asia/Shanghai；第八轮检索日）",
+      "evidenceGrade": "L2",
+      "sourceGradeScope": "公开项目metadata与既有302记录的文件名匹配；不验证ARC内部或MIDI本体。",
+      "audioIdentityVerified": false,
+      "audioRetrievedThisRound": false,
+      "supportingLinks": [
+        "https://archive.org/metadata/ED_crawl27.20050507121634-c"
+      ],
+      "sourceResponses": [
+        {
+          "id": "R8-H01-arc-2005nov",
+          "queryTimeUTC": "2026-12-15T04:42:48.735972+00:00",
+          "source": "https://archive.org/metadata/EF_6_0_crawl27_.20051106135425-c",
+          "httpStatus": 200,
+          "sha256": "e47118613383b8d98cc03b4663cb566aa6ad10000d9677cad25d17ed0afe0e6b",
+          "bytes": 356825
+        },
+        {
+          "id": "R8-H02-arc-2005may",
+          "queryTimeUTC": "2026-12-15T04:42:48.736943+00:00",
+          "source": "https://archive.org/metadata/ED_crawl27.20050507121634-c",
+          "httpStatus": 200,
+          "sha256": "23587f179c6edc53b35b0ee7faa3ad8310c46015dc49200be869a428afed8805",
+          "bytes": 327867
+        }
+      ],
+      "carrierMetadata": [
+        {
+          "item": "EF_6_0_crawl27_.20051106135425-c",
+          "source": "https://archive.org/metadata/EF_6_0_crawl27_.20051106135425-c",
+          "title": "Crawldata from Alexa Internet from 2005-11-06T13:54:25PDT to 2005-11-09T09:09:45PDT",
+          "files": [
+            {
+              "name": "EF_6_0_crawl27_.20051106135425-c.cdx.gz",
+              "source": "original",
+              "format": "Item CDX Index",
+              "size": "208954208",
+              "private": "true",
+              "md5": "750424e99bd1fe801144d430bec603a7",
+              "sha1": "c73cb374302ffd7e19cf4f165a34b0976db3caba"
+            },
+            {
+              "name": "EF_6_0_crawl27_.20051106135425-c.cdx.idx",
+              "source": "original",
+              "format": "Item CDX Meta-Index",
+              "size": "176418",
+              "private": "true",
+              "md5": "08375b6ac4a16e8d8f87e3297780fe2d",
+              "sha1": "bbdc2ceae728f03e2b1079a7d5d4cb3370f81a43"
+            },
+            {
+              "name": "EF_6_0_crawl27_.20051109070835.arc.gz",
+              "source": "original",
+              "format": "Internet Archive ARC GZ",
+              "size": "101808059",
+              "private": "true",
+              "md5": "9288c6990021721fa67ebb6f5de99e5f",
+              "sha1": "a2268b87584d75790665c310d598a57732405013"
+            },
+            {
+              "name": "EF_6_0_crawl27_.20051109070835.arc.os.cdx.gz",
+              "source": "derivative",
+              "format": "ARC CDX Index",
+              "size": "585373",
+              "private": "true",
+              "original": "EF_6_0_crawl27_.20051109070835.arc.gz",
+              "md5": "961a1d5431809ed20560eb2bba212056",
+              "sha1": "f80a316ccec684abfe02438f08e99357a4908628"
+            }
+          ],
+          "decision": "目标ARC及索引均标private=true；没有请求下载、Range读取或替代主机。仅登记公开元数据。",
+          "limits": "这两个ARC是既有302记录的来源，不是已确认含cloudy.mid音频；未检查其内部内容。"
+        },
+        {
+          "item": "ED_crawl27.20050507121634-c",
+          "source": "https://archive.org/metadata/ED_crawl27.20050507121634-c",
+          "title": "Crawldata from Alexa Internet from 2005-05-07T12:16:34PDT to 2005-05-07T20:55:17PDT",
+          "files": [
+            {
+              "name": "ED_crawl27.20050507121634-c.cdx.gz",
+              "source": "original",
+              "format": "Item CDX Index",
+              "size": "239705937",
+              "private": "true",
+              "md5": "d466176215dc156e1d2c3eb089b9b012",
+              "sha1": "3e7ae8c0e44c1eb0088be6d4e0e03d83774d55f5"
+            },
+            {
+              "name": "ED_crawl27.20050507121634-c.cdx.idx",
+              "source": "original",
+              "format": "Item CDX Meta-Index",
+              "size": "202135",
+              "private": "true",
+              "md5": "4c76e873c95dc0124a3f5e0caa4987d3",
+              "sha1": "0ba80fa9a27d031582c56c69856473b27e412142"
+            },
+            {
+              "name": "ED_crawl27.20050507150409.arc.gz",
+              "source": "original",
+              "format": "Internet Archive ARC GZ",
+              "size": "100001879",
+              "private": "true",
+              "md5": "9198d6f83ea21e96f4dc8f9ca6c84b1f",
+              "sha1": "557a20a7dd2cd86d1cfbe9852c315d81d128479a"
+            },
+            {
+              "name": "ED_crawl27.20050507150409.arc.os.cdx.gz",
+              "source": "derivative",
+              "format": "ARC CDX Index",
+              "size": "1034544",
+              "private": "true",
+              "original": "ED_crawl27.20050507150409.arc.gz",
+              "md5": "0b8411c4ac9819f3eca19514729eb33e",
+              "sha1": "0857b34777f65f1e031b5a6b7ffe2fa0cb7fb65a"
+            }
+          ],
+          "decision": "目标ARC及索引均标private=true；没有请求下载、Range读取或替代主机。仅登记公开元数据。",
+          "limits": "这两个ARC是既有302记录的来源，不是已确认含cloudy.mid音频；未检查其内部内容。"
+        }
+      ],
+      "carrierProvenance": {
+        "source": "https://github.com/gangqipengye-hub/FlontDoor-Archive/blob/main/research/04-creator-sources/evidence/http-probes.jsonl",
+        "sourceGitBlobSha": "35d77ba7d592de2e1603b413672194953d430433",
+        "meaning": "名称来自既有第四轮302响应记录；第八轮只重新读取对应公开项目metadata，未重复回放302或下载ARC。",
+        "records": [
+          {
+            "dimension": "D",
+            "key": "fl4-3868-midi-replay-20051109070837",
+            "request": "https://web.archive.org/web/20051109070837id_/http://www.rukaf.net:80/flontdoor/lib.cgi?action=getfile&number=3868&type=midi",
+            "result": "404 4636 https://web.archive.org/web/20051109070837id_/http://www.rukaf.net/flontdoor/gztmp/cloudy.mid",
+            "error": "",
+            "exit": 0,
+            "response_headers": [
+              "HTTP/1.1 200 OK",
+              "HTTP/2 302 ",
+              "content-type: text/html",
+              "location: https://web.archive.org/web/20051109070837id_/http://www.rukaf.net/flontdoor/gztmp/cloudy.mid",
+              "memento-datetime: Wed, 09 Nov 2005 07:08:37 GMT",
+              "x-archive-src: EF_6_0_crawl27_.20051106135425-c/EF_6_0_crawl27_.20051109070835.arc.gz",
+              "HTTP/2 404 ",
+              "content-type: text/html"
+            ],
+            "sha256": "561a55301fe224ffddb73e90ad0b2d40e2ce2366c6434a90044c8df3a9b9b332",
+            "bytes": 4636
+          },
+          {
+            "dimension": "D",
+            "key": "fl4-3868-midi-replay-20050507150432",
+            "request": "https://web.archive.org/web/20050507150432id_/http://www.rukaf.net:80/flontdoor/lib.cgi?action=getfile&number=3868&type=midi",
+            "result": "404 4636 https://web.archive.org/web/20050507150432id_/http://www.rukaf.net/flontdoor/gztmp/cloudy.mid",
+            "error": "",
+            "exit": 0,
+            "response_headers": [
+              "HTTP/1.1 200 OK",
+              "HTTP/2 302 ",
+              "content-type: text/html",
+              "location: https://web.archive.org/web/20050507150432id_/http://www.rukaf.net/flontdoor/gztmp/cloudy.mid",
+              "memento-datetime: Sat, 07 May 2005 15:04:32 GMT",
+              "x-archive-src: ED_crawl27.20050507121634-c/ED_crawl27.20050507150409.arc.gz",
+              "HTTP/2 404 ",
+              "content-type: text/html"
+            ],
+            "sha256": "cb1a5a557b64b42c38c216ea09e1cd68c9a1928151510c4fd638298f619559de",
+            "bytes": 4636
+          }
+        ]
+      }
+    }
+  ]
+}

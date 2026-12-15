@@ -1,0 +1,29 @@
+{
+  "round": 8,
+  "queryDate": "2026-12-15",
+  "timezone": "Asia/Shanghai",
+  "researchBaselineCommit": "441a6ebecae04c5bbcac17ed0dd3f221a8f7cb46",
+  "newCardEvidenceCount": 8,
+  "operations": 100,
+  "operationsByBranch": {
+    "catalog": 31,
+    "mirrors": 27,
+    "refuge": 21,
+    "root": 21
+  },
+  "operationCountMeaning": "研究检索、公开HTTP、网页工具及基线文件读取次数；不是独立来源数。GitHub发布操作另行核对。",
+  "restoredTargetCatalogPages": 1,
+  "newObservedTargetFileLinks": 6,
+  "newAuthorLinkedYouTubeEntries": 2,
+  "originalMidiRecovered": 0,
+  "oldMp3Recovered": 0,
+  "lyricsFilesRecovered": 0,
+  "audioPlaybackPerformed": false,
+  "audioIdentityComparisons": 0,
+  "audioPackaged": false,
+  "fullSourcePagesPackaged": false,
+  "priorEvidencePreserved": [
+    7,
+    14
+  ]
+}

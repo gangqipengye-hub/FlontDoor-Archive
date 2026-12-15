@@ -1,0 +1,142 @@
+{
+  "validationDate": "2026-12-15",
+  "timezone": "Asia/Shanghai",
+  "executedAtUTC": "2026-12-15T05:03:33.121Z",
+  "pinnedImporterCommit": "8b3ec576e7ac6f473d8b9795fc98982b329987f3",
+  "previousResearchCommit": "441a6ebecae04c5bbcac17ed0dd3f221a8f7cb46",
+  "scope": "Unmodified pinned notes-store.js import and backup logic under isolated Node VM",
+  "runtime": {
+    "node": "v24.24.0",
+    "platform": "linux",
+    "arch": "x64"
+  },
+  "browserUITested": false,
+  "windowsUITested": false,
+  "networkUsed": false,
+  "checks": [
+    {
+      "name": "pinned_inputs_match_previous_verified_bytes",
+      "passed": true,
+      "detail": {
+        "baselineEvidence": 7,
+        "round7Evidence": 14
+      }
+    },
+    {
+      "name": "schema_unique_ids_and_supported_metadata_statuses",
+      "passed": true,
+      "detail": {
+        "sites": 3,
+        "totalEvidence": 29,
+        "newEvidence": 8
+      }
+    },
+    {
+      "name": "metadata_is_not_misclassified_as_recovered_audio",
+      "passed": true,
+      "detail": {
+        "verifiedFileRows": 0,
+        "originalMidiRecovered": 0,
+        "audioPlaybackPerformed": false
+      }
+    },
+    {
+      "name": "historical_captures_release_dates_and_upload_dates_are_distinct",
+      "passed": true,
+      "detail": {
+        "videoEntries": 2,
+        "eventDate": "2025-10-26",
+        "uploadDate": "2026-04-24"
+      }
+    },
+    {
+      "name": "empty_collection_import_adds_one_complete_card",
+      "passed": true,
+      "detail": {
+        "addedSites": 1
+      }
+    },
+    {
+      "name": "original_seven_and_round7_fourteen_remain_unchanged",
+      "passed": true,
+      "detail": {
+        "unchangedEvidence": 21,
+        "newEvidence": 8,
+        "siteCount": 3
+      }
+    },
+    {
+      "name": "repeat_import_is_skip_and_noop",
+      "passed": true,
+      "detail": {
+        "action": "skip"
+      }
+    },
+    {
+      "name": "all_links_dates_limits_and_extra_fields_survive",
+      "passed": true,
+      "detail": {
+        "newEvidenceRowsFullyEqual": 8
+      }
+    },
+    {
+      "name": "three_card_backup_roundtrip_preserves_all_fields",
+      "passed": true,
+      "detail": {
+        "restoredSites": 3,
+        "evidenceCounts": [
+          7,
+          14,
+          8
+        ]
+      }
+    },
+    {
+      "name": "source_files_and_input_objects_unchanged",
+      "passed": true,
+      "detail": {
+        "unchanged": true
+      }
+    }
+  ],
+  "limitations": [
+    "No browser DOM, native file chooser, localStorage persistence or Windows UI testing.",
+    "No audio playback, audio-file acquisition or cross-version music identity comparison is performed by this validator.",
+    "The pinned importer compares core fields for duplicate detection; custom-only edits may still be skipped. Important evidence boundaries are also written in visible titles and claims.",
+    "Original seven records, round-seven fourteen records and new eight records are separate cards; no historical card is overwritten."
+  ],
+  "inputs": {
+    "importer": {
+      "fileName": "notes-store.js",
+      "bytes": 25352,
+      "sha256": "3db9ea547ee1815db96270800df7a37b7e93533fe55042b59ec5f1dc77962aab",
+      "gitBlobSha1": "abb3b0aad9c34f8d168f8bd1037963c95180569a"
+    },
+    "baseline": {
+      "fileName": "yoa-lineage-card.json",
+      "bytes": 6323,
+      "sha256": "25b422cadede91360faf330168bd5b3bab455c59d5fd48291491b621bc1d0749",
+      "gitBlobSha1": "672235796f40a8bcdc770a5e84ee2425705e3df0"
+    },
+    "round7": {
+      "fileName": "yoa-lineage-additions-2026-12-15.json",
+      "bytes": 29950,
+      "sha256": "56705d0a0827fa4b3b0ff5e435bd0ae75597a86512dc7431ee4df9c92e776903",
+      "gitBlobSha1": "d6fb0884f9b00b2986d192fc5b0cb1765c58774f"
+    },
+    "card": {
+      "fileName": "yoa-lineage-round8-2026-12-15.json",
+      "bytes": 43560,
+      "sha256": "389eb80d9eea246c93ebea1621e43805f51893bafcb2c577b10d030da6295b2c",
+      "gitBlobSha1": "9462671ec6b76dbd77c05128af33c37d1b030ec8"
+    }
+  },
+  "passed": true,
+  "summary": {
+    "checksPassed": 10,
+    "checksFailed": 0,
+    "newEvidence": 8,
+    "previousEvidenceUntouched": 21,
+    "totalEvidenceAfterImport": 29
+  }
+}

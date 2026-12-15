@@ -1,0 +1,41 @@
+[
+  {
+    "id": "R8-S03-1",
+    "queryTimeUTC": "2026-12-15 04:52:56 UTC",
+    "queryDate": "2026-12-15",
+    "timezone": "Asia/Shanghai",
+    "operation": "system2_search_query",
+    "source": "public_web_index:system2",
+    "query": "\"highoc-nostalgy.hp.infoseek.co.jp/music/music_1/cloudy.mid\"",
+    "result": "本批三项精确旧路径/作者题名设备检索只返回无关联资料；未取得可回溯目标的公开镜像。",
+    "evidenceGrade": "L5",
+    "gradeScope": "批次结果；不伪造逐条命中归属，不证明全网无文件。",
+    "batchId": "R8-S03"
+  },
+  {
+    "id": "R8-S03-2",
+    "queryTimeUTC": "2026-12-15 04:52:56 UTC",
+    "queryDate": "2026-12-15",
+    "timezone": "Asia/Shanghai",
+    "operation": "system2_search_query",
+    "source": "public_web_index:system2",
+    "query": "\"highoc-nostalgy.hp.infoseek.co.jp/music/music_1/gw.mid\"",
+    "result": "本批三项精确旧路径/作者题名设备检索只返回无关联资料；未取得可回溯目标的公开镜像。",
+    "evidenceGrade": "L5",
+    "gradeScope": "批次结果；不伪造逐条命中归属，不证明全网无文件。",
+    "batchId": "R8-S03"
+  },
+  {
+    "id": "R8-S03-3",
+    "queryTimeUTC": "2026-12-15 04:52:56 UTC",
+    "queryDate": "2026-12-15",
+    "timezone": "Asia/Shanghai",
+    "operation": "system2_search_query",
+    "source": "public_web_index:system2",
+    "query": "\"yoa\" \"Cloudy Window\" \"XG\"",
+    "result": "本批三项精确旧路径/作者题名设备检索只返回无关联资料；未取得可回溯目标的公开镜像。",
+    "evidenceGrade": "L5",
+    "gradeScope": "批次结果；不伪造逐条命中归属，不证明全网无文件。",
+    "batchId": "R8-S03"
+  }
+]

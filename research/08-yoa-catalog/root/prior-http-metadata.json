@@ -1,0 +1,200 @@
+[
+  {
+    "dimension": "D",
+    "key": "fl4-handle-ewyn-replay",
+    "request": "https://web.archive.org/web/20051227105439id_/http://www.rukaf.net:80/flontdoor/lib.cgi?action=userlist_userpage&command=ewyn&return=lib.cgi?action=userlist",
+    "result": "404 4692 https://web.archive.org/web/20051227105439id_/http://www.rukaf.net:80/flontdoor/lib.cgi?action=userlist_userpage&command=ewyn&return=lib.cgi?action=userlist",
+    "error": "",
+    "exit": 0,
+    "response_headers": [
+      "HTTP/1.1 200 OK",
+      "HTTP/2 404 ",
+      "content-type: text/html"
+    ],
+    "sha256": "aeed31fd4e22b013d58e5fe582cf28d1fbc66f76294d3ec65fda4e1ec55aa60e",
+    "bytes": 4692
+  },
+  {
+    "dimension": "D",
+    "key": "fl4-handle-ewyn-cdx",
+    "request": "https://web.archive.org/cdx/search/cdx?url=http%3A%2F%2Fwww.rukaf.net%3A80%2Fflontdoor%2Flib.cgi%3Faction%3Duserlist_userpage%26command%3Dewyn%26return%3Dlib.cgi%3Faction%3Duserlist&output=json",
+    "result": "200 3 https://web.archive.org/cdx/search/cdx?url=http%3A%2F%2Fwww.rukaf.net%3A80%2Fflontdoor%2Flib.cgi%3Faction%3Duserlist_userpage%26command%3Dewyn%26return%3Dlib.cgi%3Faction%3Duserlist&output=json",
+    "error": "",
+    "exit": 0,
+    "response_headers": [
+      "HTTP/1.1 200 OK",
+      "HTTP/2 200 ",
+      "content-type: application/json"
+    ],
+    "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+    "bytes": 3,
+    "cdx_captures": 0
+  },
+  {
+    "dimension": "D",
+    "key": "fl4-3868-midi-replay-20051109070837",
+    "request": "https://web.archive.org/web/20051109070837id_/http://www.rukaf.net:80/flontdoor/lib.cgi?action=getfile&number=3868&type=midi",
+    "result": "404 4636 https://web.archive.org/web/20051109070837id_/http://www.rukaf.net/flontdoor/gztmp/cloudy.mid",
+    "error": "",
+    "exit": 0,
+    "response_headers": [
+      "HTTP/1.1 200 OK",
+      "HTTP/2 302 ",
+      "content-type: text/html",
+      "location: https://web.archive.org/web/20051109070837id_/http://www.rukaf.net/flontdoor/gztmp/cloudy.mid",
+      "memento-datetime: Wed, 09 Nov 2005 07:08:37 GMT",
+      "x-archive-src: EF_6_0_crawl27_.20051106135425-c/EF_6_0_crawl27_.20051109070835.arc.gz",
+      "HTTP/2 404 ",
+      "content-type: text/html"
+    ],
+    "sha256": "561a55301fe224ffddb73e90ad0b2d40e2ce2366c6434a90044c8df3a9b9b332",
+    "bytes": 4636
+  },
+  {
+    "dimension": "D",
+    "key": "fl4-3868-midi-replay-20050507150432",
+    "request": "https://web.archive.org/web/20050507150432id_/http://www.rukaf.net:80/flontdoor/lib.cgi?action=getfile&number=3868&type=midi",
+    "result": "404 4636 https://web.archive.org/web/20050507150432id_/http://www.rukaf.net/flontdoor/gztmp/cloudy.mid",
+    "error": "",
+    "exit": 0,
+    "response_headers": [
+      "HTTP/1.1 200 OK",
+      "HTTP/2 302 ",
+      "content-type: text/html",
+      "location: https://web.archive.org/web/20050507150432id_/http://www.rukaf.net/flontdoor/gztmp/cloudy.mid",
+      "memento-datetime: Sat, 07 May 2005 15:04:32 GMT",
+      "x-archive-src: ED_crawl27.20050507121634-c/ED_crawl27.20050507150409.arc.gz",
+      "HTTP/2 404 ",
+      "content-type: text/html"
+    ],
+    "sha256": "cb1a5a557b64b42c38c216ea09e1cd68c9a1928151510c4fd638298f619559de",
+    "bytes": 4636
+  },
+  {
+    "dimension": "D",
+    "key": "fl4-booth-cloudy-release",
+    "request": "https://booth.pm/ja/items/7441917",
+    "result": "200 140039 https://booth.pm/ja/items/7441917",
+    "error": "",
+    "exit": 0,
+    "response_headers": [
+      "HTTP/1.1 200 OK",
+      "HTTP/2 200 ",
+      "content-type: text/html; charset=utf-8"
+    ],
+    "sha256": "53f7bbf582305151d8f5e3ce40a4e66a144ea04f33f791d9470904dd854cc0ee",
+    "bytes": 140039
+  },
+  {
+    "dimension": "D",
+    "key": "fl4-3868-midi-cdx",
+    "request": "https://web.archive.org/cdx/search/cdx?url=http%3A%2F%2Fwww.rukaf.net%2Fflontdoor%2Flib.cgi%3Faction%3Dgetfile%26number%3D3868%26type%3Dmidi&output=json",
+    "result": "200 534 https://web.archive.org/cdx/search/cdx?url=http%3A%2F%2Fwww.rukaf.net%2Fflontdoor%2Flib.cgi%3Faction%3Dgetfile%26number%3D3868%26type%3Dmidi&output=json",
+    "error": "",
+    "exit": 0,
+    "response_headers": [
+      "HTTP/1.1 200 OK",
+      "HTTP/2 200 ",
+      "content-type: application/json"
+    ],
+    "sha256": "6dc3d388c7e89e792514eb1fb29023165ac623e49a78edc3e27e0060fb71d549",
+    "bytes": 534,
+    "cdx_captures": 2
+  },
+  {
+    "dimension": "D",
+    "key": "fl4-3902-detail-cdx",
+    "request": "https://web.archive.org/cdx/search/cdx?url=http%3A%2F%2Fwww.rukaf.net%2Fflontdoor%2Flib.cgi%3Faction%3Dfilelist_viewall%26command%3D3902%26return%3Dlib.cgi%3Faction%3Dfilelist_order&output=json",
+    "result": "200 3 https://web.archive.org/cdx/search/cdx?url=http%3A%2F%2Fwww.rukaf.net%2Fflontdoor%2Flib.cgi%3Faction%3Dfilelist_viewall%26command%3D3902%26return%3Dlib.cgi%3Faction%3Dfilelist_order&output=json",
+    "error": "",
+    "exit": 0,
+    "response_headers": [
+      "HTTP/1.1 200 OK",
+      "HTTP/2 200 ",
+      "content-type: application/json"
+    ],
+    "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+    "bytes": 3,
+    "cdx_captures": 0
+  },
+  {
+    "dimension": "D",
+    "key": "fl4-3868-detail-cdx",
+    "request": "https://web.archive.org/cdx/search/cdx?url=http%3A%2F%2Fwww.rukaf.net%2Fflontdoor%2Flib.cgi%3Faction%3Dfilelist_viewall%26command%3D3868%26return%3Dlib.cgi%3Faction%3Dfilelist_order&output=json",
+    "result": "200 3 https://web.archive.org/cdx/search/cdx?url=http%3A%2F%2Fwww.rukaf.net%2Fflontdoor%2Flib.cgi%3Faction%3Dfilelist_viewall%26command%3D3868%26return%3Dlib.cgi%3Faction%3Dfilelist_order&output=json",
+    "error": "",
+    "exit": 0,
+    "response_headers": [
+      "HTTP/1.1 200 OK",
+      "HTTP/2 200 ",
+      "content-type: application/json"
+    ],
+    "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+    "bytes": 3,
+    "cdx_captures": 0
+  },
+  {
+    "dimension": "D",
+    "key": "fl4-3902-midi-cdx",
+    "request": "https://web.archive.org/cdx/search/cdx?url=http%3A%2F%2Fwww.rukaf.net%2Fflontdoor%2Flib.cgi%3Faction%3Dgetfile%26number%3D3902%26type%3Dmidi&output=json",
+    "result": "200 3 https://web.archive.org/cdx/search/cdx?url=http%3A%2F%2Fwww.rukaf.net%2Fflontdoor%2Flib.cgi%3Faction%3Dgetfile%26number%3D3902%26type%3Dmidi&output=json",
+    "error": "",
+    "exit": 0,
+    "response_headers": [
+      "HTTP/1.1 200 OK",
+      "HTTP/2 200 ",
+      "content-type: application/json"
+    ],
+    "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+    "bytes": 3,
+    "cdx_captures": 0
+  },
+  {
+    "dimension": "D",
+    "key": "fl4-cloudy-user-hypothesis-cdx",
+    "request": "https://web.archive.org/cdx/search/cdx?url=http%3A%2F%2Fwww.rukaf.net%2Fflontdoor%2Fuser%2Fewyn%2Fcloudy.mid&output=json",
+    "result": "200 3 https://web.archive.org/cdx/search/cdx?url=http%3A%2F%2Fwww.rukaf.net%2Fflontdoor%2Fuser%2Fewyn%2Fcloudy.mid&output=json",
+    "error": "",
+    "exit": 0,
+    "response_headers": [
+      "HTTP/1.1 200 OK",
+      "HTTP/2 200 ",
+      "content-type: application/json"
+    ],
+    "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+    "bytes": 3,
+    "cdx_captures": 0
+  },
+  {
+    "dimension": "D",
+    "key": "fl4-sshd-user-hypothesis-cdx",
+    "request": "https://web.archive.org/cdx/search/cdx?url=http%3A%2F%2Fwww.rukaf.net%2Fflontdoor%2Fuser%2Fewyn%2Fsshd_long.mid&output=json",
+    "result": "200 3 https://web.archive.org/cdx/search/cdx?url=http%3A%2F%2Fwww.rukaf.net%2Fflontdoor%2Fuser%2Fewyn%2Fsshd_long.mid&output=json",
+    "error": "",
+    "exit": 0,
+    "response_headers": [
+      "HTTP/1.1 200 OK",
+      "HTTP/2 200 ",
+      "content-type: application/json"
+    ],
+    "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+    "bytes": 3,
+    "cdx_captures": 0
+  },
+  {
+    "dimension": "D",
+    "key": "fl4-cloudy-tmp-cdx",
+    "request": "https://web.archive.org/cdx/search/cdx?url=http%3A%2F%2Fwww.rukaf.net%2Fflontdoor%2Fgztmp%2Fcloudy.mid&output=json",
+    "result": "200 3 https://web.archive.org/cdx/search/cdx?url=http%3A%2F%2Fwww.rukaf.net%2Fflontdoor%2Fgztmp%2Fcloudy.mid&output=json",
+    "error": "",
+    "exit": 0,
+    "response_headers": [
+      "HTTP/1.1 200 OK",
+      "HTTP/2 200 ",
+      "content-type: application/json"
+    ],
+    "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+    "bytes": 3,
+    "cdx_captures": 0
+  }
+]

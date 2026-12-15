@@ -1,0 +1,38 @@
+[
+  {
+    "id": "R8-W01-1",
+    "queryTimeUTC": "2026-12-15 04:48:24 UTC",
+    "queryDate": "2026-12-15",
+    "timezone": "Asia/Shanghai",
+    "operation": "web_open",
+    "source": "https://docs.google.com/spreadsheets/d/1ufmgkF-5QLDv1Rv2HTWMCob_IWK8PqI0_weO-LnAeng/edit",
+    "result": "网页工具报告不可访问；未取得正文。普通匿名HTTP核对由mirrors分支另记。",
+    "httpStatus": null,
+    "evidenceGrade": null,
+    "gradeScope": "工具访问失败，不是源站404或文件不存在的证明。"
+  },
+  {
+    "id": "R8-W01-2",
+    "queryTimeUTC": "2026-12-15 04:48:24 UTC",
+    "queryDate": "2026-12-15",
+    "timezone": "Asia/Shanghai",
+    "operation": "web_open",
+    "source": "https://www.youtube.com/watch?v=Zt5v4yn9tnE",
+    "result": "网页工具报告不可访问；未取得正文。普通匿名HTTP核对由mirrors分支另记。",
+    "httpStatus": null,
+    "evidenceGrade": null,
+    "gradeScope": "工具访问失败，不是源站404或文件不存在的证明。"
+  },
+  {
+    "id": "R8-W01-3",
+    "queryTimeUTC": "2026-12-15 04:48:24 UTC",
+    "queryDate": "2026-12-15",
+    "timezone": "Asia/Shanghai",
+    "operation": "web_open",
+    "source": "https://www.youtube.com/watch?v=M9cVm6221OE",
+    "result": "网页工具报告不可访问；未取得正文。普通匿名HTTP核对由mirrors分支另记。",
+    "httpStatus": null,
+    "evidenceGrade": null,
+    "gradeScope": "工具访问失败，不是源站404或文件不存在的证明。"
+  }
+]

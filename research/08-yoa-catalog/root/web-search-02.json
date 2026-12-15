@@ -1,0 +1,14 @@
+[
+  {
+    "id": "R8-S02",
+    "queryTimeUTC": "2026-12-15 04:48:38 UTC",
+    "queryDate": "2026-12-15",
+    "timezone": "Asia/Shanghai",
+    "operation": "system1_search_query",
+    "source": "public_web_index:system1",
+    "query": "\"kazekiri_ost.zip\"",
+    "result": "精确文件名查询未返回可回溯作者或目标曲的结果；返回同词游戏、歌词等无关联候选，未跟进其下载。",
+    "evidenceGrade": "L5",
+    "gradeScope": "仅本次精确检索；不能据文件名把该ZIP关联到目标曲。"
+  }
+]
