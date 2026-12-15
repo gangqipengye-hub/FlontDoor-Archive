@@ -1,0 +1,76 @@
+[
+  {
+    "query_date": "2026-12-15",
+    "timezone": "Asia/Shanghai",
+    "source_metadata_url": "https://itunes.apple.com/lookup?id=1890099385&entity=song&country=jp",
+    "track_id": 1890099388,
+    "track_name": "週休5日(20年後)",
+    "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e3/5f/98/e35f98ce-dbdd-d266-48b3-6b7132f53958/mzaf_11831879142943931275.plus.aac.p.m4a",
+    "method": "GET",
+    "scope": "Apple public promotional preview; not original MIDI; not full purchased track",
+    "status": 200,
+    "final_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e3/5f/98/e35f98ce-dbdd-d266-48b3-6b7132f53958/mzaf_11831879142943931275.plus.aac.p.m4a",
+    "content_type": "audio/x-m4p",
+    "content_length_header": "1091441",
+    "size": 1091441,
+    "sha256": "6e46fda4953a87119b8381e00a836726b5a48abb477b31fd6680b58bd9324c54",
+    "ffprobe_returncode": 0,
+    "ffprobe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "aac",
+          "codec_type": "audio",
+          "sample_rate": "44100",
+          "channels": 2
+        }
+      ],
+      "format": {
+        "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+        "duration": "30.016009",
+        "size": "1091441"
+      }
+    },
+    "ffprobe_stderr": "",
+    "ffmpeg_decode_returncode": 0,
+    "ffmpeg_decode_stderr": ""
+  },
+  {
+    "query_date": "2026-12-15",
+    "timezone": "Asia/Shanghai",
+    "source_metadata_url": "https://itunes.apple.com/lookup?id=1890099385&entity=song&country=jp",
+    "track_id": 1890099390,
+    "track_name": "Cloudy Window ～曇った窓ガラス～",
+    "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ad/ac/70/adac70cf-04ab-8d4b-7581-91ab812a5452/mzaf_14680212047785488993.plus.aac.p.m4a",
+    "method": "GET",
+    "scope": "Apple public promotional preview; not original MIDI; not full purchased track",
+    "status": 200,
+    "final_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ad/ac/70/adac70cf-04ab-8d4b-7581-91ab812a5452/mzaf_14680212047785488993.plus.aac.p.m4a",
+    "content_type": "audio/x-m4p",
+    "content_length_header": "1007755",
+    "size": 1007755,
+    "sha256": "d3c6f39d29f3b8b53d7822e878dd539e82b09d1dd8ad7a3c1d0f5b5958848094",
+    "ffprobe_returncode": 0,
+    "ffprobe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "aac",
+          "codec_type": "audio",
+          "sample_rate": "44100",
+          "channels": 2
+        }
+      ],
+      "format": {
+        "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+        "duration": "30.016009",
+        "size": "1007755"
+      }
+    },
+    "ffprobe_stderr": "",
+    "ffmpeg_decode_returncode": 0,
+    "ffmpeg_decode_stderr": ""
+  }
+]

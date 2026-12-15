@@ -1,0 +1,190 @@
+{
+  "checkedDate": "2026-12-15",
+  "timezone": "Asia/Shanghai",
+  "sourceCommit": "8b3ec576e7ac6f473d8b9795fc98982b329987f3",
+  "findings": [
+    {
+      "id": "CW-F01",
+      "title": "作者旧址明确指向Infoseek域名",
+      "evidenceLevel": "L1-可读取的一手历史网页",
+      "evidenceScope": "网页正文及真实href；不证明音乐字节相同",
+      "source": "https://web.archive.org/web/20120806095513/http://ennui.in/yoa/linktop.html",
+      "originalUrl": "http://ennui.in/yoa/linktop.html",
+      "snapshotTimeUTC": "2012-08-06T09:55:13+00:00",
+      "eventDate": null,
+      "eventDateMeaning": null,
+      "checkedDate": "2026-12-15",
+      "timezone": "Asia/Shanghai",
+      "claim": "作者旧站链接说明明确列出http://highoc-nostalgy.hp.infoseek.co.jp/，站名为ハイオクノスタルジィ / High-oc nostalgy.，管理署名为yoa / 後木夜明。",
+      "limits": "证明站点与作者名义的关联，不证明两首在该域名下的具体文件路径或版本。",
+      "responseSha256": "fb4409229024cbf2c307895cfa5462faf938289850fcd062bcef3780452f5ee9",
+      "responseBytes": 12004,
+      "encoding": "CP932",
+      "rawBytesIncluded": false
+    },
+    {
+      "id": "CW-F02",
+      "title": "2009音乐菜单仍分第一期/MIDIFlick与第二期",
+      "evidenceLevel": "L1-可读取的一手历史网页",
+      "evidenceScope": "网页正文及真实href；不证明音乐字节相同",
+      "source": "https://web.archive.org/web/20090905060121/http://highoc-nostalgy.hp.infoseek.co.jp/music/musicroom.html",
+      "originalUrl": "http://highoc-nostalgy.hp.infoseek.co.jp/music/musicroom.html",
+      "snapshotTimeUTC": "2009-09-05T06:01:21+00:00",
+      "eventDate": null,
+      "eventDateMeaning": null,
+      "checkedDate": "2026-12-15",
+      "timezone": "Asia/Shanghai",
+      "claim": "页面自称yoa音乐室并主要公开MIDI；第一期/MIDIFlick真实href为./music_1/music_1.html，第二期为./music_2/music_2.html。",
+      "limits": "两目录的本次Wayback回放均404。不能据菜单推断目标曲在其中或已取得音乐文件。",
+      "responseSha256": "adb9118acd2948254ba505bf2438a2526341504baf777abcb4b9e8ef7a3c88d1",
+      "responseBytes": 11802,
+      "encoding": "CP932",
+      "rawBytesIncluded": false,
+      "observedLinks": [
+        {
+          "label": "ＭＵＳＩＣ ＲＯＯＭ（第一期/MIDIFlick）",
+          "href": "./music_1/music_1.html",
+          "resolvedOriginalUrl": "http://highoc-nostalgy.hp.infoseek.co.jp/music/music_1/music_1.html"
+        },
+        {
+          "label": "ＭＵＳＩＣ ＲＯＯＭ（第二期）",
+          "href": "./music_2/music_2.html",
+          "resolvedOriginalUrl": "http://highoc-nostalgy.hp.infoseek.co.jp/music/music_2/music_2.html"
+        }
+      ]
+    },
+    {
+      "id": "CW-F03",
+      "title": "週休５日的作者站MIDI链接已明确",
+      "evidenceLevel": "L1-可读取的一手历史网页",
+      "evidenceScope": "网页正文及真实href；不证明音乐字节相同",
+      "source": "https://web.archive.org/web/20120806095748/http://ennui.in/yoa/dtm2011.html",
+      "originalUrl": "http://ennui.in/yoa/dtm2011.html",
+      "snapshotTimeUTC": "2012-08-06T09:57:48+00:00",
+      "eventDate": "2011-02-26",
+      "eventDateMeaning": "页面自报改訂日期",
+      "checkedDate": "2026-12-15",
+      "timezone": "Asia/Shanghai",
+      "claim": "作者问卷Q016中的《週休５日》有真实相对链接./music/music1/gw.mid；页面无base元素，按原页面地址解析为http://ennui.in/yoa/music/music1/gw.mid。",
+      "limits": "此为作者站曲名到文件地址的直接线索；尚未取得MIDI，也未证实等同FlontDoor No.3902的具体版本。2011日期是问卷修订日，非作品初次发表日。",
+      "responseSha256": "502fd71bb77b0c5ebfb6382e9cb32a257c65e4a3b3be2d9ecf47b04d8612ad19",
+      "responseBytes": 28782,
+      "encoding": "CP932",
+      "rawBytesIncluded": false,
+      "observedLinks": [
+        {
+          "label": "週休５日",
+          "href": "./music/music1/gw.mid",
+          "resolvedOriginalUrl": "http://ennui.in/yoa/music/music1/gw.mid"
+        }
+      ]
+    },
+    {
+      "id": "CW-F04",
+      "title": "Cloudy Window长版在2011问卷中仍是制作计划",
+      "evidenceLevel": "L1-可读取的一手历史网页",
+      "evidenceScope": "网页正文及真实href；不证明音乐字节相同",
+      "source": "https://web.archive.org/web/20120806095748/http://ennui.in/yoa/dtm2011.html",
+      "originalUrl": "http://ennui.in/yoa/dtm2011.html",
+      "snapshotTimeUTC": "2012-08-06T09:57:48+00:00",
+      "eventDate": "2011-02-26",
+      "eventDateMeaning": "页面自报改訂日期",
+      "checkedDate": "2026-12-15",
+      "timezone": "Asia/Shanghai",
+      "claim": "Q070把Cloudy Window -Long Version-表述为计划制作；Q072自述Cloudy Window从想到副歌到脑内形成用了三年，随后再现。",
+      "limits": "不能写成长版当时已完成或已发行。三年没有起止年份；不能单独推出2002—2004，也不能直接等同2023 long WIP或2025录音。",
+      "responseSha256": "502fd71bb77b0c5ebfb6382e9cb32a257c65e4a3b3be2d9ecf47b04d8612ad19",
+      "responseBytes": 28782,
+      "encoding": "CP932",
+      "rawBytesIncluded": false
+    },
+    {
+      "id": "CW-F05",
+      "title": "作者历史自述曾在FlontDoor注册并投稿",
+      "evidenceLevel": "L1-可读取的一手历史网页",
+      "evidenceScope": "网页正文及真实href；不证明音乐字节相同",
+      "source": "https://web.archive.org/web/20120806095748/http://ennui.in/yoa/dtm2011.html",
+      "originalUrl": "http://ennui.in/yoa/dtm2011.html",
+      "snapshotTimeUTC": "2012-08-06T09:57:48+00:00",
+      "eventDate": "2011-02-26",
+      "eventDateMeaning": "页面自报改訂日期",
+      "checkedDate": "2026-12-15",
+      "timezone": "Asia/Shanghai",
+      "claim": "Q083与Q085自述曾在FlontDoor注册并发表原创曲；可作为作者个人站与FlontDoor社区关系的一手旁证。",
+      "limits": "问卷没有列出No.3868/No.3902，也没有写账号ewyn；不能据此独立确定具体原下载文件。",
+      "responseSha256": "502fd71bb77b0c5ebfb6382e9cb32a257c65e4a3b3be2d9ecf47b04d8612ad19",
+      "responseBytes": 28782,
+      "encoding": "CP932",
+      "rawBytesIncluded": false
+    },
+    {
+      "id": "CW-F06",
+      "title": "2012主页声明停止公开过去作品",
+      "evidenceLevel": "L1-可读取的一手历史网页",
+      "evidenceScope": "网页正文及真实href；不证明音乐字节相同",
+      "source": "https://web.archive.org/web/20120806101135/http://ennui.in/yoa/main.html",
+      "originalUrl": "http://ennui.in/yoa/main.html",
+      "snapshotTimeUTC": "2012-08-06T10:11:35+00:00",
+      "eventDate": "2012-04-25",
+      "eventDateMeaning": "页面最后更新行日期",
+      "checkedDate": "2026-12-15",
+      "timezone": "Asia/Shanghai",
+      "claim": "主页最后更新行标2012/04/25，声明结束过去作品的公开，另称解散专辑构想；页面仍有Music(BMS)入口。",
+      "limits": "公告未逐曲点名两首目标；不证明文件删除、存档不存在，也不等同2019全站关闭。",
+      "responseSha256": "4bfac3851f9352cb4f765da60f7cbf0f7ad88c0dd6d82049f7fb2f84ca159923",
+      "responseBytes": 12229,
+      "encoding": "CP932",
+      "rawBytesIncluded": false
+    },
+    {
+      "id": "CW-F07",
+      "title": "2007个人站直接链接FlontDoor难民营",
+      "evidenceLevel": "L1-可读取的一手历史网页",
+      "evidenceScope": "网页正文及真实href；不证明音乐字节相同",
+      "source": "https://web.archive.org/web/20070130170754/http://highoc-nostalgy.hp.infoseek.co.jp/main.html",
+      "originalUrl": "http://highoc-nostalgy.hp.infoseek.co.jp/main.html",
+      "snapshotTimeUTC": "2007-01-30T17:07:54+00:00",
+      "eventDate": null,
+      "eventDateMeaning": null,
+      "checkedDate": "2026-12-15",
+      "timezone": "Asia/Shanghai",
+      "claim": "2007 main捕获包含FlontDoor难民营（暂定）链接到http://music.geocities.jp/xhqjs083/flont_door/，并给出Music菜单。",
+      "limits": "这是作者站对社区后续站点的出站链接；不是该避难营具有两首MIDI的证明。页面末次更新只写1/20，不补年份。",
+      "responseSha256": "21ca6fb4d3029208bf281a973ae97279520bfd6813aff9a32694c6736b3efbfb",
+      "responseBytes": 11604,
+      "encoding": "CP932",
+      "rawBytesIncluded": false,
+      "observedLinks": [
+        {
+          "label": "FlontDoor 難民キャンプ(暫定)",
+          "resolvedOriginalUrl": "http://music.geocities.jp/xhqjs083/flont_door/"
+        }
+      ]
+    },
+    {
+      "id": "CW-F08",
+      "title": "当前作者页补足个人站起止与名义变化",
+      "evidenceLevel": "L1-可读取的一手当前网页",
+      "evidenceScope": "作者对历史的当前自述",
+      "source": "https://raymaykikou.com/aboutus.html",
+      "originalUrl": "https://raymaykikou.com/aboutus.html",
+      "snapshotTimeUTC": null,
+      "eventDate": null,
+      "checkedDate": "2026-12-15",
+      "timezone": "Asia/Shanghai",
+      "webRefs": [
+        "turn326572994view1",
+        "turn515300465view0"
+      ],
+      "claim": "作者页记录2005-10-09个人站开设，2019-04-30关闭并完全转移至当前网站，2021-12-27个人音乐名义由yoa变为うしろぎよあ；另记录2004-08-19开始在音乐社区发表并使用yoa名义。",
+      "limits": "2004条目未点名FlontDoor；这些为当前作者回顾，不是2004/2005当年捕获。没有证明两个版本音频相同。",
+      "rawBytesIncluded": false
+    }
+  ],
+  "branchSummary": {
+    "originalMidiRecovered": 0,
+    "audioComparisonsPerformed": 0,
+    "newExactMidiLink": "http://ennui.in/yoa/music/music1/gw.mid",
+    "scopeNote": "兄弟代理负责该gw.mid可用性后续与2025公开试听。"
+  }
+}

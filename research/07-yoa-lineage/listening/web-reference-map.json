@@ -1,0 +1,241 @@
+{
+  "schemaVersion": "1.0.0",
+  "mappingDate": "2026-12-15",
+  "timezone": "Asia/Shanghai",
+  "sourceLog": "web-request-log.json",
+  "method": "只使用本分支既有工具返回与既有网页提取；没有新增网络请求，没有猜测链接目标。",
+  "refToUrl": {
+    "turn693103023view2": "https://raymaykikou.com/",
+    "turn713351588view2": "https://raymaykikou.com/works/bwcd2502.html",
+    "turn713351588view3": "https://dawnsystem20th.netlify.app/",
+    "turn713351588view4": "https://raymaykikou.com/aboutus.html",
+    "turn713351588view5": "https://raymaykikou.com/works_a.html",
+    "turn381271733view0": "https://raymaykikou.com/works/bwcd2502.html",
+    "turn381271733view1": "https://dawnsystem20th.netlify.app/",
+    "turn471029020view0": "https://link-map.jp/links/6BzcwuEd",
+    "turn793583555view0": "https://music.apple.com/us/artist/dawn-system/1327329396",
+    "turn793583555view1": "https://s.awa.fm/album/6918b4f9322ea2b8d626"
+  },
+  "commandResolutions": [
+    {
+      "commandId": "L003-click-1",
+      "kind": "click",
+      "parentRef": "turn693103023view2",
+      "parentUrl": "https://raymaykikou.com/",
+      "linkId": 17,
+      "destinationUrl": "https://raymaykikou.com/works/bwcd2502.html",
+      "resultRef": "turn713351588view2",
+      "result": "网页可读取"
+    },
+    {
+      "commandId": "L003-click-2",
+      "kind": "click",
+      "parentRef": "turn693103023view2",
+      "parentUrl": "https://raymaykikou.com/",
+      "linkId": 20,
+      "destinationUrl": "https://dawnsystem20th.netlify.app/",
+      "resultRef": "turn713351588view3",
+      "result": "网页可读取"
+    },
+    {
+      "commandId": "L003-click-3",
+      "kind": "click",
+      "parentRef": "turn693103023view2",
+      "parentUrl": "https://raymaykikou.com/",
+      "linkId": 1,
+      "destinationUrl": "https://raymaykikou.com/aboutus.html",
+      "resultRef": "turn713351588view4",
+      "result": "网页可读取"
+    },
+    {
+      "commandId": "L003-click-4",
+      "kind": "click",
+      "parentRef": "turn693103023view2",
+      "parentUrl": "https://raymaykikou.com/",
+      "linkId": 2,
+      "destinationUrl": "https://raymaykikou.com/works_a.html",
+      "resultRef": "turn713351588view5",
+      "result": "网页可读取"
+    },
+    {
+      "commandId": "L005-click-1",
+      "kind": "click",
+      "parentRef": "turn381271733view0",
+      "parentUrl": "https://raymaykikou.com/works/bwcd2502.html",
+      "linkId": 11,
+      "destinationUrl": "https://link-map.jp/links/6BzcwuEd",
+      "resultRef": "turn471029020view0",
+      "result": "网页可读取"
+    },
+    {
+      "commandId": "L005-click-2",
+      "kind": "click",
+      "parentRef": "turn381271733view0",
+      "parentUrl": "https://raymaykikou.com/works/bwcd2502.html",
+      "linkId": 12,
+      "destinationUrl": "https://www.youtube.com/embed/XOoYSsVH6Q8",
+      "resultRef": "turn471029020view1",
+      "result": "web工具报不可访问；该次结果明确给出了目的URL"
+    },
+    {
+      "commandId": "L005-click-3",
+      "kind": "click",
+      "parentRef": "turn381271733view1",
+      "parentUrl": "https://dawnsystem20th.netlify.app/",
+      "linkId": 6,
+      "destinationUrl": "https://w.soundcloud.com/player/?amp%3Bauto_play=false&amp%3Bcolor=%23ff5500&amp%3Bhide_related=false&amp%3Bshow_comments=true&amp%3Bshow_reposts=false&amp%3Bshow_teaser=true&amp%3Bshow_user=true&amp%3Bvisual=true&url=https://api.soundcloud.com/tracks/2192955863",
+      "resultRef": "turn471029020view2",
+      "result": "工具返回SoundCloud widget，0行正文；保留工具明确返回的重定向URL原样，不自行规范化参数"
+    },
+    {
+      "commandId": "L005-click-4",
+      "kind": "click",
+      "parentRef": "turn381271733view1",
+      "parentUrl": "https://dawnsystem20th.netlify.app/",
+      "linkId": 7,
+      "destinationUrl": "https://www.youtube.com/embed/XOoYSsVH6Q8",
+      "resultRef": "turn471029020view3",
+      "result": "web工具报不可访问；该次结果明确给出了目的URL"
+    },
+    {
+      "commandId": "L005-click-5",
+      "kind": "click",
+      "parentRef": "turn381271733view1",
+      "parentUrl": "https://dawnsystem20th.netlify.app/",
+      "linkId": 20,
+      "destinationUrl": "https://soundcloud.com/yoakemae/",
+      "resultRef": "turn471029020view4",
+      "result": "web工具报不可访问；该次结果明确给出了目的URL；后续匿名HTTP记录另列"
+    },
+    {
+      "commandId": "L006-click-1",
+      "kind": "click",
+      "parentRef": "turn471029020view0",
+      "parentUrl": "https://link-map.jp/links/6BzcwuEd",
+      "linkId": 3,
+      "destinationUrl": "https://link-map.jp/img/common/store-link-img/logo-apple_music@2x.png",
+      "resultRef": "turn175974097view1",
+      "result": "打开的是平台logo图片，不是试听目的地"
+    },
+    {
+      "commandId": "L006-click-2",
+      "kind": "click",
+      "parentRef": "turn471029020view0",
+      "parentUrl": "https://link-map.jp/links/6BzcwuEd",
+      "linkId": 4,
+      "destinationUrl": "https://link-map.jp/img/common/store-link-img/logo-amazon_music_unlimited@2x.png",
+      "resultRef": "turn175974097view2",
+      "result": "打开的是平台logo图片，不是试听目的地"
+    },
+    {
+      "commandId": "L006-click-3",
+      "kind": "click",
+      "parentRef": "turn471029020view0",
+      "parentUrl": "https://link-map.jp/links/6BzcwuEd",
+      "linkId": 5,
+      "destinationUrl": "https://link-map.jp/img/common/store-link-img/logo-spotify@2x.png",
+      "resultRef": "turn175974097view3",
+      "result": "打开的是平台logo图片，不是试听目的地"
+    },
+    {
+      "commandId": "L006-click-4",
+      "kind": "click",
+      "parentRef": "turn471029020view0",
+      "parentUrl": "https://link-map.jp/links/6BzcwuEd",
+      "linkId": 6,
+      "destinationUrl": "https://link-map.jp/img/common/store-link-img/logo-youtube_misic@2x.png",
+      "resultRef": "turn175974097view4",
+      "result": "打开的是平台logo图片，不是试听目的地；misic拼写按实际URL保留"
+    },
+    {
+      "commandId": "L006-click-5",
+      "kind": "click",
+      "parentRef": "turn471029020view0",
+      "parentUrl": "https://link-map.jp/links/6BzcwuEd",
+      "linkId": 7,
+      "destinationUrl": "https://link-map.jp/img/common/store-link-img/logo-awa@2x.png",
+      "resultRef": "turn175974097view5",
+      "result": "打开的是平台logo图片，不是试听目的地"
+    },
+    {
+      "commandId": "L006-click-6",
+      "kind": "click",
+      "parentRef": "turn471029020view0",
+      "parentUrl": "https://link-map.jp/links/6BzcwuEd",
+      "linkId": 24,
+      "destinationUrl": "https://link-map.jp/img/common/store-link-img/logo-recochoku@2x.png",
+      "resultRef": "turn175974097view6",
+      "result": "打开的是平台logo图片，不是试听目的地"
+    },
+    {
+      "commandId": "L009-click-1",
+      "kind": "click",
+      "parentRef": "turn793583555view0",
+      "parentUrl": "https://music.apple.com/us/artist/dawn-system/1327329396",
+      "linkId": 19,
+      "destinationUrl": "https://music.apple.com/us/album/%E5%A4%9C%E6%98%8E%E3%81%91%E3%82%92%E6%8E%A2%E3%81%99%E6%97%85%E3%81%AE%E8%BF%BD%E6%83%B3%E6%9B%B2/1890099385",
+      "resultRef": "turn910838379view0",
+      "result": "Apple专辑页可读取"
+    },
+    {
+      "commandId": "L009-click-2",
+      "kind": "click",
+      "parentRef": "turn793583555view0",
+      "parentUrl": "https://music.apple.com/us/artist/dawn-system/1327329396",
+      "linkId": 17,
+      "destinationUrl": "https://music.apple.com/us/album/cloudy-window/1890099385?i=1890099390",
+      "resultRef": "turn910838379view1",
+      "result": "Apple曲目页可读取"
+    },
+    {
+      "commandId": "L009-click-3",
+      "kind": "click",
+      "parentRef": "turn793583555view1",
+      "parentUrl": "https://s.awa.fm/album/6918b4f9322ea2b8d626",
+      "linkId": 9,
+      "destinationUrl": "https://s.awa.fm/track/01f266f8a07aff116666",
+      "resultRef": "turn910838379view2",
+      "result": "AWA週休曲目页可读取"
+    },
+    {
+      "commandId": "L009-click-4",
+      "kind": "click",
+      "parentRef": "turn793583555view1",
+      "parentUrl": "https://s.awa.fm/album/6918b4f9322ea2b8d626",
+      "linkId": 11,
+      "destinationUrl": "https://s.awa.fm/track/fe1a2642918163632868",
+      "resultRef": "turn910838379view3",
+      "result": "AWACloudy曲目页可读取"
+    }
+  ],
+  "openResolutions": [
+    {
+      "commandId": "L004-open-1",
+      "refId": "turn713351588view2",
+      "url": "https://raymaykikou.com/works/bwcd2502.html"
+    },
+    {
+      "commandId": "L004-open-2",
+      "refId": "turn713351588view3",
+      "url": "https://dawnsystem20th.netlify.app/"
+    },
+    {
+      "commandId": "L004-open-3",
+      "refId": "turn713351588view4",
+      "url": "https://raymaykikou.com/aboutus.html"
+    },
+    {
+      "commandId": "L004-open-4",
+      "refId": "turn713351588view5",
+      "url": "https://raymaykikou.com/works_a.html"
+    }
+  ],
+  "unresolvedRequestedRefs": [],
+  "unresolvedClickDestinations": [],
+  "notes": [
+    "refToUrl覆盖该日志所有以turn引用作为输入的来源页；结果ref用于保留追溯，不要求读者依赖会话才能打开页面。",
+    "图标点击保留为图标结果，不把它们改写成后来从data-link-url发现的真实发行平台地址。",
+    "SoundCloud widget参数保留实际工具返回形式；作者原iframe另见既有special-links提取。",
+    "网页失败和播放状态仍以原日志为准；本映射不新增可访问性或音源身份结论。"
+  ]
+}

@@ -1,0 +1,108 @@
+{
+  "schemaVersion": 1,
+  "checkedDate": "2026-12-15",
+  "timezone": "Asia/Shanghai",
+  "derivedFrom": "Previously saved successful web retrieval records; no new network requests were made for this map.",
+  "scope": "Portable mapping for transient web source references used in research logs. Archive capture timestamps describe each returned page, not the parent page or requested replay time.",
+  "references": [
+    {
+      "ref": "turn219067184view0",
+      "title": "黎明機構",
+      "pageUrl": "https://raymaykikou.com/",
+      "pageUrlBasis": "URL explicitly opened; successful page result",
+      "originalUrl": "https://raymaykikou.com/",
+      "snapshotTimeUTC": null,
+      "sourceLogRecord": "CW-Q003",
+      "knownClicks": [
+        {
+          "commandId": 1,
+          "resultRef": "turn326572994view1",
+          "actualReturnedPageUrl": "https://raymaykikou.com/aboutus.html",
+          "status": "retrieved",
+          "sourceLogRecord": "CW-Q004"
+        }
+      ]
+    },
+    {
+      "ref": "turn444515576view1",
+      "title": "究極のLR2IRリンク集 ~楽曲サイト編~｜solitarywalker",
+      "pageUrl": "https://note.com/solitary_walker/n/n255f2a02e6c1",
+      "pageUrlBasis": "URL explicitly opened; successful page result",
+      "originalUrl": "https://note.com/solitary_walker/n/n255f2a02e6c1",
+      "snapshotTimeUTC": null,
+      "sourceLogRecord": "CW-Q007",
+      "knownClicks": [
+        {
+          "commandId": 95,
+          "resultRef": "turn515300465view1",
+          "actualReturnedPageUrl": "https://web.archive.org/web/20170919195825/http:/ennui.in/yoa/",
+          "observedWaybackBannerUrl": "https://web.archive.org/web/20170919195825/http://ennui.in:80/yoa/",
+          "status": "retrieved",
+          "sourceLogRecord": "CW-Q008",
+          "note": "The returned URL is preserved verbatim. The well-formed replay URL was separately observed in the page Wayback banner."
+        }
+      ]
+    },
+    {
+      "ref": "turn515300465view1",
+      "title": "high-oc nostalgy.",
+      "pageUrl": "https://web.archive.org/web/20170919195825/http://ennui.in:80/yoa/",
+      "pageUrlBasis": "Explicit in-page Wayback banner; not an inferred URL repair",
+      "originalUrl": "http://ennui.in:80/yoa/",
+      "snapshotTimeUTC": "2017-09-19T19:58:25Z",
+      "sourceLogRecord": "CW-Q008",
+      "toolDisplayUrl": "https://web.archive.org/web/20170919195825/http%3A/ennui.in/yoa/",
+      "toolReturnedUrl": "https://web.archive.org/web/20170919195825/http:/ennui.in/yoa/",
+      "knownClicks": [
+        {
+          "commandId": 4,
+          "resultRef": "turn738641267view0",
+          "actualReturnedPageUrl": "https://web.archive.org/web/20160417002737/http://ennui.in/yoa/main.html",
+          "snapshotTimeUTC": "2016-04-17T00:27:37Z",
+          "status": "retrieved",
+          "sourceLogRecord": "CW-Q009"
+        }
+      ]
+    },
+    {
+      "ref": "turn738641267view0",
+      "title": "High-oc nostalgy.",
+      "pageUrl": "https://web.archive.org/web/20160417002737/http://ennui.in/yoa/main.html",
+      "pageUrlBasis": "Explicit redirected URL and in-page Wayback banner agree",
+      "originalUrl": "http://ennui.in/yoa/main.html",
+      "snapshotTimeUTC": "2016-04-17T00:27:37Z",
+      "sourceLogRecord": "CW-Q009",
+      "toolDisplayUrl": "https://web.archive.org/web/20170919195825/http%3A/ennui.in/yoa/main.html",
+      "knownClicks": [
+        {
+          "commandId": 6,
+          "resultRef": "turn226170043view0",
+          "actualReturnedPageUrl": "https://web.archive.org/web/20150325000527/http://fdist.ps.land.to/bms/music_bms.html",
+          "snapshotTimeUTC": "2015-03-25T00:05:27Z",
+          "status": "retrieved",
+          "sourceLogRecord": "CW-Q010"
+        },
+        {
+          "commandId": 7,
+          "resultRef": "turn226170043view1",
+          "actualReturnedPageUrl": "https://web.archive.org/web/20150124041831/http://ennui.in/yoa/works.html",
+          "snapshotTimeUTC": "2015-01-24T04:18:31Z",
+          "status": "retrieved",
+          "sourceLogRecord": "CW-Q010"
+        }
+      ]
+    },
+    {
+      "ref": "turn226170043view0",
+      "title": "muSIC bmS",
+      "pageUrl": "https://web.archive.org/web/20150325000527/http://fdist.ps.land.to/bms/music_bms.html",
+      "pageUrlBasis": "Explicit redirected URL in successful page result",
+      "originalUrl": "http://fdist.ps.land.to/bms/music_bms.html",
+      "snapshotTimeUTC": "2015-03-25T00:05:27Z",
+      "sourceLogRecord": "CW-Q010",
+      "toolDisplayUrl": "https://web.archive.org/web/20160417002737/http%3A/fdist.ps.land.to/bms/music_bms.html",
+      "observedWaybackBannerUrl": "https://web.archive.org/web/20150325000527/http://fdist.ps.land.to:80/bms/music_bms.html",
+      "knownClicks": []
+    }
+  ]
+}

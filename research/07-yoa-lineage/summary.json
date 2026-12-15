@@ -1,0 +1,22 @@
+{
+  "queryDate": "2026-12-15",
+  "timezone": "Asia/Shanghai",
+  "baselineCommit": "8b3ec576e7ac6f473d8b9795fc98982b329987f3",
+  "newCardEvidenceCount": 14,
+  "loggedOperationCount": 278,
+  "operationsByBranch": {
+    "root": 60,
+    "cloudy": 81,
+    "weekday": 70,
+    "listening": 67
+  },
+  "operationCountMeaning": "每个检索、打开、点击、只读基线读取、公开HTTP请求计1条；不是独立来源数。批次搜索不伪造逐查询命中归属。",
+  "originalMidiRecovered": 0,
+  "verifiedCurrentReleasePreviews": 2,
+  "previewDurationSecondsEach": 30.016009,
+  "audioIdentityComparisons": 0,
+  "repositoryMutations": 0,
+  "audioPackaged": false,
+  "fullThirdPartyPagesPackaged": false,
+  "validationFile": "validation/import-validation.json"
+}

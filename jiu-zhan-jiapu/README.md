@@ -72,6 +72,7 @@ schemaVersion 仍为 **0.1.0**（导出兼容 V0.1）；应用版本号为 V0.2�
 | `exports/sample-notes-backup.json` | 假卡整库备份样例（kind `jiapu-notes-backup`，不含真实笔记） |
 | `exports/musewiki-migration-card.json` | MuseWiki 迁址示例，schemaVersion 0.1.0，可导入 |
 | `exports/yoa-lineage-card.json` | 编入索引的 yoa / ewyn 卡（schemaVersion 0.1.0）。No.3868《Cloudy Window》、No.3902《週休５日》与 2023／2025 发行，可导入 |
+| `exports/yoa-lineage-additions-2026-12-15.json` | 第七轮 14 条新增证据，独立卡 ID；作者站 MIDI 链接与 2025 官方短试听分开记录，原 MIDI 未恢复。手动导入后进入本机索引 |
 | `exports/yoa-two-works-lineage.json` | 较早一份同题导出，索引不读取它 |
 | `TEST-RESULTS-v0.2.md` | V0.2 验收记录 |
 | `TEST-RESULTS-notes-backup.md` | 本机笔记防覆盖与整库备份的验收记录 |
@@ -86,3 +87,7 @@ schemaVersion 仍为 **0.1.0**（导出兼容 V0.1）；应用版本号为 V0.2�
 ## 时区
 
 Asia/Shanghai (UTC+8)。Wayback 快照若带 UTC，页面会另注。
+
+## 2026-12-15：yoa 新增证据卡
+
+[下载新增 JSON](exports/yoa-lineage-additions-2026-12-15.json)后，通过上面的单卡导入流程加入本机笔记。它与原卡共存，不替换原有七条。来源、278 条操作日志及验证边界见[第七轮研究说明](../research/07-yoa-lineage/README.md)。

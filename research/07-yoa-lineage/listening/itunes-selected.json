@@ -1,0 +1,53 @@
+[
+  {
+    "wrapperType": "collection",
+    "collectionId": 1890099385,
+    "trackId": null,
+    "artistId": 1327329396,
+    "artistName": "dawn-system",
+    "collectionName": "夜明けを探す旅の追想曲",
+    "trackName": null,
+    "trackNumber": null,
+    "trackCount": 10,
+    "trackTimeMillis": null,
+    "releaseDate": "2025-10-26T07:00:00Z",
+    "copyright": "℗ 2025 BWRECORDS",
+    "collectionViewUrl": "https://music.apple.com/jp/album/%E5%A4%9C%E6%98%8E%E3%81%91%E3%82%92%E6%8E%A2%E3%81%99%E6%97%85%E3%81%AE%E8%BF%BD%E6%83%B3%E6%9B%B2/1890099385?uo=4",
+    "trackViewUrl": null,
+    "previewUrl": null
+  },
+  {
+    "wrapperType": "track",
+    "collectionId": 1890099385,
+    "trackId": 1890099388,
+    "artistId": 1327329396,
+    "artistName": "dawn-system",
+    "collectionName": "夜明けを探す旅の追想曲",
+    "trackName": "週休5日(20年後)",
+    "trackNumber": 3,
+    "trackCount": 10,
+    "trackTimeMillis": 96000,
+    "releaseDate": "2025-10-26T12:00:00Z",
+    "copyright": null,
+    "collectionViewUrl": "https://music.apple.com/jp/album/%E9%80%B1%E4%BC%915%E6%97%A5-20%E5%B9%B4%E5%BE%8C/1890099385?i=1890099388&uo=4",
+    "trackViewUrl": "https://music.apple.com/jp/album/%E9%80%B1%E4%BC%915%E6%97%A5-20%E5%B9%B4%E5%BE%8C/1890099385?i=1890099388&uo=4",
+    "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e3/5f/98/e35f98ce-dbdd-d266-48b3-6b7132f53958/mzaf_11831879142943931275.plus.aac.p.m4a"
+  },
+  {
+    "wrapperType": "track",
+    "collectionId": 1890099385,
+    "trackId": 1890099390,
+    "artistId": 1327329396,
+    "artistName": "dawn-system",
+    "collectionName": "夜明けを探す旅の追想曲",
+    "trackName": "Cloudy Window ～曇った窓ガラス～",
+    "trackNumber": 5,
+    "trackCount": 10,
+    "trackTimeMillis": 317000,
+    "releaseDate": "2025-10-26T12:00:00Z",
+    "copyright": null,
+    "collectionViewUrl": "https://music.apple.com/jp/album/cloudy-window-%E6%9B%87%E3%81%A3%E3%81%9F%E7%AA%93%E3%82%AC%E3%83%A9%E3%82%B9/1890099385?i=1890099390&uo=4",
+    "trackViewUrl": "https://music.apple.com/jp/album/cloudy-window-%E6%9B%87%E3%81%A3%E3%81%9F%E7%AA%93%E3%82%AC%E3%83%A9%E3%82%B9/1890099385?i=1890099390&uo=4",
+    "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ad/ac/70/adac70cf-04ab-8d4b-7581-91ab812a5452/mzaf_14680212047785488993.plus.aac.p.m4a"
+  }
+]

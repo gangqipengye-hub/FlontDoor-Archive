@@ -1,0 +1,1233 @@
+{
+  "checkedDate": "2026-12-15",
+  "timezone": "Asia/Shanghai",
+  "scope": "Cloudy Window / yoa 旧站与存档分支；包括过程中发现的週休５日真实链接。",
+  "records": [
+    {
+      "id": "CW-Q001-system2_search_query-1",
+      "checkedDate": "2026-12-15",
+      "timezone": "Asia/Shanghai",
+      "method": "system2_search_query",
+      "request": {
+        "q": "\"Cloudy Window\" yoa midi"
+      },
+      "resultSummary": "组合检索仅返回已知2023/2025发行页及缺乏出处链的同名结果；未发现新的原始MIDI。MidiShow的Cloudy标注另一作曲者，未归入目标。",
+      "evidenceLevel": "检索日志；各事实等级见 findings.json",
+      "resultBatch": "CW-Q001",
+      "resultBatchRefs": [
+        "turn637696048search0",
+        "turn637696048search1",
+        "turn637696048search2",
+        "turn637696048search3",
+        "turn637696048search4",
+        "turn637696048search5",
+        "turn637696048search6",
+        "turn637696048search7",
+        "turn637696048search8",
+        "turn637696048search9",
+        "turn637696048search10",
+        "turn637696048search11",
+        "turn637696048search12",
+        "turn637696048search13",
+        "turn637696048search14",
+        "turn637696048search35",
+        "turn637696048search36",
+        "turn637696048search15",
+        "turn637696048search37",
+        "turn637696048search16",
+        "turn637696048search38",
+        "turn637696048search39",
+        "turn637696048search17"
+      ],
+      "note": "多条请求同批返回；resultSummary描述该批已观察结果，不把返回网页推定为每条查询均命中。"
+    },
+    {
+      "id": "CW-Q001-system2_search_query-2",
+      "checkedDate": "2026-12-15",
+      "timezone": "Asia/Shanghai",
+      "method": "system2_search_query",
+      "request": {
+        "q": "\"ewyn\" \"yoa\""
+      },
+      "resultSummary": "组合检索仅返回已知2023/2025发行页及缺乏出处链的同名结果；未发现新的原始MIDI。MidiShow的Cloudy标注另一作曲者，未归入目标。",
+      "evidenceLevel": "检索日志；各事实等级见 findings.json",
+      "resultBatch": "CW-Q001",
+      "resultBatchRefs": [
+        "turn637696048search0",
+        "turn637696048search1",
+        "turn637696048search2",
+        "turn637696048search3",
+        "turn637696048search4",
+        "turn637696048search5",
+        "turn637696048search6",
+        "turn637696048search7",
+        "turn637696048search8",
+        "turn637696048search9",
+        "turn637696048search10",
+        "turn637696048search11",
+        "turn637696048search12",
+        "turn637696048search13",
+        "turn637696048search14",
+        "turn637696048search35",
+        "turn637696048search36",
+        "turn637696048search15",
+        "turn637696048search37",
+        "turn637696048search16",
+        "turn637696048search38",
+        "turn637696048search39",
+        "turn637696048search17"
+      ],
+      "note": "多条请求同批返回；resultSummary描述该批已观察结果，不把返回网页推定为每条查询均命中。"
+    },
+    {
+      "id": "CW-Q001-system2_search_query-3",
+      "checkedDate": "2026-12-15",
+      "timezone": "Asia/Shanghai",
+      "method": "system2_search_query",
+      "request": {
+        "q": "\"cloudy.mid\" yoa"
+      },
+      "resultSummary": "组合检索仅返回已知2023/2025发行页及缺乏出处链的同名结果；未发现新的原始MIDI。MidiShow的Cloudy标注另一作曲者，未归入目标。",
+      "evidenceLevel": "检索日志；各事实等级见 findings.json",
+      "resultBatch": "CW-Q001",
+      "resultBatchRefs": [
+        "turn637696048search0",
+        "turn637696048search1",
+        "turn637696048search2",
+        "turn637696048search3",
+        "turn637696048search4",
+        "turn637696048search5",
+        "turn637696048search6",
+        "turn637696048search7",
+        "turn637696048search8",
+        "turn637696048search9",
+        "turn637696048search10",
+        "turn637696048search11",
+        "turn637696048search12",
+        "turn637696048search13",
+        "turn637696048search14",
+        "turn637696048search35",
+        "turn637696048search36",
+        "turn637696048search15",
+        "turn637696048search37",
+        "turn637696048search16",
+        "turn637696048search38",
+        "turn637696048search39",
+        "turn637696048search17"
+      ],
+      "note": "多条请求同批返回；resultSummary描述该批已观察结果，不把返回网页推定为每条查询均命中。"
+    },
+    {
+      "id": "CW-G001",
+      "checkedDate": "2026-12-15",
+      "timezone": "Asia/Shanghai",
+      "method": "github.fetch",
+      "source": "https://api.github.com/repos/gangqipengye-hub/FlontDoor-Archive/git/trees/main?recursive=1",
+      "resultSummary": "只读既有仓库研究记录/目录，用于去重与确认旧基线；没有修改或推送。",
+      "evidenceLevel": "既有基线读取"
+    },
+    {
+      "id": "CW-Q002-system1_search_query-1",
+      "checkedDate": "2026-12-15",
+      "timezone": "Asia/Shanghai",
+      "method": "system1_search_query",
+      "request": {
+        "q": "\"yoa\" \"MIDI\" \"ホームページ\""
+      },
+      "resultSummary": "强化检索仍以已知BOOTH发行和活动目录为主；无新的目标MIDI链接。",
+      "evidenceLevel": "检索日志；各事实等级见 findings.json",
+      "resultBatch": "CW-Q002",
+      "resultBatchRefs": [
+        "turn298957958search0",
+        "turn298957958search1",
+        "turn298957958search2",
+        "turn298957958search3",
+        "turn298957958search4",
+        "turn298957958search5",
+        "turn298957958search6",
+        "turn298957958search7",
+        "turn298957958search8",
+        "turn298957958search9",
+        "turn298957958search10"
+      ],
+      "note": "多条请求同批返回；resultSummary描述该批已观察结果，不把返回网页推定为每条查询均命中。"
+    },
+    {
+      "id": "CW-Q002-system1_search_query-2",
+      "checkedDate": "2026-12-15",
+      "timezone": "Asia/Shanghai",
+      "method": "system1_search_query",
+      "request": {
+        "q": "\"Cloudy Window\" \"yoa\" -site:amazon.com -site:amazon.co.jp"
+      },
+      "resultSummary": "强化检索仍以已知BOOTH发行和活动目录为主；无新的目标MIDI链接。",
+      "evidenceLevel": "检索日志；各事实等级见 findings.json",
+      "resultBatch": "CW-Q002",
+      "resultBatchRefs": [
+        "turn298957958search0",
+        "turn298957958search1",
+        "turn298957958search2",
+        "turn298957958search3",
+        "turn298957958search4",
+        "turn298957958search5",
+        "turn298957958search6",
+        "turn298957958search7",
+        "turn298957958search8",
+        "turn298957958search9",
+        "turn298957958search10"
+      ],
+      "note": "多条请求同批返回；resultSummary描述该批已观察结果，不把返回网页推定为每条查询均命中。"
+    },
+    {
+      "id": "CW-Q002-system1_search_query-3",
+      "checkedDate": "2026-12-15",
+      "timezone": "Asia/Shanghai",
+      "method": "system1_search_query",
+      "request": {
+        "q": "\"yoa\" \"ewyn\" music"
+      },
+      "resultSummary": "强化检索仍以已知BOOTH发行和活动目录为主；无新的目标MIDI链接。",
+      "evidenceLevel": "检索日志；各事实等级见 findings.json",
+      "resultBatch": "CW-Q002",
+      "resultBatchRefs": [
+        "turn298957958search0",
+        "turn298957958search1",
+        "turn298957958search2",
+        "turn298957958search3",
+        "turn298957958search4",
+        "turn298957958search5",
+        "turn298957958search6",
+        "turn298957958search7",
+        "turn298957958search8",
+        "turn298957958search9",
+        "turn298957958search10"
+      ],
+      "note": "多条请求同批返回；resultSummary描述该批已观察结果，不把返回网页推定为每条查询均命中。"
+    },
+    {
+      "id": "CW-G-research/04-creator-sources/Creator-Sources.md",
+      "checkedDate": "2026-12-15",
+      "timezone": "Asia/Shanghai",
+      "method": "github.fetch_file",
+      "source": "https://github.com/gangqipengye-hub/FlontDoor-Archive/blob/449f6695dd9c81b836b32b1edd35149c9dec76ca/research/04-creator-sources/Creator-Sources.md",
+      "resultSummary": "只读既有仓库研究记录/目录，用于去重与确认旧基线；没有修改或推送。",
+      "evidenceLevel": "既有基线读取"
+    },
+    {
+      "id": "CW-G-research/04-creator-sources/evidence/authors-2005.csv",
+      "checkedDate": "2026-12-15",
+      "timezone": "Asia/Shanghai",
+      "method": "github.fetch_file",
+      "source": "https://github.com/gangqipengye-hub/FlontDoor-Archive/blob/449f6695dd9c81b836b32b1edd35149c9dec76ca/research/04-creator-sources/evidence/authors-2005.csv",
+      "resultSummary": "只读既有仓库研究记录/目录，用于去重与确认旧基线；没有修改或推送。",
+      "evidenceLevel": "既有基线读取"
+    },
+    {
+      "id": "CW-G-research/04-creator-sources/evidence/http-probes.jsonl",
+      "checkedDate": "2026-12-15",
+      "timezone": "Asia/Shanghai",
+      "method": "github.fetch_file",
+      "source": "https://github.com/gangqipengye-hub/FlontDoor-Archive/blob/449f6695dd9c81b836b32b1edd35149c9dec76ca/research/04-creator-sources/evidence/http-probes.jsonl",
+      "resultSummary": "只读既有仓库研究记录/目录，用于去重与确认旧基线；没有修改或推送。",
+      "evidenceLevel": "既有基线读取"
+    },
+    {
+      "id": "CW-G-research/01-investigation/evidence/catalogue-2005.csv",
+      "checkedDate": "2026-12-15",
+      "timezone": "Asia/Shanghai",
+      "method": "github.fetch_file",
+      "source": "https://github.com/gangqipengye-hub/FlontDoor-Archive/blob/449f6695dd9c81b836b32b1edd35149c9dec76ca/research/01-investigation/evidence/catalogue-2005.csv",
+      "resultSummary": "只读既有仓库研究记录/目录，用于去重与确认旧基线；没有修改或推送。",
+      "evidenceLevel": "既有基线读取"
+    },
+    {
+      "id": "CW-G-research/01-investigation/evidence/http-probes.jsonl",
+      "checkedDate": "2026-12-15",
+      "timezone": "Asia/Shanghai",
+      "method": "github.fetch_file",
+      "source": "https://github.com/gangqipengye-hub/FlontDoor-Archive/blob/449f6695dd9c81b836b32b1edd35149c9dec76ca/research/01-investigation/evidence/http-probes.jsonl",
+      "resultSummary": "只读既有仓库研究记录/目录，用于去重与确认旧基线；没有修改或推送。",
+      "evidenceLevel": "既有基线读取"
+    },
+    {
+      "id": "CW-Q003-open-1",
+      "checkedDate": "2026-12-15",
+      "timezone": "Asia/Shanghai",
+      "method": "open",
+      "request": {
+        "ref_id": "https://raymaykikou.com/"
+      },
+      "resultSummary": "作者现站可读；二手BMS作者目录列出旧址ennui.in/yoa/，形成新的旧站入口。其他同名结果无可用出处链。",
+      "evidenceLevel": "检索日志；各事实等级见 findings.json",
+      "resultBatch": "CW-Q003",
+      "resultBatchRefs": [
+        "turn219067184search0",
+        "turn219067184search1",
+        "turn219067184search2",
+        "turn219067184search3",
+        "turn219067184search21",
+        "turn219067184search22",
+        "turn219067184search4",
+        "turn219067184search23",
+        "turn219067184search5",
+        "turn219067184search6",
+        "turn219067184search7",
+        "turn219067184search8",
+        "turn219067184search24",
+        "turn219067184search9",
+        "turn219067184search25",
+        "turn219067184search10",
+        "turn219067184search26",
+        "turn219067184search11",
+        "turn219067184search12",
+        "turn219067184search13",
+        "turn219067184search14",
+        "turn219067184search15",
+        "turn219067184view0"
+      ],
+      "note": "多条请求同批返回；resultSummary描述该批已观察结果，不把返回网页推定为每条查询均命中。"
+    },
+    {
+      "id": "CW-Q003-system2_search_query-1",
+      "checkedDate": "2026-12-15",
+      "timezone": "Asia/Shanghai",
+      "method": "system2_search_query",
+      "request": {
+        "q": "\"yoa\" \"旧サイト\""
+      },
+      "resultSummary": "作者现站可读；二手BMS作者目录列出旧址ennui.in/yoa/，形成新的旧站入口。其他同名结果无可用出处链。",
+      "evidenceLevel": "检索日志；各事实等级见 findings.json",
+      "resultBatch": "CW-Q003",
+      "resultBatchRefs": [
+        "turn219067184search0",
+        "turn219067184search1",
+        "turn219067184search2",
+        "turn219067184search3",
+        "turn219067184search21",
+        "turn219067184search22",
+        "turn219067184search4",
+        "turn219067184search23",
+        "turn219067184search5",
+        "turn219067184search6",
+        "turn219067184search7",
+        "turn219067184search8",
+        "turn219067184search24",
+        "turn219067184search9",
+        "turn219067184search25",
+        "turn219067184search10",
+        "turn219067184search26",
+        "turn219067184search11",
+        "turn219067184search12",
+        "turn219067184search13",
+        "turn219067184search14",
+        "turn219067184search15",
+        "turn219067184view0"
+      ],
+      "note": "多条请求同批返回；resultSummary描述该批已观察结果，不把返回网页推定为每条查询均命中。"
+    },
+    {
+      "id": "CW-Q003-system2_search_query-2",
+      "checkedDate": "2026-12-15",
+      "timezone": "Asia/Shanghai",
+      "method": "system2_search_query",
+      "request": {
+        "q": "\"yoa\" \"FlontDoor\""
+      },
+      "resultSummary": "作者现站可读；二手BMS作者目录列出旧址ennui.in/yoa/，形成新的旧站入口。其他同名结果无可用出处链。",
+      "evidenceLevel": "检索日志；各事实等级见 findings.json",
+      "resultBatch": "CW-Q003",
+      "resultBatchRefs": [
+        "turn219067184search0",
+        "turn219067184search1",
+        "turn219067184search2",
+        "turn219067184search3",
+        "turn219067184search21",
+        "turn219067184search22",
+        "turn219067184search4",
+        "turn219067184search23",
+        "turn219067184search5",
+        "turn219067184search6",
+        "turn219067184search7",
+        "turn219067184search8",
+        "turn219067184search24",
+        "turn219067184search9",
+        "turn219067184search25",
+        "turn219067184search10",
+        "turn219067184search26",
+        "turn219067184search11",
+        "turn219067184search12",
+        "turn219067184search13",
+        "turn219067184search14",
+        "turn219067184search15",
+        "turn219067184view0"
+      ],
+      "note": "多条请求同批返回；resultSummary描述该批已观察结果，不把返回网页推定为每条查询均命中。"
+    },
+    {
+      "id": "CW-Q003-system2_search_query-3",
+      "checkedDate": "2026-12-15",
+      "timezone": "Asia/Shanghai",
+      "method": "system2_search_query",
+      "request": {
+        "q": "\"yoa\" \"Cloudy\" -site:booth.pm"
+      },
+      "resultSummary": "作者现站可读；二手BMS作者目录列出旧址ennui.in/yoa/，形成新的旧站入口。其他同名结果无可用出处链。",
+      "evidenceLevel": "检索日志；各事实等级见 findings.json",
+      "resultBatch": "CW-Q003",
+      "resultBatchRefs": [
+        "turn219067184search0",
+        "turn219067184search1",
+        "turn219067184search2",
+        "turn219067184search3",
+        "turn219067184search21",
+        "turn219067184search22",
+        "turn219067184search4",
+        "turn219067184search23",
+        "turn219067184search5",
+        "turn219067184search6",
+        "turn219067184search7",
+        "turn219067184search8",
+        "turn219067184search24",
+        "turn219067184search9",
+        "turn219067184search25",
+        "turn219067184search10",
+        "turn219067184search26",
+        "turn219067184search11",
+        "turn219067184search12",
+        "turn219067184search13",
+        "turn219067184search14",
+        "turn219067184search15",
+        "turn219067184view0"
+      ],
+      "note": "多条请求同批返回；resultSummary描述该批已观察结果，不把返回网页推定为每条查询均命中。"
+    },
+    {
+      "id": "CW-Q004-click-1",
+      "checkedDate": "2026-12-15",
+      "timezone": "Asia/Shanghai",
+      "method": "click",
+      "request": {
+        "ref_id": "turn219067184view0",
+        "id": 1
+      },
+      "resultSummary": "作者About页明确个人站开设/关闭与名义变更时间；旧址本次web工具打开失败。该失败不证明网站或文件灭失。",
+      "evidenceLevel": "检索日志；各事实等级见 findings.json",
+      "resultBatch": "CW-Q004",
+      "resultBatchRefs": [
+        "turn326572994search0",
+        "turn326572994search1",
+        "turn326572994view0",
+        "turn326572994view1"
+      ],
+      "note": "多条请求同批返回；resultSummary描述该批已观察结果，不把返回网页推定为每条查询均命中。"
+    },
+    {
+      "id": "CW-Q004-open-1",
+      "checkedDate": "2026-12-15",
+      "timezone": "Asia/Shanghai",
+      "method": "open",
+      "request": {
+        "ref_id": "http://ennui.in/yoa/"
+      },
+      "resultSummary": "作者About页明确个人站开设/关闭与名义变更时间；旧址本次web工具打开失败。该失败不证明网站或文件灭失。",
+      "evidenceLevel": "检索日志；各事实等级见 findings.json",
+      "resultBatch": "CW-Q004",
+      "resultBatchRefs": [
+        "turn326572994search0",
+        "turn326572994search1",
+        "turn326572994view0",
+        "turn326572994view1"
+      ],
+      "note": "多条请求同批返回；resultSummary描述该批已观察结果，不把返回网页推定为每条查询均命中。"
+    },
+    {
+      "id": "CW-Q004-system2_search_query-1",
+      "checkedDate": "2026-12-15",
+      "timezone": "Asia/Shanghai",
+      "method": "system2_search_query",
+      "request": {
+        "q": "\"ennui.in/yoa\" \"Cloudy\""
+      },
+      "resultSummary": "作者About页明确个人站开设/关闭与名义变更时间；旧址本次web工具打开失败。该失败不证明网站或文件灭失。",
+      "evidenceLevel": "检索日志；各事实等级见 findings.json",
+      "resultBatch": "CW-Q004",
+      "resultBatchRefs": [
+        "turn326572994search0",
+        "turn326572994search1",
+        "turn326572994view0",
+        "turn326572994view1"
+      ],
+      "note": "多条请求同批返回；resultSummary描述该批已观察结果，不把返回网页推定为每条查询均命中。"
+    },
+    {
+      "id": "CW-Q004-system2_search_query-2",
+      "checkedDate": "2026-12-15",
+      "timezone": "Asia/Shanghai",
+      "method": "system2_search_query",
+      "request": {
+        "q": "\"yoa\" \"ハイオクノスタルジィ\""
+      },
+      "resultSummary": "作者About页明确个人站开设/关闭与名义变更时间；旧址本次web工具打开失败。该失败不证明网站或文件灭失。",
+      "evidenceLevel": "检索日志；各事实等级见 findings.json",
+      "resultBatch": "CW-Q004",
+      "resultBatchRefs": [
+        "turn326572994search0",
+        "turn326572994search1",
+        "turn326572994view0",
+        "turn326572994view1"
+      ],
+      "note": "多条请求同批返回；resultSummary描述该批已观察结果，不把返回网页推定为每条查询均命中。"
+    },
+    {
+      "id": "CW-Q004-system2_search_query-3",
+      "checkedDate": "2026-12-15",
+      "timezone": "Asia/Shanghai",
+      "method": "system2_search_query",
+      "request": {
+        "q": "\"cloudy.mid\" \"rukaf\""
+      },
+      "resultSummary": "作者About页明确个人站开设/关闭与名义变更时间；旧址本次web工具打开失败。该失败不证明网站或文件灭失。",
+      "evidenceLevel": "检索日志；各事实等级见 findings.json",
+      "resultBatch": "CW-Q004",
+      "resultBatchRefs": [
+        "turn326572994search0",
+        "turn326572994search1",
+        "turn326572994view0",
+        "turn326572994view1"
+      ],
+      "note": "多条请求同批返回；resultSummary描述该批已观察结果，不把返回网页推定为每条查询均命中。"
+    },
+    {
+      "id": "CW-Q005-system1_search_query-1",
+      "checkedDate": "2026-12-15",
+      "timezone": "Asia/Shanghai",
+      "method": "system1_search_query",
+      "request": {
+        "q": "\"ハイオクノスタルジィ\" yoa -site:note.com -site:raymaykikou.com"
+      },
+      "resultSummary": "二手目录与历史视频说明再次指向ennui.in/yoa/；Availability API在web工具中不可读，后另以公开HTTP接口检索。",
+      "evidenceLevel": "检索日志；各事实等级见 findings.json",
+      "resultBatch": "CW-Q005",
+      "resultBatchRefs": [
+        "turn667620159search0",
+        "turn667620159search1",
+        "turn667620159search2",
+        "turn667620159search3",
+        "turn667620159search4",
+        "turn667620159search5",
+        "turn667620159search6",
+        "turn667620159search7",
+        "turn667620159view0"
+      ],
+      "note": "多条请求同批返回；resultSummary描述该批已观察结果，不把返回网页推定为每条查询均命中。"
+    },
+    {
+      "id": "CW-Q005-system1_search_query-2",
+      "checkedDate": "2026-12-15",
+      "timezone": "Asia/Shanghai",
+      "method": "system1_search_query",
+      "request": {
+        "q": "\"ennui.in/yoa\" midi"
+      },
+      "resultSummary": "二手目录与历史视频说明再次指向ennui.in/yoa/；Availability API在web工具中不可读，后另以公开HTTP接口检索。",
+      "evidenceLevel": "检索日志；各事实等级见 findings.json",
+      "resultBatch": "CW-Q005",
+      "resultBatchRefs": [
+        "turn667620159search0",
+        "turn667620159search1",
+        "turn667620159search2",
+        "turn667620159search3",
+        "turn667620159search4",
+        "turn667620159search5",
+        "turn667620159search6",
+        "turn667620159search7",
+        "turn667620159view0"
+      ],
+      "note": "多条请求同批返回；resultSummary描述该批已观察结果，不把返回网页推定为每条查询均命中。"
+    },
+    {
+      "id": "CW-Q005-system1_search_query-3",
+      "checkedDate": "2026-12-15",
+      "timezone": "Asia/Shanghai",
+      "method": "system1_search_query",
+      "request": {
+        "q": "\"Cloudy Window\" midi yoa -site:booth.pm"
+      },
+      "resultSummary": "二手目录与历史视频说明再次指向ennui.in/yoa/；Availability API在web工具中不可读，后另以公开HTTP接口检索。",
+      "evidenceLevel": "检索日志；各事实等级见 findings.json",
+      "resultBatch": "CW-Q005",
+      "resultBatchRefs": [
+        "turn667620159search0",
+        "turn667620159search1",
+        "turn667620159search2",
+        "turn667620159search3",
+        "turn667620159search4",
+        "turn667620159search5",
+        "turn667620159search6",
+        "turn667620159search7",
+        "turn667620159view0"
+      ],
+      "note": "多条请求同批返回；resultSummary描述该批已观察结果，不把返回网页推定为每条查询均命中。"
+    },
+    {
+      "id": "CW-Q005-open-1",
+      "checkedDate": "2026-12-15",
+      "timezone": "Asia/Shanghai",
+      "method": "open",
+      "request": {
+        "ref_id": "https://archive.org/wayback/available?url=http%3A%2F%2Fennui.in%2Fyoa%2F&timestamp=2006"
+      },
+      "resultSummary": "二手目录与历史视频说明再次指向ennui.in/yoa/；Availability API在web工具中不可读，后另以公开HTTP接口检索。",
+      "evidenceLevel": "检索日志；各事实等级见 findings.json",
+      "resultBatch": "CW-Q005",
+      "resultBatchRefs": [
+        "turn667620159search0",
+        "turn667620159search1",
+        "turn667620159search2",
+        "turn667620159search3",
+        "turn667620159search4",
+        "turn667620159search5",
+        "turn667620159search6",
+        "turn667620159search7",
+        "turn667620159view0"
+      ],
+      "note": "多条请求同批返回；resultSummary描述该批已观察结果，不把返回网页推定为每条查询均命中。"
+    },
+    {
+      "id": "CW-Q006-system2_search_query-1",
+      "checkedDate": "2026-12-15",
+      "timezone": "Asia/Shanghai",
+      "method": "system2_search_query",
+      "request": {
+        "q": "\"ハイオクノスタルジィ\" \"http\""
+      },
+      "resultSummary": "搜索返回目录重复或无关结果；未找到Cloudy原MIDI。搜索无相关结果不等于不存在。",
+      "evidenceLevel": "检索日志；各事实等级见 findings.json",
+      "resultBatch": "CW-Q006",
+      "resultBatchRefs": [
+        "turn570149207search0",
+        "turn570149207search1",
+        "turn570149207search2",
+        "turn570149207search3",
+        "turn570149207search4",
+        "turn570149207search5",
+        "turn570149207search6",
+        "turn570149207search7",
+        "turn570149207search8",
+        "turn570149207search9",
+        "turn570149207search10",
+        "turn570149207search11",
+        "turn570149207search12",
+        "turn570149207search29",
+        "turn570149207search30",
+        "turn570149207search13",
+        "turn570149207search14"
+      ],
+      "note": "多条请求同批返回；resultSummary描述该批已观察结果，不把返回网页推定为每条查询均命中。"
+    },
+    {
+      "id": "CW-Q006-system2_search_query-2",
+      "checkedDate": "2026-12-15",
+      "timezone": "Asia/Shanghai",
+      "method": "system2_search_query",
+      "request": {
+        "q": "\"yoa\" \"ennui.in\" \"2006\""
+      },
+      "resultSummary": "搜索返回目录重复或无关结果；未找到Cloudy原MIDI。搜索无相关结果不等于不存在。",
+      "evidenceLevel": "检索日志；各事实等级见 findings.json",
+      "resultBatch": "CW-Q006",
+      "resultBatchRefs": [
+        "turn570149207search0",
+        "turn570149207search1",
+        "turn570149207search2",
+        "turn570149207search3",
+        "turn570149207search4",
+        "turn570149207search5",
+        "turn570149207search6",
+        "turn570149207search7",
+        "turn570149207search8",
+        "turn570149207search9",
+        "turn570149207search10",
+        "turn570149207search11",
+        "turn570149207search12",
+        "turn570149207search29",
+        "turn570149207search30",
+        "turn570149207search13",
+        "turn570149207search14"
+      ],
+      "note": "多条请求同批返回；resultSummary描述该批已观察结果，不把返回网页推定为每条查询均命中。"
+    },
+    {
+      "id": "CW-Q006-system2_search_query-3",
+      "checkedDate": "2026-12-15",
+      "timezone": "Asia/Shanghai",
+      "method": "system2_search_query",
+      "request": {
+        "q": "\"Cloudy Window\" \"MIDI\" -booth -amazon -BAMPOST"
+      },
+      "resultSummary": "搜索返回目录重复或无关结果；未找到Cloudy原MIDI。搜索无相关结果不等于不存在。",
+      "evidenceLevel": "检索日志；各事实等级见 findings.json",
+      "resultBatch": "CW-Q006",
+      "resultBatchRefs": [
+        "turn570149207search0",
+        "turn570149207search1",
+        "turn570149207search2",
+        "turn570149207search3",
+        "turn570149207search4",
+        "turn570149207search5",
+        "turn570149207search6",
+        "turn570149207search7",
+        "turn570149207search8",
+        "turn570149207search9",
+        "turn570149207search10",
+        "turn570149207search11",
+        "turn570149207search12",
+        "turn570149207search29",
+        "turn570149207search30",
+        "turn570149207search13",
+        "turn570149207search14"
+      ],
+      "note": "多条请求同批返回；resultSummary描述该批已观察结果，不把返回网页推定为每条查询均命中。"
+    },
+    {
+      "id": "CW-Q007-open-1",
+      "checkedDate": "2026-12-15",
+      "timezone": "Asia/Shanghai",
+      "method": "open",
+      "request": {
+        "ref_id": "https://web.archive.org/web/20120304121949id_/http://ennui.in:80/yoa/"
+      },
+      "resultSummary": "2012旧站回放web工具失败；note链接表可读，实际链接指向2017旧站快照。",
+      "evidenceLevel": "检索日志；各事实等级见 findings.json",
+      "resultBatch": "CW-Q007",
+      "resultBatchRefs": [
+        "turn444515576view0",
+        "turn444515576view1"
+      ],
+      "note": "多条请求同批返回；resultSummary描述该批已观察结果，不把返回网页推定为每条查询均命中。"
+    },
+    {
+      "id": "CW-Q007-open-2",
+      "checkedDate": "2026-12-15",
+      "timezone": "Asia/Shanghai",
+      "method": "open",
+      "request": {
+        "ref_id": "https://note.com/solitary_walker/n/n255f2a02e6c1"
+      },
+      "resultSummary": "2012旧站回放web工具失败；note链接表可读，实际链接指向2017旧站快照。",
+      "evidenceLevel": "检索日志；各事实等级见 findings.json",
+      "resultBatch": "CW-Q007",
+      "resultBatchRefs": [
+        "turn444515576view0",
+        "turn444515576view1"
+      ],
+      "note": "多条请求同批返回；resultSummary描述该批已观察结果，不把返回网页推定为每条查询均命中。"
+    },
+    {
+      "id": "CW-Q008-click-1",
+      "checkedDate": "2026-12-15",
+      "timezone": "Asia/Shanghai",
+      "method": "click",
+      "request": {
+        "ref_id": "turn444515576view1",
+        "id": 95
+      },
+      "resultSummary": "通过note实际链接读取2017旧站入口；作者当前About全文也可读。网页正文可见不代表音频可用。",
+      "evidenceLevel": "检索日志；各事实等级见 findings.json",
+      "resultBatch": "CW-Q008",
+      "resultBatchRefs": [
+        "turn515300465view0",
+        "turn515300465view1"
+      ],
+      "note": "多条请求同批返回；resultSummary描述该批已观察结果，不把返回网页推定为每条查询均命中。"
+    },
+    {
+      "id": "CW-Q008-open-1",
+      "checkedDate": "2026-12-15",
+      "timezone": "Asia/Shanghai",
+      "method": "open",
+      "request": {
+        "ref_id": "https://raymaykikou.com/aboutus.html",
+        "lineno": 155
+      },
+      "resultSummary": "通过note实际链接读取2017旧站入口；作者当前About全文也可读。网页正文可见不代表音频可用。",
+      "evidenceLevel": "检索日志；各事实等级见 findings.json",
+      "resultBatch": "CW-Q008",
+      "resultBatchRefs": [
+        "turn515300465view0",
+        "turn515300465view1"
+      ],
+      "note": "多条请求同批返回；resultSummary描述该批已观察结果，不把返回网页推定为每条查询均命中。"
+    },
+    {
+      "id": "CW-Q009-click-1",
+      "checkedDate": "2026-12-15",
+      "timezone": "Asia/Shanghai",
+      "method": "click",
+      "request": {
+        "ref_id": "turn515300465view1",
+        "id": 4
+      },
+      "resultSummary": "进入旧站后跳到2016-04-17 00:27:37 UTC main捕获，显示origin/moving/reduction日期及yoa管理署名。",
+      "evidenceLevel": "检索日志；各事实等级见 findings.json",
+      "resultBatch": "CW-Q009",
+      "resultBatchRefs": [
+        "turn738641267view0"
+      ],
+      "note": "多条请求同批返回；resultSummary描述该批已观察结果，不把返回网页推定为每条查询均命中。"
+    },
+    {
+      "id": "CW-Q010-click-1",
+      "checkedDate": "2026-12-15",
+      "timezone": "Asia/Shanghai",
+      "method": "click",
+      "request": {
+        "ref_id": "turn738641267view0",
+        "id": 6
+      },
+      "resultSummary": "Music实际链跳到fdist.ps.land.to/bms/music_bms.html的2015-03-25 00:05:27 UTC捕获；Works跳到2015-01-24 04:18:31 UTC。BMS表未发现两首目标；不把整个fdist域名视作个人主页。",
+      "evidenceLevel": "检索日志；各事实等级见 findings.json",
+      "resultBatch": "CW-Q010",
+      "resultBatchRefs": [
+        "turn226170043view0",
+        "turn226170043view1"
+      ],
+      "note": "多条请求同批返回；resultSummary描述该批已观察结果，不把返回网页推定为每条查询均命中。"
+    },
+    {
+      "id": "CW-Q010-click-2",
+      "checkedDate": "2026-12-15",
+      "timezone": "Asia/Shanghai",
+      "method": "click",
+      "request": {
+        "ref_id": "turn738641267view0",
+        "id": 7
+      },
+      "resultSummary": "Music实际链跳到fdist.ps.land.to/bms/music_bms.html的2015-03-25 00:05:27 UTC捕获；Works跳到2015-01-24 04:18:31 UTC。BMS表未发现两首目标；不把整个fdist域名视作个人主页。",
+      "evidenceLevel": "检索日志；各事实等级见 findings.json",
+      "resultBatch": "CW-Q010",
+      "resultBatchRefs": [
+        "turn226170043view0",
+        "turn226170043view1"
+      ],
+      "note": "多条请求同批返回；resultSummary描述该批已观察结果，不把返回网页推定为每条查询均命中。"
+    },
+    {
+      "id": "CW-Q011-system1_search_query-1",
+      "checkedDate": "2026-12-15",
+      "timezone": "Asia/Shanghai",
+      "method": "system1_search_query",
+      "request": {
+        "q": "\"fdist.ps.land.to\" \"yoa\""
+      },
+      "resultSummary": "旧域名/Cloudy组合检索未得到新的相关文件；现有舞步游戏目录只提供作者旧址旁证。",
+      "evidenceLevel": "检索日志；各事实等级见 findings.json",
+      "resultBatch": "CW-Q011",
+      "resultBatchRefs": [
+        "turn889914830search0",
+        "turn889914830search1",
+        "turn889914830search2",
+        "turn889914830search3",
+        "turn889914830search4",
+        "turn889914830search5"
+      ],
+      "note": "多条请求同批返回；resultSummary描述该批已观察结果，不把返回网页推定为每条查询均命中。"
+    },
+    {
+      "id": "CW-Q011-system1_search_query-2",
+      "checkedDate": "2026-12-15",
+      "timezone": "Asia/Shanghai",
+      "method": "system1_search_query",
+      "request": {
+        "q": "\"yoa\" \"Cloudy Window\" \"mid\""
+      },
+      "resultSummary": "旧域名/Cloudy组合检索未得到新的相关文件；现有舞步游戏目录只提供作者旧址旁证。",
+      "evidenceLevel": "检索日志；各事实等级见 findings.json",
+      "resultBatch": "CW-Q011",
+      "resultBatchRefs": [
+        "turn889914830search0",
+        "turn889914830search1",
+        "turn889914830search2",
+        "turn889914830search3",
+        "turn889914830search4",
+        "turn889914830search5"
+      ],
+      "note": "多条请求同批返回；resultSummary描述该批已观察结果，不把返回网页推定为每条查询均命中。"
+    },
+    {
+      "id": "CW-Q011-system1_search_query-3",
+      "checkedDate": "2026-12-15",
+      "timezone": "Asia/Shanghai",
+      "method": "system1_search_query",
+      "request": {
+        "q": "\"ハイオクノスタルジィ\" -site:note.com -site:raymaykikou.com -site:atwiki.jp"
+      },
+      "resultSummary": "旧域名/Cloudy组合检索未得到新的相关文件；现有舞步游戏目录只提供作者旧址旁证。",
+      "evidenceLevel": "检索日志；各事实等级见 findings.json",
+      "resultBatch": "CW-Q011",
+      "resultBatchRefs": [
+        "turn889914830search0",
+        "turn889914830search1",
+        "turn889914830search2",
+        "turn889914830search3",
+        "turn889914830search4",
+        "turn889914830search5"
+      ],
+      "note": "多条请求同批返回；resultSummary描述该批已观察结果，不把返回网页推定为每条查询均命中。"
+    },
+    {
+      "id": "CW-Q012-open-1",
+      "checkedDate": "2026-12-15",
+      "timezone": "Asia/Shanghai",
+      "method": "open",
+      "request": {
+        "ref_id": "https://cw7.sakura.ne.jp/dtl/ds0007/0149"
+      },
+      "resultSummary": "舞步游戏目录可读并链向ennui；对2016旧页直接web打开失败，但先前点击路径已可读取。",
+      "evidenceLevel": "检索日志；各事实等级见 findings.json",
+      "resultBatch": "CW-Q012",
+      "resultBatchRefs": [
+        "turn223824696view0",
+        "turn223824696view1"
+      ],
+      "note": "多条请求同批返回；resultSummary描述该批已观察结果，不把返回网页推定为每条查询均命中。"
+    },
+    {
+      "id": "CW-Q012-open-2",
+      "checkedDate": "2026-12-15",
+      "timezone": "Asia/Shanghai",
+      "method": "open",
+      "request": {
+        "ref_id": "https://web.archive.org/web/20160417002737/http://ennui.in/yoa/main.html"
+      },
+      "resultSummary": "舞步游戏目录可读并链向ennui；对2016旧页直接web打开失败，但先前点击路径已可读取。",
+      "evidenceLevel": "检索日志；各事实等级见 findings.json",
+      "resultBatch": "CW-Q012",
+      "resultBatchRefs": [
+        "turn223824696view0",
+        "turn223824696view1"
+      ],
+      "note": "多条请求同批返回；resultSummary描述该批已观察结果，不把返回网页推定为每条查询均命中。"
+    },
+    {
+      "id": "CW-Q013-open-1",
+      "checkedDate": "2026-12-15",
+      "timezone": "Asia/Shanghai",
+      "method": "open",
+      "request": {
+        "ref_id": "https://web.archive.org/web/20120806101135/http://ennui.in/yoa/main.html"
+      },
+      "resultSummary": "2012main及2011fdist根的web打开均失败；随后普通HTTP读取成功，实际响应另见http-request-log.json。",
+      "evidenceLevel": "检索日志；各事实等级见 findings.json",
+      "resultBatch": "CW-Q013",
+      "resultBatchRefs": [
+        "turn695328783view0",
+        "turn695328783view1"
+      ],
+      "note": "多条请求同批返回；resultSummary描述该批已观察结果，不把返回网页推定为每条查询均命中。"
+    },
+    {
+      "id": "CW-Q013-open-2",
+      "checkedDate": "2026-12-15",
+      "timezone": "Asia/Shanghai",
+      "method": "open",
+      "request": {
+        "ref_id": "https://web.archive.org/web/20110523113940/http://fdist.ps.land.to/"
+      },
+      "resultSummary": "2012main及2011fdist根的web打开均失败；随后普通HTTP读取成功，实际响应另见http-request-log.json。",
+      "evidenceLevel": "检索日志；各事实等级见 findings.json",
+      "resultBatch": "CW-Q013",
+      "resultBatchRefs": [
+        "turn695328783view0",
+        "turn695328783view1"
+      ],
+      "note": "多条请求同批返回；resultSummary描述该批已观察结果，不把返回网页推定为每条查询均命中。"
+    },
+    {
+      "id": "CW-Q014-system2_search_query-1",
+      "checkedDate": "2026-12-15",
+      "timezone": "Asia/Shanghai",
+      "method": "system2_search_query",
+      "request": {
+        "q": "\"yoa\" \"infoseek\""
+      },
+      "resultSummary": "yoa/infoseek等组合检索无相关旧文件命中；未按域名模式猜测主页。",
+      "evidenceLevel": "检索日志；各事实等级见 findings.json",
+      "resultBatch": "CW-Q014",
+      "resultBatchRefs": [
+        "turn260614134search33",
+        "turn260614134search0",
+        "turn260614134search1",
+        "turn260614134search2",
+        "turn260614134search3",
+        "turn260614134search4",
+        "turn260614134search5",
+        "turn260614134search34",
+        "turn260614134search35",
+        "turn260614134search6",
+        "turn260614134search7",
+        "turn260614134search8",
+        "turn260614134search9",
+        "turn260614134search36",
+        "turn260614134search10"
+      ],
+      "note": "多条请求同批返回；resultSummary描述该批已观察结果，不把返回网页推定为每条查询均命中。"
+    },
+    {
+      "id": "CW-Q014-system2_search_query-2",
+      "checkedDate": "2026-12-15",
+      "timezone": "Asia/Shanghai",
+      "method": "system2_search_query",
+      "request": {
+        "q": "\"ハイオクノスタルジィ\" \"2005\""
+      },
+      "resultSummary": "yoa/infoseek等组合检索无相关旧文件命中；未按域名模式猜测主页。",
+      "evidenceLevel": "检索日志；各事实等级见 findings.json",
+      "resultBatch": "CW-Q014",
+      "resultBatchRefs": [
+        "turn260614134search33",
+        "turn260614134search0",
+        "turn260614134search1",
+        "turn260614134search2",
+        "turn260614134search3",
+        "turn260614134search4",
+        "turn260614134search5",
+        "turn260614134search34",
+        "turn260614134search35",
+        "turn260614134search6",
+        "turn260614134search7",
+        "turn260614134search8",
+        "turn260614134search9",
+        "turn260614134search36",
+        "turn260614134search10"
+      ],
+      "note": "多条请求同批返回；resultSummary描述该批已观察结果，不把返回网页推定为每条查询均命中。"
+    },
+    {
+      "id": "CW-Q014-system2_search_query-3",
+      "checkedDate": "2026-12-15",
+      "timezone": "Asia/Shanghai",
+      "method": "system2_search_query",
+      "request": {
+        "q": "\"fdist\" \"yoa\""
+      },
+      "resultSummary": "yoa/infoseek等组合检索无相关旧文件命中；未按域名模式猜测主页。",
+      "evidenceLevel": "检索日志；各事实等级见 findings.json",
+      "resultBatch": "CW-Q014",
+      "resultBatchRefs": [
+        "turn260614134search33",
+        "turn260614134search0",
+        "turn260614134search1",
+        "turn260614134search2",
+        "turn260614134search3",
+        "turn260614134search4",
+        "turn260614134search5",
+        "turn260614134search34",
+        "turn260614134search35",
+        "turn260614134search6",
+        "turn260614134search7",
+        "turn260614134search8",
+        "turn260614134search9",
+        "turn260614134search36",
+        "turn260614134search10"
+      ],
+      "note": "多条请求同批返回；resultSummary描述该批已观察结果，不把返回网页推定为每条查询均命中。"
+    },
+    {
+      "id": "CW-Q015-system1_search_query-1",
+      "checkedDate": "2026-12-15",
+      "timezone": "Asia/Shanghai",
+      "method": "system1_search_query",
+      "request": {
+        "q": "\"backpacker\" \"RearDawn\" BMS"
+      },
+      "resultSummary": "找到RearDawn早期BMS活动目录与一个收藏者链接列表；不将其当成两首目标的音乐或镜像。",
+      "evidenceLevel": "检索日志；各事实等级见 findings.json",
+      "resultBatch": "CW-Q015",
+      "resultBatchRefs": [
+        "turn743965557search0",
+        "turn743965557search1",
+        "turn743965557search2",
+        "turn743965557search3",
+        "turn743965557search4",
+        "turn743965557search5",
+        "turn743965557search6",
+        "turn743965557search7",
+        "turn743965557search8"
+      ],
+      "note": "多条请求同批返回；resultSummary描述该批已观察结果，不把返回网页推定为每条查询均命中。"
+    },
+    {
+      "id": "CW-Q015-system1_search_query-2",
+      "checkedDate": "2026-12-15",
+      "timezone": "Asia/Shanghai",
+      "method": "system1_search_query",
+      "request": {
+        "q": "\"yoa_5435\" 音楽"
+      },
+      "resultSummary": "找到RearDawn早期BMS活动目录与一个收藏者链接列表；不将其当成两首目标的音乐或镜像。",
+      "evidenceLevel": "检索日志；各事实等级见 findings.json",
+      "resultBatch": "CW-Q015",
+      "resultBatchRefs": [
+        "turn743965557search0",
+        "turn743965557search1",
+        "turn743965557search2",
+        "turn743965557search3",
+        "turn743965557search4",
+        "turn743965557search5",
+        "turn743965557search6",
+        "turn743965557search7",
+        "turn743965557search8"
+      ],
+      "note": "多条请求同批返回；resultSummary描述该批已观察结果，不把返回网页推定为每条查询均命中。"
+    },
+    {
+      "id": "CW-Q015-system1_search_query-3",
+      "checkedDate": "2026-12-15",
+      "timezone": "Asia/Shanghai",
+      "method": "system1_search_query",
+      "request": {
+        "q": "\"High-oc nostalgy\""
+      },
+      "resultSummary": "找到RearDawn早期BMS活动目录与一个收藏者链接列表；不将其当成两首目标的音乐或镜像。",
+      "evidenceLevel": "检索日志；各事实等级见 findings.json",
+      "resultBatch": "CW-Q015",
+      "resultBatchRefs": [
+        "turn743965557search0",
+        "turn743965557search1",
+        "turn743965557search2",
+        "turn743965557search3",
+        "turn743965557search4",
+        "turn743965557search5",
+        "turn743965557search6",
+        "turn743965557search7",
+        "turn743965557search8"
+      ],
+      "note": "多条请求同批返回；resultSummary描述该批已观察结果，不把返回网页推定为每条查询均命中。"
+    },
+    {
+      "id": "CW-Q016-click-1",
+      "checkedDate": "2026-12-15",
+      "timezone": "Asia/Shanghai",
+      "method": "click",
+      "request": {
+        "ref_id": "turn226170043view0",
+        "id": 6
+      },
+      "resultSummary": "BMS下载点击及收藏者博客打开均失败；未取得音乐字节，也没有联系作者或收藏者。",
+      "evidenceLevel": "检索日志；各事实等级见 findings.json",
+      "resultBatch": "CW-Q016",
+      "resultBatchRefs": [
+        "turn960894870view0",
+        "turn960894870view1"
+      ],
+      "note": "多条请求同批返回；resultSummary描述该批已观察结果，不把返回网页推定为每条查询均命中。"
+    },
+    {
+      "id": "CW-Q016-open-1",
+      "checkedDate": "2026-12-15",
+      "timezone": "Asia/Shanghai",
+      "method": "open",
+      "request": {
+        "ref_id": "https://ctconnected.blog.fc2.com/blog-entry-2.html"
+      },
+      "resultSummary": "BMS下载点击及收藏者博客打开均失败；未取得音乐字节，也没有联系作者或收藏者。",
+      "evidenceLevel": "检索日志；各事实等级见 findings.json",
+      "resultBatch": "CW-Q016",
+      "resultBatchRefs": [
+        "turn960894870view0",
+        "turn960894870view1"
+      ],
+      "note": "多条请求同批返回；resultSummary描述该批已观察结果，不把返回网页推定为每条查询均命中。"
+    },
+    {
+      "id": "CW-Q017-system2_search_query-1",
+      "checkedDate": "2026-12-15",
+      "timezone": "Asia/Shanghai",
+      "method": "system2_search_query",
+      "request": {
+        "q": "\"highoc-nostalgy.hp.infoseek.co.jp\" \"Cloudy\""
+      },
+      "resultSummary": "新旧域名和Cloudy的精确检索未返回相关目标文件；无相关结果仅限此次检索。",
+      "evidenceLevel": "检索日志；各事实等级见 findings.json",
+      "resultBatch": "CW-Q017",
+      "resultBatchRefs": [
+        "turn341927173search0",
+        "turn341927173search1",
+        "turn341927173search2"
+      ],
+      "note": "多条请求同批返回；resultSummary描述该批已观察结果，不把返回网页推定为每条查询均命中。"
+    },
+    {
+      "id": "CW-Q017-system2_search_query-2",
+      "checkedDate": "2026-12-15",
+      "timezone": "Asia/Shanghai",
+      "method": "system2_search_query",
+      "request": {
+        "q": "\"highoc-nostalgy\" music MIDI"
+      },
+      "resultSummary": "新旧域名和Cloudy的精确检索未返回相关目标文件；无相关结果仅限此次检索。",
+      "evidenceLevel": "检索日志；各事实等级见 findings.json",
+      "resultBatch": "CW-Q017",
+      "resultBatchRefs": [
+        "turn341927173search0",
+        "turn341927173search1",
+        "turn341927173search2"
+      ],
+      "note": "多条请求同批返回；resultSummary描述该批已观察结果，不把返回网页推定为每条查询均命中。"
+    },
+    {
+      "id": "CW-Q017-system2_search_query-3",
+      "checkedDate": "2026-12-15",
+      "timezone": "Asia/Shanghai",
+      "method": "system2_search_query",
+      "request": {
+        "q": "\"後木夜明\" \"Cloudy\""
+      },
+      "resultSummary": "新旧域名和Cloudy的精确检索未返回相关目标文件；无相关结果仅限此次检索。",
+      "evidenceLevel": "检索日志；各事实等级见 findings.json",
+      "resultBatch": "CW-Q017",
+      "resultBatchRefs": [
+        "turn341927173search0",
+        "turn341927173search1",
+        "turn341927173search2"
+      ],
+      "note": "多条请求同批返回；resultSummary描述该批已观察结果，不把返回网页推定为每条查询均命中。"
+    },
+    {
+      "id": "CW-Q018-open-1",
+      "checkedDate": "2026-12-15",
+      "timezone": "Asia/Shanghai",
+      "method": "open",
+      "request": {
+        "ref_id": "https://web.archive.org/web/20120806095513/http://ennui.in/yoa/linktop.html"
+      },
+      "resultSummary": "旧linktop与BMS活动详情在web工具打开失败；linktop此前已通过普通HTTP成功读取。",
+      "evidenceLevel": "检索日志；各事实等级见 findings.json",
+      "resultBatch": "CW-Q018",
+      "resultBatchRefs": [
+        "turn489956349view0",
+        "turn489956349view1"
+      ],
+      "note": "多条请求同批返回；resultSummary描述该批已观察结果，不把返回网页推定为每条查询均命中。"
+    },
+    {
+      "id": "CW-Q018-open-2",
+      "checkedDate": "2026-12-15",
+      "timezone": "Asia/Shanghai",
+      "method": "open",
+      "request": {
+        "ref_id": "https://manbow.nothing.sh/event/event.cgi?action=More_def&num=5&event=41"
+      },
+      "resultSummary": "旧linktop与BMS活动详情在web工具打开失败；linktop此前已通过普通HTTP成功读取。",
+      "evidenceLevel": "检索日志；各事实等级见 findings.json",
+      "resultBatch": "CW-Q018",
+      "resultBatchRefs": [
+        "turn489956349view0",
+        "turn489956349view1"
+      ],
+      "note": "多条请求同批返回；resultSummary描述该批已观察结果，不把返回网页推定为每条查询均命中。"
+    }
+  ]
+}
+

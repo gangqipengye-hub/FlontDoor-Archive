@@ -1,0 +1,219 @@
+{
+  "queryDate": "2026-12-15",
+  "timezone": "Asia/Shanghai",
+  "subtask": "公开试听与作者版本说明",
+  "summary": {
+    "verifiedPublicPreviews": 2,
+    "previewDurationSecondsEach": 30.016009,
+    "recoveredOriginalMidi": 0,
+    "audioIdentityComparisonsPerformed": 0,
+    "repositoryWrites": 0,
+    "contactMessagesSent": 0
+  },
+  "gradePolicy": "按主任务约定：L1-实体可验证只用于具体已读取页面或已取得预览实体，不自动升级2005音源关联；L2-元数据留存；查询受阻单列状态、等级null。",
+  "items": [
+    {
+      "id": "listening-official-distribution-chain",
+      "novelty": "new-source-chain",
+      "evidenceGrade": "L1-实体可验证",
+      "scope": "作者直接链接的发行入口及平台目录",
+      "title": "作者页 → 特设站/发行商 → Apple Music 官方专辑",
+      "claim": "作者2025作品页及特设站直接链接到 narasu/link-map 的本专辑发行入口；该公开HTML的 data-link-url 指向Apple Music专辑1890099385。发行入口列第3与第5首目标作品。此链确认平台条目属于作者当前发行，不依赖单纯同名搜索；不证明与2005文件同一。",
+      "sources": [
+        {
+          "url": "https://raymaykikou.com/works/bwcd2502.html",
+          "webRef": "turn381271733view0"
+        },
+        {
+          "url": "https://dawnsystem20th.netlify.app/",
+          "webRef": "turn381271733view1"
+        },
+        {
+          "url": "https://link-map.jp/links/6BzcwuEd",
+          "webRef": "turn471029020view0"
+        }
+      ],
+      "supportingFiles": [
+        "official-distributor-links.json",
+        "http-initial.json"
+      ],
+      "eventDate": "2025-10-26",
+      "eventDateMeaning": "作者作品页的发行事件；不是当前页面初次上线时间"
+    },
+    {
+      "id": "listening-3902-apple-preview",
+      "novelty": "new-verified-public-preview",
+      "evidenceGrade": "L1-实体可验证",
+      "scope": "2025发行的官方30秒预览字节",
+      "title": "週休5日(20年後)：Apple 官方公开预览已完整解码",
+      "claim": "iTunes公开lookup API把专辑1890099385的trackId1890099388映射到第3首『週休5日(20年後)』及其previewUrl。该URL本轮匿名GET200，取得1,091,441字节AAC预览，44.1kHz双声道，ffprobe长度30.016009秒，完整ffmpeg解码退出0且无错误。原站2005 MIDI仍未取得，未比对原曲或2023版。",
+      "sources": [
+        {
+          "url": "https://itunes.apple.com/lookup?id=1890099385&entity=song&country=jp",
+          "retrieval": "direct public GET 200; web tool unavailable"
+        },
+        {
+          "url": "https://music.apple.com/jp/album/%E9%80%B1%E4%BC%915%E6%97%A5-20%E5%B9%B4%E5%BE%8C/1890099385?i=1890099388&uo=4",
+          "retrieval": "exact trackViewUrl returned by official API"
+        }
+      ],
+      "supportingFiles": [
+        "itunes-selected.json",
+        "preview-verification.json",
+        "http-detail.json"
+      ],
+      "sha256": "6e46fda4953a87119b8381e00a836726b5a48abb477b31fd6680b58bd9324c54",
+      "audioPackaged": false
+    },
+    {
+      "id": "listening-3868-apple-preview",
+      "novelty": "new-verified-public-preview",
+      "evidenceGrade": "L1-实体可验证",
+      "scope": "2025发行的官方30秒预览字节",
+      "title": "Cloudy Window ～曇った窓ガラス～：Apple 官方公开预览已完整解码",
+      "claim": "iTunes公开lookup API把专辑1890099385的trackId1890099390映射到第5首『Cloudy Window ～曇った窓ガラス～』及其previewUrl。该URL本轮匿名GET200，取得1,007,755字节AAC预览，44.1kHz双声道，ffprobe长度30.016009秒，完整ffmpeg解码退出0且无错误。平台曲名未写2025 airbrushed；该版本语来自作者作品页。未以时长5:17证明与2023版或2005原曲同一。",
+      "sources": [
+        {
+          "url": "https://itunes.apple.com/lookup?id=1890099385&entity=song&country=jp",
+          "retrieval": "direct public GET 200; web tool unavailable"
+        },
+        {
+          "url": "https://music.apple.com/jp/album/cloudy-window-%E6%9B%87%E3%81%A3%E3%81%9F%E7%AA%93%E3%82%AC%E3%83%A9%E3%82%B9/1890099385?i=1890099390&uo=4",
+          "retrieval": "exact trackViewUrl returned by official API"
+        },
+        {
+          "url": "https://music.apple.com/us/album/cloudy-window/1890099385?i=1890099390",
+          "webRef": "turn910838379view1"
+        }
+      ],
+      "supportingFiles": [
+        "itunes-selected.json",
+        "preview-verification.json",
+        "http-detail.json"
+      ],
+      "sha256": "d3c6f39d29f3b8b53d7822e878dd539e82b09d1dd8ad7a3c1d0f5b5958848094",
+      "audioPackaged": false
+    },
+    {
+      "id": "listening-2023-crossfade-scope",
+      "novelty": "new-exclusion-evidence",
+      "evidenceGrade": "L1-实体可验证",
+      "scope": "作者公开SoundCloud页面的试听范围",
+      "title": "2023 SoundCloud 试听仅标注 Tr1-6，不能算作目标9/11首试听",
+      "claim": "作者SoundCloud页面标题明确为《曇雲》Tr1-6 Crossfade Demo，trackId1501340437。描述把Cloudy与週休列为CD限定bonus9与11。因此该预览按作者标明范围不覆盖两首目标；不能因描述列出整张曲目表就计作目标音频已找到。只核实页面与范围声明，未逐秒听辨。",
+      "sources": [
+        {
+          "url": "https://soundcloud.com/yoakemae/kumorigumo_2023xfade",
+          "retrieval": "direct anonymous GET 200; web tool unavailable"
+        },
+        {
+          "url": "https://booth.pm/ja/items/4721179",
+          "webRef": "turn713351588view1"
+        }
+      ],
+      "supportingFiles": [
+        "soundcloud-scope.json",
+        "http-detail.json"
+      ],
+      "publicationFields": {
+        "created_at": "2023-04-27T12:27:28Z",
+        "display_date": "2023-04-27T12:27:28Z",
+        "release_date": "2023-04-30T00:00:00Z"
+      }
+    },
+    {
+      "id": "listening-2025-crossfade-scope",
+      "novelty": "new-exclusion-evidence",
+      "evidenceGrade": "L1-实体可验证",
+      "scope": "作者公开SoundCloud页面的试听范围",
+      "title": "2025 特设站嵌入的是第2幕 crossfade；两首目标位于第1幕",
+      "claim": "特设站SoundCloud iframe指定trackId2192955863。对应作者页面标题明确为第2幕クロスフェードデモ，而描述与作者作品页把两首目标放在第1幕。因此此入口不能计作两首目标已验证试听，虽描述列出完整专辑曲单。未把SoundCloud与YouTube媒体文件判为相同。",
+      "sources": [
+        {
+          "url": "https://dawnsystem20th.netlify.app/",
+          "webRef": "turn381271733view1"
+        },
+        {
+          "url": "https://soundcloud.com/yoakemae/yoake2025xfade",
+          "retrieval": "direct anonymous GET 200; web tool unavailable"
+        },
+        {
+          "url": "https://raymaykikou.com/works/bwcd2502.html",
+          "webRef": "turn381271733view0"
+        }
+      ],
+      "supportingFiles": [
+        "soundcloud-scope.json",
+        "http-detail.json"
+      ],
+      "publicationFields": {
+        "created_at": "2025-10-18T04:19:14Z",
+        "display_date": "2025-10-23T09:01:55Z",
+        "release_date": "2025-10-26T00:00:00Z"
+      }
+    },
+    {
+      "id": "listening-youtube-promo",
+      "novelty": "new-metadata-only-entry",
+      "evidenceGrade": "L2-元数据留存",
+      "scope": "作者嵌入专辑宣传视频，未确认目标内容",
+      "title": "YouTube XOoYSsVH6Q8：作者专辑宣传片入口",
+      "claim": "作者作品页与特设站嵌入此YouTube视频；普通公开watch页与oEmbed均200，作者dawn-system、视频元数据长度140秒。没有获取视频媒体或逐秒核验，不能称其包含两首目标，也不凭与SoundCloud接近时长认定同一试听。",
+      "sources": [
+        {
+          "url": "https://www.youtube.com/watch?v=XOoYSsVH6Q8",
+          "retrieval": "direct public GET 200; web tool unavailable"
+        },
+        {
+          "url": "https://www.youtube.com/oembed?url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DXOoYSsVH6Q8&format=json",
+          "retrieval": "direct public GET 200"
+        }
+      ],
+      "supportingFiles": [
+        "youtube-promo-metadata.json",
+        "http-detail.json",
+        "http-youtube.json"
+      ]
+    },
+    {
+      "id": "listening-other-platform-metadata",
+      "novelty": "supplemental-platform-entry",
+      "evidenceGrade": "L2-元数据留存",
+      "scope": "发行平台目录，不作为独立早期来源",
+      "title": "AWA 与官方 YouTube Music/Spotify 入口",
+      "claim": "AWA目录可读，提供两首各自track页面。作者发行商公开页面也列YouTube Music官方专辑playlist与Spotify专辑URL。它们只补充2025发行可寻入口；同源发行元数据不构成多份独立2005证据。没有在这些平台登录、购买、提取受限媒体或验证播放。",
+      "sources": [
+        {
+          "url": "https://s.awa.fm/album/6918b4f9322ea2b8d626",
+          "webRef": "turn793583555view1"
+        },
+        {
+          "url": "https://s.awa.fm/track/01f266f8a07aff116666",
+          "webRef": "turn910838379view2"
+        },
+        {
+          "url": "https://s.awa.fm/track/fe1a2642918163632868",
+          "webRef": "turn910838379view3"
+        },
+        {
+          "url": "https://music.youtube.com/playlist?list=OLAK5uy_mWPialUmzDfbjDERqdMueWAg4nnngob7k",
+          "retrieval": "direct public GET200 simple HTML, no individual trackIDs verified"
+        },
+        {
+          "url": "https://open.spotify.com/album/3minV4XGtStzp4wMNZ5Oyv",
+          "retrieval": "web tool unavailable; no further access attempted"
+        }
+      ],
+      "supportingFiles": [
+        "official-distributor-links.json",
+        "http-youtube.json"
+      ]
+    }
+  ],
+  "deliveryNotes": [
+    "只打包 public-evidence 目录中的精简证据，不要打包父目录 .raw/.html 或 internal-audio 音频。",
+    "不将SoundCloud返回的可公开流式播放策略ALLOW解释为允许再分发。",
+    "日期严格区分当前检索日、平台发行字段、作者页面事件日；没有把2026检索日补成历史日期。",
+    "网页和音频可读取只是实体可验证的窄范围；与FlontDoor旧编号的音源同一性仍未验证。"
+  ]
+}

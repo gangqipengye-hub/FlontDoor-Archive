@@ -1,0 +1,18 @@
+{
+  "queryDate": "2026-12-15",
+  "timezone": "Asia/Shanghai",
+  "kind": "independent_offline_review",
+  "scope": "另一条审阅分支依据本次已取得的原始响应和最终记录复核主报告；没有新增网络请求。",
+  "reviewed": [
+    "gw.mid真实href与作者站/FlontDoor文件身份边界",
+    "music1与music_1路径差异",
+    "2011问卷修订日、2012捕获日、2017历史302区分",
+    "作者旧站入口与main页面实际捕获差异",
+    "Apple两条预览ID、URL、长度、哈希及解码范围",
+    "负面检索结果的限定范围与服务错误区分"
+  ],
+  "factualBlockers": [],
+  "factualCorrectionsRequested": [],
+  "doesNotConstituteIndependentHistoricalSource": true,
+  "countPlaceholdersReviewedSeparatelyByPackaging": true
+}

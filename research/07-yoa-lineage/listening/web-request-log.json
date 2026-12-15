@@ -1,0 +1,861 @@
+{
+  "scope": "public_listening subtask",
+  "queryDate": "2026-12-15",
+  "timezone": "Asia/Shanghai",
+  "note": "每条commands记录一次查询/打开/点击；同一批次的搜索响应由服务合并，因此result只描述该批次，不伪造逐查询结果分配。工具不可访问不等于来源404。",
+  "batches": [
+    {
+      "id": "L001",
+      "queryDate": "2026-12-15",
+      "timezone": "Asia/Shanghai",
+      "commands": [
+        {
+          "id": "L001-system2_search_query-1",
+          "kind": "system2_search_query",
+          "request": {
+            "q": "\"Cloudy Window\" \"yoa\""
+          },
+          "result": "三项批量精确检索主要返回既有 BOOTH 2023/2025 商品页；包含无关的同名商业/招聘结果，没有新增原 MIDI 或本曲公开试听。检索结果是候选线索。",
+          "status": "检索完成",
+          "evidenceGrade": "L2-元数据留存",
+          "scope": "批量搜索返回的索引与摘要；不是原始音源实体。各查询共用批次摘要，不声称精确分配搜索结果。"
+        },
+        {
+          "id": "L001-system2_search_query-2",
+          "kind": "system2_search_query",
+          "request": {
+            "q": "\"週休５日\" \"yoa\""
+          },
+          "result": "三项批量精确检索主要返回既有 BOOTH 2023/2025 商品页；包含无关的同名商业/招聘结果，没有新增原 MIDI 或本曲公开试听。检索结果是候选线索。",
+          "status": "检索完成",
+          "evidenceGrade": "L2-元数据留存",
+          "scope": "批量搜索返回的索引与摘要；不是原始音源实体。各查询共用批次摘要，不声称精确分配搜索结果。"
+        },
+        {
+          "id": "L001-system2_search_query-3",
+          "kind": "system2_search_query",
+          "request": {
+            "q": "site:raymaykikou.com \"週休\""
+          },
+          "result": "三项批量精确检索主要返回既有 BOOTH 2023/2025 商品页；包含无关的同名商业/招聘结果，没有新增原 MIDI 或本曲公开试听。检索结果是候选线索。",
+          "status": "检索完成",
+          "evidenceGrade": "L2-元数据留存",
+          "scope": "批量搜索返回的索引与摘要；不是原始音源实体。各查询共用批次摘要，不声称精确分配搜索结果。"
+        }
+      ],
+      "result": "三项批量精确检索主要返回既有 BOOTH 2023/2025 商品页；包含无关的同名商业/招聘结果，没有新增原 MIDI 或本曲公开试听。检索结果是候选线索。",
+      "webRefs": [
+        "turn887482930search0",
+        "turn887482930search1",
+        "turn887482930search2",
+        "turn887482930search3",
+        "turn887482930search4",
+        "turn887482930search5",
+        "turn887482930search6",
+        "turn887482930search7",
+        "turn887482930search8"
+      ],
+      "evidenceGrade": null,
+      "gradeScope": "批次包含多个操作；逐操作等级只限返回结果层，正面研究断言另见 findings.json。",
+      "noOriginalMidiOrIdentityClaim": true
+    },
+    {
+      "id": "L002",
+      "queryDate": "2026-12-15",
+      "timezone": "Asia/Shanghai",
+      "commands": [
+        {
+          "id": "L002-open-1",
+          "kind": "open",
+          "request": {
+            "ref_id": "https://raymaykikou.com/works/bwcd2502.html"
+          },
+          "result": "作者站首页可读取并出现20周年特设站、作品页与介绍页入口；直接打开两张作品页本次工具报不可访问。两项搜索主要重复 BOOTH、另有不相关同名音乐，已排除。",
+          "status": "查询受阻",
+          "evidenceGrade": null,
+          "scope": "web工具返回不可访问；不据此推断404/不存在。普通匿名HTTP另有独立结果。"
+        },
+        {
+          "id": "L002-open-2",
+          "kind": "open",
+          "request": {
+            "ref_id": "https://raymaykikou.com/works/bwcd2301.html"
+          },
+          "result": "作者站首页可读取并出现20周年特设站、作品页与介绍页入口；直接打开两张作品页本次工具报不可访问。两项搜索主要重复 BOOTH、另有不相关同名音乐，已排除。",
+          "status": "查询受阻",
+          "evidenceGrade": null,
+          "scope": "web工具返回不可访问；不据此推断404/不存在。普通匿名HTTP另有独立结果。"
+        },
+        {
+          "id": "L002-open-3",
+          "kind": "open",
+          "request": {
+            "ref_id": "https://raymaykikou.com/"
+          },
+          "result": "作者站首页可读取并出现20周年特设站、作品页与介绍页入口；直接打开两张作品页本次工具报不可访问。两项搜索主要重复 BOOTH、另有不相关同名音乐，已排除。",
+          "status": "网页可读取",
+          "evidenceGrade": "L1-实体可验证",
+          "scope": "网页正文/链接层；并非2005原MIDI或跨版本音频同一性。"
+        },
+        {
+          "id": "L002-system1_search_query-1",
+          "kind": "system1_search_query",
+          "request": {
+            "q": "\"Cloudy Window\" yoa soundcloud youtube"
+          },
+          "result": "作者站首页可读取并出现20周年特设站、作品页与介绍页入口；直接打开两张作品页本次工具报不可访问。两项搜索主要重复 BOOTH、另有不相关同名音乐，已排除。",
+          "status": "检索完成",
+          "evidenceGrade": "L2-元数据留存",
+          "scope": "批量搜索返回的索引与摘要；不是原始音源实体。各查询共用批次摘要，不声称精确分配搜索结果。"
+        },
+        {
+          "id": "L002-system1_search_query-2",
+          "kind": "system1_search_query",
+          "request": {
+            "q": "\"週休５日\" \"うしろぎ\""
+          },
+          "result": "作者站首页可读取并出现20周年特设站、作品页与介绍页入口；直接打开两张作品页本次工具报不可访问。两项搜索主要重复 BOOTH、另有不相关同名音乐，已排除。",
+          "status": "检索完成",
+          "evidenceGrade": "L2-元数据留存",
+          "scope": "批量搜索返回的索引与摘要；不是原始音源实体。各查询共用批次摘要，不声称精确分配搜索结果。"
+        }
+      ],
+      "result": "作者站首页可读取并出现20周年特设站、作品页与介绍页入口；直接打开两张作品页本次工具报不可访问。两项搜索主要重复 BOOTH、另有不相关同名音乐，已排除。",
+      "webRefs": [
+        "turn693103023search0",
+        "turn693103023search1",
+        "turn693103023youtube3",
+        "turn693103023search2",
+        "turn693103023view0",
+        "turn693103023view1",
+        "turn693103023view2"
+      ],
+      "evidenceGrade": null,
+      "gradeScope": "批次包含多个操作；逐操作等级只限返回结果层，正面研究断言另见 findings.json。",
+      "noOriginalMidiOrIdentityClaim": true
+    },
+    {
+      "id": "L003",
+      "queryDate": "2026-12-15",
+      "timezone": "Asia/Shanghai",
+      "commands": [
+        {
+          "id": "L003-click-1",
+          "kind": "click",
+          "request": {
+            "ref_id": "turn693103023view2",
+            "id": 17
+          },
+          "result": "首页链接成功解析到2025作品页、20周年特设站、介绍页、自主作品页；两张BOOTH商品页正文可读取。仅页面读取，未据“再生できません”模板断言真正播放器失效。",
+          "status": "网页可读取",
+          "evidenceGrade": "L1-实体可验证",
+          "scope": "网页正文/链接层；并非2005原MIDI或跨版本音频同一性。"
+        },
+        {
+          "id": "L003-click-2",
+          "kind": "click",
+          "request": {
+            "ref_id": "turn693103023view2",
+            "id": 20
+          },
+          "result": "首页链接成功解析到2025作品页、20周年特设站、介绍页、自主作品页；两张BOOTH商品页正文可读取。仅页面读取，未据“再生できません”模板断言真正播放器失效。",
+          "status": "网页可读取",
+          "evidenceGrade": "L1-实体可验证",
+          "scope": "网页正文/链接层；并非2005原MIDI或跨版本音频同一性。"
+        },
+        {
+          "id": "L003-click-3",
+          "kind": "click",
+          "request": {
+            "ref_id": "turn693103023view2",
+            "id": 1
+          },
+          "result": "首页链接成功解析到2025作品页、20周年特设站、介绍页、自主作品页；两张BOOTH商品页正文可读取。仅页面读取，未据“再生できません”模板断言真正播放器失效。",
+          "status": "网页可读取",
+          "evidenceGrade": "L1-实体可验证",
+          "scope": "网页正文/链接层；并非2005原MIDI或跨版本音频同一性。"
+        },
+        {
+          "id": "L003-click-4",
+          "kind": "click",
+          "request": {
+            "ref_id": "turn693103023view2",
+            "id": 2
+          },
+          "result": "首页链接成功解析到2025作品页、20周年特设站、介绍页、自主作品页；两张BOOTH商品页正文可读取。仅页面读取，未据“再生できません”模板断言真正播放器失效。",
+          "status": "网页可读取",
+          "evidenceGrade": "L1-实体可验证",
+          "scope": "网页正文/链接层；并非2005原MIDI或跨版本音频同一性。"
+        },
+        {
+          "id": "L003-open-1",
+          "kind": "open",
+          "request": {
+            "ref_id": "https://booth.pm/ja/items/7441917"
+          },
+          "result": "首页链接成功解析到2025作品页、20周年特设站、介绍页、自主作品页；两张BOOTH商品页正文可读取。仅页面读取，未据“再生できません”模板断言真正播放器失效。",
+          "status": "网页可读取",
+          "evidenceGrade": "L1-实体可验证",
+          "scope": "网页正文/链接层；并非2005原MIDI或跨版本音频同一性。"
+        },
+        {
+          "id": "L003-open-2",
+          "kind": "open",
+          "request": {
+            "ref_id": "https://booth.pm/ja/items/4721179"
+          },
+          "result": "首页链接成功解析到2025作品页、20周年特设站、介绍页、自主作品页；两张BOOTH商品页正文可读取。仅页面读取，未据“再生できません”模板断言真正播放器失效。",
+          "status": "网页可读取",
+          "evidenceGrade": "L1-实体可验证",
+          "scope": "网页正文/链接层；并非2005原MIDI或跨版本音频同一性。"
+        }
+      ],
+      "result": "首页链接成功解析到2025作品页、20周年特设站、介绍页、自主作品页；两张BOOTH商品页正文可读取。仅页面读取，未据“再生できません”模板断言真正播放器失效。",
+      "webRefs": [
+        "turn713351588view0",
+        "turn713351588view1",
+        "turn713351588view2",
+        "turn713351588view3",
+        "turn713351588view4",
+        "turn713351588view5"
+      ],
+      "evidenceGrade": null,
+      "gradeScope": "批次包含多个操作；逐操作等级只限返回结果层，正面研究断言另见 findings.json。",
+      "noOriginalMidiOrIdentityClaim": true
+    },
+    {
+      "id": "L004",
+      "queryDate": "2026-12-15",
+      "timezone": "Asia/Shanghai",
+      "commands": [
+        {
+          "id": "L004-open-1",
+          "kind": "open",
+          "request": {
+            "ref_id": "turn713351588view2"
+          },
+          "result": "读到2025作品页的第1幕曲目与版本署名；特设站的SoundCloud/YouTube及数字发行链接；作者介绍页的旧站开闭、改名自述。旧站历史由其他分支进一步追查。",
+          "status": "网页可读取",
+          "evidenceGrade": "L1-实体可验证",
+          "scope": "网页正文/链接层；并非2005原MIDI或跨版本音频同一性。"
+        },
+        {
+          "id": "L004-open-2",
+          "kind": "open",
+          "request": {
+            "ref_id": "turn713351588view3"
+          },
+          "result": "读到2025作品页的第1幕曲目与版本署名；特设站的SoundCloud/YouTube及数字发行链接；作者介绍页的旧站开闭、改名自述。旧站历史由其他分支进一步追查。",
+          "status": "网页可读取",
+          "evidenceGrade": "L1-实体可验证",
+          "scope": "网页正文/链接层；并非2005原MIDI或跨版本音频同一性。"
+        },
+        {
+          "id": "L004-open-3",
+          "kind": "open",
+          "request": {
+            "ref_id": "turn713351588view4"
+          },
+          "result": "读到2025作品页的第1幕曲目与版本署名；特设站的SoundCloud/YouTube及数字发行链接；作者介绍页的旧站开闭、改名自述。旧站历史由其他分支进一步追查。",
+          "status": "网页可读取",
+          "evidenceGrade": "L1-实体可验证",
+          "scope": "网页正文/链接层；并非2005原MIDI或跨版本音频同一性。"
+        },
+        {
+          "id": "L004-open-4",
+          "kind": "open",
+          "request": {
+            "ref_id": "turn713351588view5"
+          },
+          "result": "读到2025作品页的第1幕曲目与版本署名；特设站的SoundCloud/YouTube及数字发行链接；作者介绍页的旧站开闭、改名自述。旧站历史由其他分支进一步追查。",
+          "status": "网页可读取",
+          "evidenceGrade": "L1-实体可验证",
+          "scope": "网页正文/链接层；并非2005原MIDI或跨版本音频同一性。"
+        }
+      ],
+      "result": "读到2025作品页的第1幕曲目与版本署名；特设站的SoundCloud/YouTube及数字发行链接；作者介绍页的旧站开闭、改名自述。旧站历史由其他分支进一步追查。",
+      "webRefs": [
+        "turn381271733view0",
+        "turn381271733view1",
+        "turn381271733view2",
+        "turn381271733view3"
+      ],
+      "evidenceGrade": null,
+      "gradeScope": "批次包含多个操作；逐操作等级只限返回结果层，正面研究断言另见 findings.json。",
+      "noOriginalMidiOrIdentityClaim": true
+    },
+    {
+      "id": "L005",
+      "queryDate": "2026-12-15",
+      "timezone": "Asia/Shanghai",
+      "commands": [
+        {
+          "id": "L005-click-1",
+          "kind": "click",
+          "request": {
+            "ref_id": "turn381271733view0",
+            "id": 11
+          },
+          "result": "取得作者直接指向的 narasu/link-map 发行总入口；SoundCloud iframe 标出 track2192955863；YouTube embed XOoYSsVH6Q8 工具读不到；SoundCloud主页工具读不到，后续普通HTTP GET成功。",
+          "status": "网页可读取",
+          "evidenceGrade": "L1-实体可验证",
+          "scope": "网页正文/链接层；并非2005原MIDI或跨版本音频同一性。"
+        },
+        {
+          "id": "L005-click-2",
+          "kind": "click",
+          "request": {
+            "ref_id": "turn381271733view0",
+            "id": 12
+          },
+          "result": "取得作者直接指向的 narasu/link-map 发行总入口；SoundCloud iframe 标出 track2192955863；YouTube embed XOoYSsVH6Q8 工具读不到；SoundCloud主页工具读不到，后续普通HTTP GET成功。",
+          "status": "查询受阻",
+          "evidenceGrade": null,
+          "scope": "web工具返回不可访问；不据此推断404/不存在。普通匿名HTTP另有独立结果。"
+        },
+        {
+          "id": "L005-click-3",
+          "kind": "click",
+          "request": {
+            "ref_id": "turn381271733view1",
+            "id": 6
+          },
+          "result": "取得作者直接指向的 narasu/link-map 发行总入口；SoundCloud iframe 标出 track2192955863；YouTube embed XOoYSsVH6Q8 工具读不到；SoundCloud主页工具读不到，后续普通HTTP GET成功。",
+          "status": "仅iframe入口可读",
+          "evidenceGrade": "L2-元数据留存",
+          "scope": "SoundCloud widget响应0行正文，只记录公开嵌入track ID；媒体未取。"
+        },
+        {
+          "id": "L005-click-4",
+          "kind": "click",
+          "request": {
+            "ref_id": "turn381271733view1",
+            "id": 7
+          },
+          "result": "取得作者直接指向的 narasu/link-map 发行总入口；SoundCloud iframe 标出 track2192955863；YouTube embed XOoYSsVH6Q8 工具读不到；SoundCloud主页工具读不到，后续普通HTTP GET成功。",
+          "status": "查询受阻",
+          "evidenceGrade": null,
+          "scope": "web工具返回不可访问；不据此推断404/不存在。普通匿名HTTP另有独立结果。"
+        },
+        {
+          "id": "L005-click-5",
+          "kind": "click",
+          "request": {
+            "ref_id": "turn381271733view1",
+            "id": 20
+          },
+          "result": "取得作者直接指向的 narasu/link-map 发行总入口；SoundCloud iframe 标出 track2192955863；YouTube embed XOoYSsVH6Q8 工具读不到；SoundCloud主页工具读不到，后续普通HTTP GET成功。",
+          "status": "查询受阻",
+          "evidenceGrade": null,
+          "scope": "web工具返回不可访问；不据此推断404/不存在。普通匿名HTTP另有独立结果。"
+        }
+      ],
+      "result": "取得作者直接指向的 narasu/link-map 发行总入口；SoundCloud iframe 标出 track2192955863；YouTube embed XOoYSsVH6Q8 工具读不到；SoundCloud主页工具读不到，后续普通HTTP GET成功。",
+      "webRefs": [
+        "turn471029020view0",
+        "turn471029020view1",
+        "turn471029020view2",
+        "turn471029020view3",
+        "turn471029020view4"
+      ],
+      "evidenceGrade": null,
+      "gradeScope": "批次包含多个操作；逐操作等级只限返回结果层，正面研究断言另见 findings.json。",
+      "noOriginalMidiOrIdentityClaim": true
+    },
+    {
+      "id": "L006",
+      "queryDate": "2026-12-15",
+      "timezone": "Asia/Shanghai",
+      "commands": [
+        {
+          "id": "L006-click-1",
+          "kind": "click",
+          "request": {
+            "ref_id": "turn471029020view0",
+            "id": 3
+          },
+          "result": "工具 click 点到的是 link-map 上的服务 logo 图片，并非真实流媒体目的地；因此不把这些图片作为平台链接证据。YouTube watch工具不可访问。后续从已公开HTML的 data-link-url 读取真正链接。",
+          "status": "误点平台图标，已排除",
+          "evidenceGrade": "L5-未检索到",
+          "scope": "这次click只打开logo图片，不构成试听目的地或音源证据。"
+        },
+        {
+          "id": "L006-click-2",
+          "kind": "click",
+          "request": {
+            "ref_id": "turn471029020view0",
+            "id": 4
+          },
+          "result": "工具 click 点到的是 link-map 上的服务 logo 图片，并非真实流媒体目的地；因此不把这些图片作为平台链接证据。YouTube watch工具不可访问。后续从已公开HTML的 data-link-url 读取真正链接。",
+          "status": "误点平台图标，已排除",
+          "evidenceGrade": "L5-未检索到",
+          "scope": "这次click只打开logo图片，不构成试听目的地或音源证据。"
+        },
+        {
+          "id": "L006-click-3",
+          "kind": "click",
+          "request": {
+            "ref_id": "turn471029020view0",
+            "id": 5
+          },
+          "result": "工具 click 点到的是 link-map 上的服务 logo 图片，并非真实流媒体目的地；因此不把这些图片作为平台链接证据。YouTube watch工具不可访问。后续从已公开HTML的 data-link-url 读取真正链接。",
+          "status": "误点平台图标，已排除",
+          "evidenceGrade": "L5-未检索到",
+          "scope": "这次click只打开logo图片，不构成试听目的地或音源证据。"
+        },
+        {
+          "id": "L006-click-4",
+          "kind": "click",
+          "request": {
+            "ref_id": "turn471029020view0",
+            "id": 6
+          },
+          "result": "工具 click 点到的是 link-map 上的服务 logo 图片，并非真实流媒体目的地；因此不把这些图片作为平台链接证据。YouTube watch工具不可访问。后续从已公开HTML的 data-link-url 读取真正链接。",
+          "status": "误点平台图标，已排除",
+          "evidenceGrade": "L5-未检索到",
+          "scope": "这次click只打开logo图片，不构成试听目的地或音源证据。"
+        },
+        {
+          "id": "L006-click-5",
+          "kind": "click",
+          "request": {
+            "ref_id": "turn471029020view0",
+            "id": 7
+          },
+          "result": "工具 click 点到的是 link-map 上的服务 logo 图片，并非真实流媒体目的地；因此不把这些图片作为平台链接证据。YouTube watch工具不可访问。后续从已公开HTML的 data-link-url 读取真正链接。",
+          "status": "误点平台图标，已排除",
+          "evidenceGrade": "L5-未检索到",
+          "scope": "这次click只打开logo图片，不构成试听目的地或音源证据。"
+        },
+        {
+          "id": "L006-click-6",
+          "kind": "click",
+          "request": {
+            "ref_id": "turn471029020view0",
+            "id": 24
+          },
+          "result": "工具 click 点到的是 link-map 上的服务 logo 图片，并非真实流媒体目的地；因此不把这些图片作为平台链接证据。YouTube watch工具不可访问。后续从已公开HTML的 data-link-url 读取真正链接。",
+          "status": "误点平台图标，已排除",
+          "evidenceGrade": "L5-未检索到",
+          "scope": "这次click只打开logo图片，不构成试听目的地或音源证据。"
+        },
+        {
+          "id": "L006-open-1",
+          "kind": "open",
+          "request": {
+            "ref_id": "https://www.youtube.com/watch?v=XOoYSsVH6Q8"
+          },
+          "result": "工具 click 点到的是 link-map 上的服务 logo 图片，并非真实流媒体目的地；因此不把这些图片作为平台链接证据。YouTube watch工具不可访问。后续从已公开HTML的 data-link-url 读取真正链接。",
+          "status": "查询受阻",
+          "evidenceGrade": null,
+          "scope": "web工具返回不可访问；不据此推断404/不存在。普通匿名HTTP另有独立结果。"
+        }
+      ],
+      "result": "工具 click 点到的是 link-map 上的服务 logo 图片，并非真实流媒体目的地；因此不把这些图片作为平台链接证据。YouTube watch工具不可访问。后续从已公开HTML的 data-link-url 读取真正链接。",
+      "webRefs": [
+        "turn175974097view0"
+      ],
+      "evidenceGrade": null,
+      "gradeScope": "批次包含多个操作；逐操作等级只限返回结果层，正面研究断言另见 findings.json。",
+      "noOriginalMidiOrIdentityClaim": true
+    },
+    {
+      "id": "L007",
+      "queryDate": "2026-12-15",
+      "timezone": "Asia/Shanghai",
+      "commands": [
+        {
+          "id": "L007-system1_search_query-1",
+          "kind": "system1_search_query",
+          "request": {
+            "q": "\"XOoYSsVH6Q8\""
+          },
+          "result": "精确视频ID/SoundCloud及曲名批量检索仍以BOOTH、AWA、Apple Music artist页等为主；Apple Music新平台候选由后续官方发行链接和API核实。同名外站不采纳。",
+          "status": "检索完成",
+          "evidenceGrade": "L2-元数据留存",
+          "scope": "批量搜索返回的索引与摘要；不是原始音源实体。各查询共用批次摘要，不声称精确分配搜索结果。"
+        },
+        {
+          "id": "L007-system1_search_query-2",
+          "kind": "system1_search_query",
+          "request": {
+            "q": "\"夜明けを探す旅の追想曲\" soundcloud"
+          },
+          "result": "精确视频ID/SoundCloud及曲名批量检索仍以BOOTH、AWA、Apple Music artist页等为主；Apple Music新平台候选由后续官方发行链接和API核实。同名外站不采纳。",
+          "status": "检索完成",
+          "evidenceGrade": "L2-元数据留存",
+          "scope": "批量搜索返回的索引与摘要；不是原始音源实体。各查询共用批次摘要，不声称精确分配搜索结果。"
+        },
+        {
+          "id": "L007-system1_search_query-3",
+          "kind": "system1_search_query",
+          "request": {
+            "q": "\"Cloudy Window\" \"dawn-system\""
+          },
+          "result": "精确视频ID/SoundCloud及曲名批量检索仍以BOOTH、AWA、Apple Music artist页等为主；Apple Music新平台候选由后续官方发行链接和API核实。同名外站不采纳。",
+          "status": "检索完成",
+          "evidenceGrade": "L2-元数据留存",
+          "scope": "批量搜索返回的索引与摘要；不是原始音源实体。各查询共用批次摘要，不声称精确分配搜索结果。"
+        }
+      ],
+      "result": "精确视频ID/SoundCloud及曲名批量检索仍以BOOTH、AWA、Apple Music artist页等为主；Apple Music新平台候选由后续官方发行链接和API核实。同名外站不采纳。",
+      "webRefs": [
+        "turn109809056search0",
+        "turn109809056search1",
+        "turn109809056search2",
+        "turn109809056search3",
+        "turn109809056search4",
+        "turn109809056search5",
+        "turn109809056search6",
+        "turn109809056search7",
+        "turn109809056search8"
+      ],
+      "evidenceGrade": null,
+      "gradeScope": "批次包含多个操作；逐操作等级只限返回结果层，正面研究断言另见 findings.json。",
+      "noOriginalMidiOrIdentityClaim": true
+    },
+    {
+      "id": "L008",
+      "queryDate": "2026-12-15",
+      "timezone": "Asia/Shanghai",
+      "commands": [
+        {
+          "id": "L008-open-1",
+          "kind": "open",
+          "request": {
+            "ref_id": "https://music.apple.com/us/artist/dawn-system/1327329396"
+          },
+          "result": "Apple Music artist页与AWA album页可读取；补查三项ID/试听查询，返回同人音乐试听目录等候选，未由搜索摘要直接认定目标音频。",
+          "status": "网页可读取",
+          "evidenceGrade": "L1-实体可验证",
+          "scope": "网页正文/链接层；并非2005原MIDI或跨版本音频同一性。"
+        },
+        {
+          "id": "L008-open-2",
+          "kind": "open",
+          "request": {
+            "ref_id": "https://s.awa.fm/album/6918b4f9322ea2b8d626"
+          },
+          "result": "Apple Music artist页与AWA album页可读取；补查三项ID/试听查询，返回同人音乐试听目录等候选，未由搜索摘要直接认定目标音频。",
+          "status": "网页可读取",
+          "evidenceGrade": "L1-实体可验证",
+          "scope": "网页正文/链接层；并非2005原MIDI或跨版本音频同一性。"
+        },
+        {
+          "id": "L008-system2_search_query-1",
+          "kind": "system2_search_query",
+          "request": {
+            "q": "\"XOoYSsVH6Q8\" youtube"
+          },
+          "result": "Apple Music artist页与AWA album页可读取；补查三项ID/试听查询，返回同人音乐试听目录等候选，未由搜索摘要直接认定目标音频。",
+          "status": "检索完成",
+          "evidenceGrade": "L2-元数据留存",
+          "scope": "批量搜索返回的索引与摘要；不是原始音源实体。各查询共用批次摘要，不声称精确分配搜索结果。"
+        },
+        {
+          "id": "L008-system2_search_query-2",
+          "kind": "system2_search_query",
+          "request": {
+            "q": "\"2192955863\" Soundcloud"
+          },
+          "result": "Apple Music artist页与AWA album页可读取；补查三项ID/试听查询，返回同人音乐试听目录等候选，未由搜索摘要直接认定目标音频。",
+          "status": "检索完成",
+          "evidenceGrade": "L2-元数据留存",
+          "scope": "批量搜索返回的索引与摘要；不是原始音源实体。各查询共用批次摘要，不声称精确分配搜索结果。"
+        },
+        {
+          "id": "L008-system2_search_query-3",
+          "kind": "system2_search_query",
+          "request": {
+            "q": "\"夜明けを探す旅の追想曲\" 試聴"
+          },
+          "result": "Apple Music artist页与AWA album页可读取；补查三项ID/试听查询，返回同人音乐试听目录等候选，未由搜索摘要直接认定目标音频。",
+          "status": "检索完成",
+          "evidenceGrade": "L2-元数据留存",
+          "scope": "批量搜索返回的索引与摘要；不是原始音源实体。各查询共用批次摘要，不声称精确分配搜索结果。"
+        }
+      ],
+      "result": "Apple Music artist页与AWA album页可读取；补查三项ID/试听查询，返回同人音乐试听目录等候选，未由搜索摘要直接认定目标音频。",
+      "webRefs": [
+        "turn793583555search0",
+        "turn793583555search1",
+        "turn793583555search2",
+        "turn793583555search3",
+        "turn793583555search4",
+        "turn793583555search5",
+        "turn793583555search6",
+        "turn793583555search7",
+        "turn793583555search8",
+        "turn793583555search9",
+        "turn793583555search10",
+        "turn793583555search11",
+        "turn793583555view0",
+        "turn793583555view1"
+      ],
+      "evidenceGrade": null,
+      "gradeScope": "批次包含多个操作；逐操作等级只限返回结果层，正面研究断言另见 findings.json。",
+      "noOriginalMidiOrIdentityClaim": true
+    },
+    {
+      "id": "L009",
+      "queryDate": "2026-12-15",
+      "timezone": "Asia/Shanghai",
+      "commands": [
+        {
+          "id": "L009-click-1",
+          "kind": "click",
+          "request": {
+            "ref_id": "turn793583555view0",
+            "id": 19
+          },
+          "result": "Apple album1890099385及Cloudy track1890099390的公开页面可读取，AWA提供两首独立track页面。此处仅平台目录/Preview标签，不是播放或音源身份验证。",
+          "status": "网页可读取",
+          "evidenceGrade": "L1-实体可验证",
+          "scope": "网页正文/链接层；并非2005原MIDI或跨版本音频同一性。"
+        },
+        {
+          "id": "L009-click-2",
+          "kind": "click",
+          "request": {
+            "ref_id": "turn793583555view0",
+            "id": 17
+          },
+          "result": "Apple album1890099385及Cloudy track1890099390的公开页面可读取，AWA提供两首独立track页面。此处仅平台目录/Preview标签，不是播放或音源身份验证。",
+          "status": "网页可读取",
+          "evidenceGrade": "L1-实体可验证",
+          "scope": "网页正文/链接层；并非2005原MIDI或跨版本音频同一性。"
+        },
+        {
+          "id": "L009-click-3",
+          "kind": "click",
+          "request": {
+            "ref_id": "turn793583555view1",
+            "id": 9
+          },
+          "result": "Apple album1890099385及Cloudy track1890099390的公开页面可读取，AWA提供两首独立track页面。此处仅平台目录/Preview标签，不是播放或音源身份验证。",
+          "status": "网页可读取",
+          "evidenceGrade": "L1-实体可验证",
+          "scope": "网页正文/链接层；并非2005原MIDI或跨版本音频同一性。"
+        },
+        {
+          "id": "L009-click-4",
+          "kind": "click",
+          "request": {
+            "ref_id": "turn793583555view1",
+            "id": 11
+          },
+          "result": "Apple album1890099385及Cloudy track1890099390的公开页面可读取，AWA提供两首独立track页面。此处仅平台目录/Preview标签，不是播放或音源身份验证。",
+          "status": "网页可读取",
+          "evidenceGrade": "L1-实体可验证",
+          "scope": "网页正文/链接层；并非2005原MIDI或跨版本音频同一性。"
+        }
+      ],
+      "result": "Apple album1890099385及Cloudy track1890099390的公开页面可读取，AWA提供两首独立track页面。此处仅平台目录/Preview标签，不是播放或音源身份验证。",
+      "webRefs": [
+        "turn910838379view0",
+        "turn910838379view1",
+        "turn910838379view2",
+        "turn910838379view3"
+      ],
+      "evidenceGrade": null,
+      "gradeScope": "批次包含多个操作；逐操作等级只限返回结果层，正面研究断言另见 findings.json。",
+      "noOriginalMidiOrIdentityClaim": true
+    },
+    {
+      "id": "L010",
+      "queryDate": "2026-12-15",
+      "timezone": "Asia/Shanghai",
+      "commands": [
+        {
+          "id": "L010-open-1",
+          "kind": "open",
+          "request": {
+            "ref_id": "https://soundcloud.com/yoakemae/yoake2025xfade"
+          },
+          "result": "两个SoundCloud具体页面web工具均报不可访问；普通匿名HTTP GET成功并解析公开页面数据，见http-detail与sc元数据记录；未尝试破解下载。",
+          "status": "查询受阻",
+          "evidenceGrade": null,
+          "scope": "web工具返回不可访问；不据此推断404/不存在。普通匿名HTTP另有独立结果。"
+        },
+        {
+          "id": "L010-open-2",
+          "kind": "open",
+          "request": {
+            "ref_id": "https://soundcloud.com/yoakemae/kumorigumo_2023xfade"
+          },
+          "result": "两个SoundCloud具体页面web工具均报不可访问；普通匿名HTTP GET成功并解析公开页面数据，见http-detail与sc元数据记录；未尝试破解下载。",
+          "status": "查询受阻",
+          "evidenceGrade": null,
+          "scope": "web工具返回不可访问；不据此推断404/不存在。普通匿名HTTP另有独立结果。"
+        }
+      ],
+      "result": "两个SoundCloud具体页面web工具均报不可访问；普通匿名HTTP GET成功并解析公开页面数据，见http-detail与sc元数据记录；未尝试破解下载。",
+      "webRefs": [
+        "turn901108453view0",
+        "turn901108453view1"
+      ],
+      "evidenceGrade": null,
+      "gradeScope": "批次包含多个操作；逐操作等级只限返回结果层，正面研究断言另见 findings.json。",
+      "noOriginalMidiOrIdentityClaim": true
+    },
+    {
+      "id": "L011",
+      "queryDate": "2026-12-15",
+      "timezone": "Asia/Shanghai",
+      "commands": [
+        {
+          "id": "L011-open-1",
+          "kind": "open",
+          "request": {
+            "ref_id": "https://music.apple.com/jp/album/1890099385"
+          },
+          "result": "Apple短地址、YouTube Music官方专辑、Spotify官方专辑web工具不可访问；来源仍由作者→link-map公开HTML确认。Apple页面后续普通HTTP200，YouTube Music为简化HTML页，Spotify未进一步探测。",
+          "status": "查询受阻",
+          "evidenceGrade": null,
+          "scope": "web工具返回不可访问；不据此推断404/不存在。普通匿名HTTP另有独立结果。"
+        },
+        {
+          "id": "L011-open-2",
+          "kind": "open",
+          "request": {
+            "ref_id": "https://music.youtube.com/playlist?list=OLAK5uy_mWPialUmzDfbjDERqdMueWAg4nnngob7k"
+          },
+          "result": "Apple短地址、YouTube Music官方专辑、Spotify官方专辑web工具不可访问；来源仍由作者→link-map公开HTML确认。Apple页面后续普通HTTP200，YouTube Music为简化HTML页，Spotify未进一步探测。",
+          "status": "查询受阻",
+          "evidenceGrade": null,
+          "scope": "web工具返回不可访问；不据此推断404/不存在。普通匿名HTTP另有独立结果。"
+        },
+        {
+          "id": "L011-open-3",
+          "kind": "open",
+          "request": {
+            "ref_id": "https://open.spotify.com/album/3minV4XGtStzp4wMNZ5Oyv"
+          },
+          "result": "Apple短地址、YouTube Music官方专辑、Spotify官方专辑web工具不可访问；来源仍由作者→link-map公开HTML确认。Apple页面后续普通HTTP200，YouTube Music为简化HTML页，Spotify未进一步探测。",
+          "status": "查询受阻",
+          "evidenceGrade": null,
+          "scope": "web工具返回不可访问；不据此推断404/不存在。普通匿名HTTP另有独立结果。"
+        }
+      ],
+      "result": "Apple短地址、YouTube Music官方专辑、Spotify官方专辑web工具不可访问；来源仍由作者→link-map公开HTML确认。Apple页面后续普通HTTP200，YouTube Music为简化HTML页，Spotify未进一步探测。",
+      "webRefs": [
+        "turn876399054view0",
+        "turn876399054view1",
+        "turn876399054view2"
+      ],
+      "evidenceGrade": null,
+      "gradeScope": "批次包含多个操作；逐操作等级只限返回结果层，正面研究断言另见 findings.json。",
+      "noOriginalMidiOrIdentityClaim": true
+    },
+    {
+      "id": "L012",
+      "queryDate": "2026-12-15",
+      "timezone": "Asia/Shanghai",
+      "commands": [
+        {
+          "id": "L012-open-1",
+          "kind": "open",
+          "request": {
+            "ref_id": "https://itunes.apple.com/lookup?id=1890099385&entity=song&country=jp"
+          },
+          "result": "iTunes公开lookup API和两个Apple短song链接web工具不可访问；API已通过普通匿名HTTP GET200读取。由API精确trackId→previewUrl映射取得两段30秒公开预览，解码结果独立记录。",
+          "status": "查询受阻",
+          "evidenceGrade": null,
+          "scope": "web工具返回不可访问；不据此推断404/不存在。普通匿名HTTP另有独立结果。"
+        },
+        {
+          "id": "L012-open-2",
+          "kind": "open",
+          "request": {
+            "ref_id": "https://music.apple.com/jp/song/1890099388"
+          },
+          "result": "iTunes公开lookup API和两个Apple短song链接web工具不可访问；API已通过普通匿名HTTP GET200读取。由API精确trackId→previewUrl映射取得两段30秒公开预览，解码结果独立记录。",
+          "status": "查询受阻",
+          "evidenceGrade": null,
+          "scope": "web工具返回不可访问；不据此推断404/不存在。普通匿名HTTP另有独立结果。"
+        },
+        {
+          "id": "L012-open-3",
+          "kind": "open",
+          "request": {
+            "ref_id": "https://music.apple.com/jp/song/1890099390"
+          },
+          "result": "iTunes公开lookup API和两个Apple短song链接web工具不可访问；API已通过普通匿名HTTP GET200读取。由API精确trackId→previewUrl映射取得两段30秒公开预览，解码结果独立记录。",
+          "status": "查询受阻",
+          "evidenceGrade": null,
+          "scope": "web工具返回不可访问；不据此推断404/不存在。普通匿名HTTP另有独立结果。"
+        }
+      ],
+      "result": "iTunes公开lookup API和两个Apple短song链接web工具不可访问；API已通过普通匿名HTTP GET200读取。由API精确trackId→previewUrl映射取得两段30秒公开预览，解码结果独立记录。",
+      "webRefs": [
+        "turn217810817view0",
+        "turn217810817view1",
+        "turn217810817view2"
+      ],
+      "evidenceGrade": null,
+      "gradeScope": "批次包含多个操作；逐操作等级只限返回结果层，正面研究断言另见 findings.json。",
+      "noOriginalMidiOrIdentityClaim": true
+    },
+    {
+      "id": "L013",
+      "queryDate": "2026-12-15",
+      "timezone": "Asia/Shanghai",
+      "commands": [
+        {
+          "id": "L013-system1_search_query-1",
+          "kind": "system1_search_query",
+          "request": {
+            "q": "\"週休5日\" \"dawn-system\""
+          },
+          "result": "最后一组三项精确检索未发现额外原MIDI或2005音源，仍返回BOOTH/AWA/Amazon及无关airbrush结果；未将平台重复元数据视为独立早期关系证据。",
+          "status": "检索完成",
+          "evidenceGrade": "L2-元数据留存",
+          "scope": "批量搜索返回的索引与摘要；不是原始音源实体。各查询共用批次摘要，不声称精确分配搜索结果。"
+        },
+        {
+          "id": "L013-system1_search_query-2",
+          "kind": "system1_search_query",
+          "request": {
+            "q": "\"Cloudy Window\" \"airbrushed\""
+          },
+          "result": "最后一组三项精确检索未发现额外原MIDI或2005音源，仍返回BOOTH/AWA/Amazon及无关airbrush结果；未将平台重复元数据视为独立早期关系证据。",
+          "status": "检索完成",
+          "evidenceGrade": "L2-元数据留存",
+          "scope": "批量搜索返回的索引与摘要；不是原始音源实体。各查询共用批次摘要，不声称精确分配搜索结果。"
+        },
+        {
+          "id": "L013-system1_search_query-3",
+          "kind": "system1_search_query",
+          "request": {
+            "q": "\"yoake2025xfade\" OR \"kumorigumo_2023xfade\""
+          },
+          "result": "最后一组三项精确检索未发现额外原MIDI或2005音源，仍返回BOOTH/AWA/Amazon及无关airbrush结果；未将平台重复元数据视为独立早期关系证据。",
+          "status": "检索完成",
+          "evidenceGrade": "L2-元数据留存",
+          "scope": "批量搜索返回的索引与摘要；不是原始音源实体。各查询共用批次摘要，不声称精确分配搜索结果。"
+        }
+      ],
+      "result": "最后一组三项精确检索未发现额外原MIDI或2005音源，仍返回BOOTH/AWA/Amazon及无关airbrush结果；未将平台重复元数据视为独立早期关系证据。",
+      "webRefs": [
+        "turn137296002search0",
+        "turn137296002search1",
+        "turn137296002search2",
+        "turn137296002search3",
+        "turn137296002search4",
+        "turn137296002search5",
+        "turn137296002search6",
+        "turn137296002search7",
+        "10†Image: 2. Paeonia (feat. \ndawn-system\n\nImage: 8. 週休５日（20年後）\n\nImage\n\n8. 週休５日（20年後）\n\ndawn-system\n\nImage: 9. 創り続けて\n\nImage\n\n9. 創り続けて\n\ndawn-system\n\nImage: 10. Cloudy Window ～曇った窓ガラス～\n\nImage\n\n10. Cloudy Window ～曇った窓ガラス～\n\ndawn-system\n\nImage: 11. 来演メモリアル\n\nImage\n\n11. 来演メモリアル\n\ndawn-system [feat. そらお]\n\nImage: 12. 天使のような女の子\n\nImage\n\n12. 天使のような女の子\n\ndawn-system\n\n## Album più ascoltati\n\nImage: 1. 夜明けを探す旅の追想曲\n\nImage\n\n1. 夜明けを探す旅の追想曲\n\nAlbum • 2025\n\nImage: 2. 2dvoice Adventure (3rD Edition)\n\nImage\n\n2. 2dvoice Adventure (3rD Edition)\n\nAlbum • 2022\n\nImage: 3. Letters Dear TOKYO\n\nImage\n\n3. Letters Dear TOKYO\n\nAlbum • 2019\n--------------------------------------------------------------------------------\nAesthetic YouTube Video Filters: Soft Dreamy YouTube Tones (https://filmora.wondershare.com/video-creative-tips/aesthetic-youtube-video-filters.html)\n【turn137296002search8",
+        "turn137296002search9",
+        "turn137296002search10",
+        "turn137296002search11",
+        "turn137296002search12",
+        "turn137296002search13",
+        "turn137296002search14"
+      ],
+      "evidenceGrade": null,
+      "gradeScope": "批次包含多个操作；逐操作等级只限返回结果层，正面研究断言另见 findings.json。",
+      "noOriginalMidiOrIdentityClaim": true
+    }
+  ]
+}
